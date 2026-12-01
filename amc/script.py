@@ -227,11 +227,20 @@ def _sanitize(script):
 
 
 def diagnose():
-    print("MODELS:", _candidate_models())
-    for search in (False, True):
-        for m in _candidate_models()[:3]:
-            body = {"contents": [{"role": "user", "parts": [{"text": "Reply with the word OK."}]}]}
-            if search:
-                body["tools"] = [{"google_search": {}}]
-            r = requests.post(f"{BASE}/models/{m}:generateContent", headers=_headers(), json=body, timeout=120)
-            print(f"--- {m} search={search} HTTP {r.status_code}\n{r.text[:2500]}")
+    models = _candidate_models()
+    print("MODELS:", models)
+    ok = None
+    for m in models:
+        body = {"contents": [{"role": "user", "parts": [{"text": "Reply with the word OK."}]}]}
+        try:
+            r = requests.post(f"{BASE}/models/{m}:generateContent", headers=_headers(), json=body, timeout=200)
+            print(f"--- {m} HTTP {r.status_code}\n{r.text[:1800]}")
+            if r.status_code == 200 and not ok:
+                ok = m
+        except Exception as e:
+            print(f"--- {m} EXC {e}")
+    if ok:
+        body = {"contents": [{"role": "user", "parts": [{"text": "What is today's US federal funds rate? One line."}]}],
+                "tools": [{"google_search": {}}]}
+        r = requests.post(f"{BASE}/models/{ok}:generateContent", headers=_headers(), json=body, timeout=200)
+        print(f"--- SEARCH {ok} HTTP {r.status_code}\n{r.text[:1800]}")

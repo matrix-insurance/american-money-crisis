@@ -60,7 +60,7 @@ def main():
     ap.add_argument("--topic", default="")
     ap.add_argument("--no-upload", action="store_true")
     a = ap.parse_args()
-    if a.topic.strip().upper() == "DIAGNOSE":
+    if a.topic.strip().upper().startswith("DIAGNOSE"):
         scriptmod.diagnose()
         raise SystemExit(0)
     topic = a.topic.strip() or next_topic()
