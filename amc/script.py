@@ -76,9 +76,11 @@ def generate(prompt, search=False, json_mode=False, temperature=0.8):
                         sources.append(web["title"])
                 print(f"  [gemini] {model} ok ({len(text)} chars)")
                 return text, sorted(set(sources))
-            last = f"{model}: HTTP {r.status_code} {r.text[:300]}"
+            last = f"{model}: HTTP {r.status_code} {r.text[:1500]}"
+            if "limit: 0" in r.text or "free_tier" in r.text.lower() and r.status_code == 429:
+                break  # this model has no quota for the key; do not waste requests retrying
             if r.status_code in (429, 500, 503) and attempt < 2:
-                time.sleep(20 * (attempt + 1))
+                time.sleep(30 * (attempt + 1))
                 continue
             break  # 400/403/404 or exhausted retries -> next model
         print("  [gemini] fallback:", last)
@@ -222,3 +224,14 @@ def _sanitize(script):
             clean = [{"type": "stock", "query": s.get("heading", "american money")}]
         s["visuals"] = clean
     script["title"] = script["title"][:100]
+
+
+def diagnose():
+    print("MODELS:", _candidate_models())
+    for search in (False, True):
+        for m in _candidate_models()[:3]:
+            body = {"contents": [{"role": "user", "parts": [{"text": "Reply with the word OK."}]}]}
+            if search:
+                body["tools"] = [{"google_search": {}}]
+            r = requests.post(f"{BASE}/models/{m}:generateContent", headers=_headers(), json=body, timeout=120)
+            print(f"--- {m} search={search} HTTP {r.status_code}\n{r.text[:2500]}")
