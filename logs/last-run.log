@@ -39,22 +39,66 @@ Gemini models (in order): ['gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-f
 }
 
   Google Search grounding not available on this key (free tier). Using model knowledge + live FRED data.
-  [gemini] fallback: gemini-3.8-flash: HTTP 503 {
+  [gemini] gemini-3.8-flash ok (9840 chars)
+Writing script
+  [gemini] fallback: gemini-3.8-flash: HTTP 429 {
   "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  [gemini] fallback: gemini-3.7-flash: HTTP 503 {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.8-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 11h9m8.527186849s.",
+    "status": "RESOURCE_EXHAUSTED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.Help",
+        "links": [
+          {
+            "description": "Learn more about Gemini API quotas",
+            "url": "https://aistudio.google.com/docs/rate-limits"
+          }
+        ]
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.QuotaFailure",
+        "violations": [
+          {
+            "description": "Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.",
+            "quotaMetric": "generativelanguage.googleapis.com/generate_content_free_tier_requests",
+            "quotaId": "GenerateRequestsPerDayPerProjectPerModel-FreeTier",
+            "quotaDimensions": {
+              "location": "global",
+              "model": "gemini-3.8-flash"
+            },
+            "quotaValue": "20"
+          }
+        ]
+  [gemini] fallback: gemini-3.7-flash: HTTP 429 {
   "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.8-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 11h8m31.683357019s.",
+    "status": "RESOURCE_EXHAUSTED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.Help",
+        "links": [
+          {
+            "description": "Learn more about Gemini API quotas",
+            "url": "https://aistudio.google.com/docs/rate-limits"
+          }
+        ]
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.QuotaFailure",
+        "violations": [
+          {
+            "description": "Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.",
+            "quotaMetric": "generativelanguage.googleapis.com/generate_content_free_tier_requests",
+            "quotaId": "GenerateRequestsPerDayPerProjectPerModel-FreeTier",
+            "quotaDimensions": {
+              "model": "gemini-3.8-flash",
+              "location": "global"
+            },
+            "quotaValue": "20"
+          }
+        
   [gemini] fallback: gemini-3.6-flash: HTTP 503 {
   "error": {
     "code": 503,
@@ -63,9 +107,7 @@ Gemini models (in order): ['gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-f
   }
 }
 
-  [gemini] gemini-3.5-flash ok (7918 chars)
-Writing script
-  [gemini] fallback: gemini-3.8-flash: HTTP 503 {
+  [gemini] fallback: gemini-3.5-flash: HTTP 503 {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
@@ -73,7 +115,83 @@ Writing script
   }
 }
 
-  [gemini] fallback: gemini-3.7-flash: HTTP 503 {
+  [gemini] fallback: gemini-3.1-pro-preview-customtools: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-3.1-pro, description: Generate content input tokens per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-3.1-pro, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-3.1-pro, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-3.1-pro, description: Generate content input tokens per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 11h4m14.991611206s.",
+    "status": "RESOURCE_EXHAUSTED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google
+  [gemini] fallback: gemini-3.1-pro-preview: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-3.1-pro, description: Generate content input tokens per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-3.1-pro, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-3.1-pro, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-3.1-pro, description: Generate content input tokens per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 11h4m14.866502158s.",
+    "status": "RESOURCE_EXHAUSTED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google
+  [gemini] gemini-3-flash-preview ok (18416 chars)
+Review pass 1 (words=1302)
+  [gemini] fallback: gemini-3.8-flash: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.8-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 11h3m10.188921582s.",
+    "status": "RESOURCE_EXHAUSTED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.Help",
+        "links": [
+          {
+            "description": "Learn more about Gemini API quotas",
+            "url": "https://aistudio.google.com/docs/rate-limits"
+          }
+        ]
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.QuotaFailure",
+        "violations": [
+          {
+            "description": "Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.",
+            "quotaMetric": "generativelanguage.googleapis.com/generate_content_free_tier_requests",
+            "quotaId": "GenerateRequestsPerDayPerProjectPerModel-FreeTier",
+            "quotaDimensions": {
+              "location": "global",
+              "model": "gemini-3.8-flash"
+            },
+            "quotaValue": "20"
+          }
+        
+  [gemini] fallback: gemini-3.7-flash: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.8-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 11h2m36.511676038s.",
+    "status": "RESOURCE_EXHAUSTED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.Help",
+        "links": [
+          {
+            "description": "Learn more about Gemini API quotas",
+            "url": "https://aistudio.google.com/docs/rate-limits"
+          }
+        ]
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.QuotaFailure",
+        "violations": [
+          {
+            "description": "Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.",
+            "quotaMetric": "generativelanguage.googleapis.com/generate_content_free_tier_requests",
+            "quotaId": "GenerateRequestsPerDayPerProjectPerModel-FreeTier",
+            "quotaDimensions": {
+              "location": "global",
+              "model": "gemini-3.8-flash"
+            },
+            "quotaValue": "20"
+          }
+        
+  [gemini] fallback: gemini-3.6-flash: HTTP 503 {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
@@ -81,84 +199,54 @@ Writing script
   }
 }
 
-Traceback (most recent call last):
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 540, in _make_request
-    response = conn.getresponse()
-               ^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connection.py", line 638, in getresponse
-    httplib_response = super().getresponse()
-                       ^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/http/client.py", line 1478, in getresponse
-    response.begin()
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/http/client.py", line 343, in begin
-    version, status, reason = self._read_status()
-                              ^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/http/client.py", line 304, in _read_status
-    line = str(self.fp.readline(_MAXLINE + 1), "iso-8859-1")
-               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/socket.py", line 720, in readinto
-    return self._sock.recv_into(b)
-           ^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/ssl.py", line 1264, in recv_into
-    return self.read(nbytes, buffer)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/ssl.py", line 1116, in read
-    return self._sslobj.read(len, buffer)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-TimeoutError: The read operation timed out
-
-The above exception was the direct cause of the following exception:
-
-Traceback (most recent call last):
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/adapters.py", line 696, in send
-    resp = conn.urlopen(
-           ^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 847, in urlopen
-    retries = retries.increment(
-              ^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/util/retry.py", line 510, in increment
-    raise reraise(type(error), error, _stacktrace)
-          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/util/util.py", line 39, in reraise
-    raise value
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 793, in urlopen
-    response = self._make_request(
-               ^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 542, in _make_request
-    self._raise_timeout(err=e, url=url, timeout_value=read_timeout)
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 373, in _raise_timeout
-    raise ReadTimeoutError(
-urllib3.exceptions.ReadTimeoutError: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=300)
-
-During handling of the above exception, another exception occurred:
-
+  [gemini] gemini-3.5-flash: network/timeout HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=480)
+  [gemini] gemini-3.5-flash ok (15598 chars)
+Final words: 1386 sections: 8
+  tts retry 0 The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md
+  tts retry 1 The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md
+  voice s0: 63.2s
+  tts retry 0 The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md
+  voice s1: 76.2s
+  voice s2: 71.6s
+  tts retry 0 The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md
+  voice s3: 59.5s
+  voice s4: 65.7s
+  tts retry 0 The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md
+  voice s5: 70.8s
+  voice s6: 74.7s
+  voice s7: 54.7s
+  pixabay error stressed man laptop 400 Client Error: Bad Request for url: https://pixabay.com/api/videos/?key=https%3A%2F%2Fpixabay.com%2Fapi%2F%3Fkey%3D58935484-00451dceb7c73ea9738908fda%26q%3Dyellow%2Bflowers%26image_type%3Dphoto%26pretty%3Dtrue&q=stressed+man+laptop&per_page=30&safesearch=true
+  pixabay error stressed man laptop 400 Client Error: Bad Request for url: https://pixabay.com/api/?key=https%3A%2F%2Fpixabay.com%2Fapi%2F%3Fkey%3D58935484-00451dceb7c73ea9738908fda%26q%3Dyellow%2Bflowers%26image_type%3Dphoto%26pretty%3Dtrue&q=stressed+man+laptop&per_page=30&safesearch=true&image_type=photo&orientation=horizontal&min_width=1600
+  pixabay error stressed man 400 Client Error: Bad Request for url: https://pixabay.com/api/videos/?key=https%3A%2F%2Fpixabay.com%2Fapi%2F%3Fkey%3D58935484-00451dceb7c73ea9738908fda%26q%3Dyellow%2Bflowers%26image_type%3Dphoto%26pretty%3Dtrue&q=stressed+man&per_page=30&safesearch=true
+  pixabay error stressed man 400 Client Error: Bad Request for url: https://pixabay.com/api/?key=https%3A%2F%2Fpixabay.com%2Fapi%2F%3Fkey%3D58935484-00451dceb7c73ea9738908fda%26q%3Dyellow%2Bflowers%26image_type%3Dphoto%26pretty%3Dtrue&q=stressed+man&per_page=30&safesearch=true&image_type=photo&orientation=horizontal&min_width=1600
+  pixabay error laptop 400 Client Error: Bad Request for url: https://pixabay.com/api/videos/?key=https%3A%2F%2Fpixabay.com%2Fapi%2F%3Fkey%3D58935484-00451dceb7c73ea9738908fda%26q%3Dyellow%2Bflowers%26image_type%3Dphoto%26pretty%3Dtrue&q=laptop&per_page=30&safesearch=true
+  pixabay error laptop 400 Client Error: Bad Request for url: https://pixabay.com/api/?key=https%3A%2F%2Fpixabay.com%2Fapi%2F%3Fkey%3D58935484-00451dceb7c73ea9738908fda%26q%3Dyellow%2Bflowers%26image_type%3Dphoto%26pretty%3Dtrue&q=laptop&per_page=30&safesearch=true&image_type=photo&orientation=horizontal&min_width=1600
+  pixabay error money 400 Client Error: Bad Request for url: https://pixabay.com/api/videos/?key=https%3A%2F%2Fpixabay.com%2Fapi%2F%3Fkey%3D58935484-00451dceb7c73ea9738908fda%26q%3Dyellow%2Bflowers%26image_type%3Dphoto%26pretty%3Dtrue&q=money&per_page=30&safesearch=true
+  pixabay error money 400 Client Error: Bad Request for url: https://pixabay.com/api/?key=https%3A%2F%2Fpixabay.com%2Fapi%2F%3Fkey%3D58935484-00451dceb7c73ea9738908fda%26q%3Dyellow%2Bflowers%26image_type%3Dphoto%26pretty%3Dtrue&q=money&per_page=30&safesearch=true&image_type=photo&orientation=horizontal&min_width=1600
+  pixabay error american city 400 Client Error: Bad Request for url: https://pixabay.com/api/videos/?key=https%3A%2F%2Fpixabay.com%2Fapi%2F%3Fkey%3D58935484-00451dceb7c73ea9738908fda%26q%3Dyellow%2Bflowers%26image_type%3Dphoto%26pretty%3Dtrue&q=american+city&per_page=30&safesearch=true
+  pixabay error american city 400 Client Error: Bad Request for url: https://pixabay.com/api/?key=https%3A%2F%2Fpixabay.com%2Fapi%2F%3Fkey%3D58935484-00451dceb7c73ea9738908fda%26q%3Dyellow%2Bflowers%26image_type%3Dphoto%26pretty%3Dtrue&q=american+city&per_page=30&safesearch=true&image_type=photo&orientation=horizontal&min_width=1600
+  pixabay error dollar bills 400 Client Error: Bad Request for url: https://pixabay.com/api/videos/?key=https%3A%2F%2Fpixabay.com%2Fapi%2F%3Fkey%3D58935484-00451dceb7c73ea9738908fda%26q%3Dyellow%2Bflowers%26image_type%3Dphoto%26pretty%3Dtrue&q=dollar+bills&per_page=30&safesearch=true
+  pixabay error dollar bills 400 Client Error: Bad Request for url: https://pixabay.com/api/?key=https%3A%2F%2Fpixabay.com%2Fapi%2F%3Fkey%3D58935484-00451dceb7c73ea9738908fda%26q%3Dyellow%2Bflowers%26image_type%3Dphoto%26pretty%3Dtrue&q=dollar+bills&per_page=30&safesearch=true&image_type=photo&orientation=horizontal&min_width=1600
+  pixabay error office work 400 Client Error: Bad Request for url: https://pixabay.com/api/videos/?key=https%3A%2F%2Fpixabay.com%2Fapi%2F%3Fkey%3D58935484-00451dceb7c73ea9738908fda%26q%3Dyellow%2Bflowers%26image_type%3Dphoto%26pretty%3Dtrue&q=office+work&per_page=30&safesearch=true
+  pixabay error office work 400 Client Error: Bad Request for url: https://pixabay.com/api/?key=https%3A%2F%2Fpixabay.com%2Fapi%2F%3Fkey%3D58935484-00451dceb7c73ea9738908fda%26q%3Dyellow%2Bflowers%26image_type%3Dphoto%26pretty%3Dtrue&q=office+work&per_page=30&safesearch=true&image_type=photo&orientation=horizontal&min_width=1600
+  pixabay error family home 400 Client Error: Bad Request for url: https://pixabay.com/api/videos/?key=https%3A%2F%2Fpixabay.com%2Fapi%2F%3Fkey%3D58935484-00451dceb7c73ea9738908fda%26q%3Dyellow%2Bflowers%26image_type%3Dphoto%26pretty%3Dtrue&q=family+home&per_page=30&safesearch=true
+  pixabay error family home 400 Client Error: Bad Request for url: https://pixabay.com/api/?key=https%3A%2F%2Fpixabay.com%2Fapi%2F%3Fkey%3D58935484-00451dceb7c73ea9738908fda%26q%3Dyellow%2Bflowers%26image_type%3Dphoto%26pretty%3Dtrue&q=family+home&per_page=30&safesearch=true&image_type=photo&orientation=horizontal&min_width=1600
+  pixabay error busy street 400 Client Error: Bad Request for url: https://pixabay.com/api/videos/?key=https%3A%2F%2Fpixabay.com%2Fapi%2F%3Fkey%3D58935484-00451dceb7c73ea9738908fda%26q%3Dyellow%2Bflowers%26image_type%3Dphoto%26pretty%3Dtrue&q=busy+street&per_page=30&safesearch=true
+  pixabay error busy street 400 Client Error: Bad Request for url: https://pixabay.com/api/?key=https%3A%2F%2Fpixabay.com%2Fapi%2F%3Fkey%3D58935484-00451dceb7c73ea9738908fda%26q%3Dyellow%2Bflowers%26image_type%3Dphoto%26pretty%3Dtrue&q=busy+street&per_page=30&safesearch=true&image_type=photo&orientation=horizontal&min_width=1600
 Traceback (most recent call last):
   File "<frozen runpy>", line 198, in _run_module_as_main
   File "<frozen runpy>", line 88, in _run_code
   File "/home/runner/work/american-money-crisis/american-money-crisis/amc/main.py", line 114, in <module>
     main()
-  File "/home/runner/work/american-money-crisis/american-money-crisis/amc/main.py", line 78, in main
-    s = scriptmod.make_script(topic, today)
-        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/american-money-crisis/american-money-crisis/amc/script.py", line 227, in make_script
-    raw, _ = generate(SCRIPT_PROMPT.format(topic=topic, research=research, series=series,
-             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/american-money-crisis/american-money-crisis/amc/script.py", line 61, in generate
-    r = requests.post(f"{BASE}/models/{model}:generateContent", headers=_headers(), json=body, timeout=300)
-        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/api.py", line 134, in post
-    return request("post", url, data=data, json=json, **kwargs)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/api.py", line 71, in request
-    return session.request(method=method, url=url, **kwargs)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/sessions.py", line 651, in request
-    resp = self.send(prep, **send_kwargs)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/sessions.py", line 784, in send
-    r = adapter.send(request, **kwargs)
-        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/adapters.py", line 742, in send
-    raise ReadTimeout(e, request=request)
-requests.exceptions.ReadTimeout: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=300)
-result: failure | Tue Dec  1 20:43:12 UTC 2026
+  File "/home/runner/work/american-money-crisis/american-money-crisis/amc/main.py", line 83, in main
+    video, thumb = assemble.build(s, work, narration, words, video)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/american-money-crisis/american-money-crisis/amc/assemble.py", line 92, in build
+    visuals.render_beat(beat, beat["dur"], out, stock, work / "tmp")
+  File "/home/runner/work/american-money-crisis/american-money-crisis/amc/visuals.py", line 256, in render_beat
+    path, kind = stock.get(beat.get("query", "money"))
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/american-money-crisis/american-money-crisis/amc/visuals.py", line 89, in get
+    raise RuntimeError(f"No stock media found for '{query}'")
+RuntimeError: No stock media found for 'stressed man laptop'
+result: failure | Tue Dec  1 21:27:02 UTC 2026
