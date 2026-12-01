@@ -39,12 +39,10 @@ Gemini models (in order): ['gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-f
 }
 
   Google Search grounding not available on this key (free tier). Using model knowledge + live FRED data.
-  [gemini] gemini-3.8-flash ok (9840 chars)
-Writing script
   [gemini] fallback: gemini-3.8-flash: HTTP 429 {
   "error": {
     "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.8-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 11h9m8.527186849s.",
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.8-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 10h30m26.630282018s.",
     "status": "RESOURCE_EXHAUSTED",
     "details": [
       {
@@ -69,11 +67,11 @@ Writing script
             },
             "quotaValue": "20"
           }
-        ]
+       
   [gemini] fallback: gemini-3.7-flash: HTTP 429 {
   "error": {
     "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.8-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 11h8m31.683357019s.",
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.8-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 10h30m26.561739889s.",
     "status": "RESOURCE_EXHAUSTED",
     "details": [
       {
@@ -98,45 +96,15 @@ Writing script
             },
             "quotaValue": "20"
           }
-        
-  [gemini] fallback: gemini-3.6-flash: HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  [gemini] fallback: gemini-3.5-flash: HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  [gemini] fallback: gemini-3.1-pro-preview-customtools: HTTP 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-3.1-pro, description: Generate content input tokens per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-3.1-pro, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-3.1-pro, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-3.1-pro, description: Generate content input tokens per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 11h4m14.991611206s.",
-    "status": "RESOURCE_EXHAUSTED",
-    "details": [
-      {
-        "@type": "type.googleapis.com/google
-  [gemini] fallback: gemini-3.1-pro-preview: HTTP 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-3.1-pro, description: Generate content input tokens per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-3.1-pro, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-3.1-pro, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-3.1-pro, description: Generate content input tokens per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 11h4m14.866502158s.",
-    "status": "RESOURCE_EXHAUSTED",
-    "details": [
-      {
-        "@type": "type.googleapis.com/google
-  [gemini] gemini-3-flash-preview ok (18416 chars)
-Review pass 1 (words=1302)
+       
+  [gemini] gemini-3.6-flash ok (8788 chars)
+Writing script
+  [gemini] gemini-3.8-flash ok (16916 chars)
+Review pass 1 (words=1393)
   [gemini] fallback: gemini-3.8-flash: HTTP 429 {
   "error": {
     "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.8-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 11h3m10.188921582s.",
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.8-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 10h26m38.570795842s.",
     "status": "RESOURCE_EXHAUSTED",
     "details": [
       {
@@ -161,11 +129,11 @@ Review pass 1 (words=1302)
             },
             "quotaValue": "20"
           }
-        
+       
   [gemini] fallback: gemini-3.7-flash: HTTP 429 {
   "error": {
     "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.8-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 11h2m36.511676038s.",
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.8-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 10h26m38.496672024s.",
     "status": "RESOURCE_EXHAUSTED",
     "details": [
       {
@@ -190,63 +158,58 @@ Review pass 1 (words=1302)
             },
             "quotaValue": "20"
           }
-        
-  [gemini] fallback: gemini-3.6-flash: HTTP 503 {
+       
+  [gemini] fallback: gemini-3.6-flash: HTTP 429 {
   "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  [gemini] gemini-3.5-flash: network/timeout HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=480)
-  [gemini] gemini-3.5-flash ok (15598 chars)
-Final words: 1386 sections: 8
-  tts retry 0 The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md
-  tts retry 1 The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md
-  voice s0: 63.2s
-  tts retry 0 The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md
-  voice s1: 76.2s
-  voice s2: 71.6s
-  tts retry 0 The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md
-  voice s3: 59.5s
-  voice s4: 65.7s
-  tts retry 0 The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md
-  voice s5: 70.8s
-  voice s6: 74.7s
-  voice s7: 54.7s
-  pixabay error stressed man laptop 400 Client Error: Bad Request for url: https://pixabay.com/api/videos/?key=https%3A%2F%2Fpixabay.com%2Fapi%2F%3Fkey%3D58935484-00451dceb7c73ea9738908fda%26q%3Dyellow%2Bflowers%26image_type%3Dphoto%26pretty%3Dtrue&q=stressed+man+laptop&per_page=30&safesearch=true
-  pixabay error stressed man laptop 400 Client Error: Bad Request for url: https://pixabay.com/api/?key=https%3A%2F%2Fpixabay.com%2Fapi%2F%3Fkey%3D58935484-00451dceb7c73ea9738908fda%26q%3Dyellow%2Bflowers%26image_type%3Dphoto%26pretty%3Dtrue&q=stressed+man+laptop&per_page=30&safesearch=true&image_type=photo&orientation=horizontal&min_width=1600
-  pixabay error stressed man 400 Client Error: Bad Request for url: https://pixabay.com/api/videos/?key=https%3A%2F%2Fpixabay.com%2Fapi%2F%3Fkey%3D58935484-00451dceb7c73ea9738908fda%26q%3Dyellow%2Bflowers%26image_type%3Dphoto%26pretty%3Dtrue&q=stressed+man&per_page=30&safesearch=true
-  pixabay error stressed man 400 Client Error: Bad Request for url: https://pixabay.com/api/?key=https%3A%2F%2Fpixabay.com%2Fapi%2F%3Fkey%3D58935484-00451dceb7c73ea9738908fda%26q%3Dyellow%2Bflowers%26image_type%3Dphoto%26pretty%3Dtrue&q=stressed+man&per_page=30&safesearch=true&image_type=photo&orientation=horizontal&min_width=1600
-  pixabay error laptop 400 Client Error: Bad Request for url: https://pixabay.com/api/videos/?key=https%3A%2F%2Fpixabay.com%2Fapi%2F%3Fkey%3D58935484-00451dceb7c73ea9738908fda%26q%3Dyellow%2Bflowers%26image_type%3Dphoto%26pretty%3Dtrue&q=laptop&per_page=30&safesearch=true
-  pixabay error laptop 400 Client Error: Bad Request for url: https://pixabay.com/api/?key=https%3A%2F%2Fpixabay.com%2Fapi%2F%3Fkey%3D58935484-00451dceb7c73ea9738908fda%26q%3Dyellow%2Bflowers%26image_type%3Dphoto%26pretty%3Dtrue&q=laptop&per_page=30&safesearch=true&image_type=photo&orientation=horizontal&min_width=1600
-  pixabay error money 400 Client Error: Bad Request for url: https://pixabay.com/api/videos/?key=https%3A%2F%2Fpixabay.com%2Fapi%2F%3Fkey%3D58935484-00451dceb7c73ea9738908fda%26q%3Dyellow%2Bflowers%26image_type%3Dphoto%26pretty%3Dtrue&q=money&per_page=30&safesearch=true
-  pixabay error money 400 Client Error: Bad Request for url: https://pixabay.com/api/?key=https%3A%2F%2Fpixabay.com%2Fapi%2F%3Fkey%3D58935484-00451dceb7c73ea9738908fda%26q%3Dyellow%2Bflowers%26image_type%3Dphoto%26pretty%3Dtrue&q=money&per_page=30&safesearch=true&image_type=photo&orientation=horizontal&min_width=1600
-  pixabay error american city 400 Client Error: Bad Request for url: https://pixabay.com/api/videos/?key=https%3A%2F%2Fpixabay.com%2Fapi%2F%3Fkey%3D58935484-00451dceb7c73ea9738908fda%26q%3Dyellow%2Bflowers%26image_type%3Dphoto%26pretty%3Dtrue&q=american+city&per_page=30&safesearch=true
-  pixabay error american city 400 Client Error: Bad Request for url: https://pixabay.com/api/?key=https%3A%2F%2Fpixabay.com%2Fapi%2F%3Fkey%3D58935484-00451dceb7c73ea9738908fda%26q%3Dyellow%2Bflowers%26image_type%3Dphoto%26pretty%3Dtrue&q=american+city&per_page=30&safesearch=true&image_type=photo&orientation=horizontal&min_width=1600
-  pixabay error dollar bills 400 Client Error: Bad Request for url: https://pixabay.com/api/videos/?key=https%3A%2F%2Fpixabay.com%2Fapi%2F%3Fkey%3D58935484-00451dceb7c73ea9738908fda%26q%3Dyellow%2Bflowers%26image_type%3Dphoto%26pretty%3Dtrue&q=dollar+bills&per_page=30&safesearch=true
-  pixabay error dollar bills 400 Client Error: Bad Request for url: https://pixabay.com/api/?key=https%3A%2F%2Fpixabay.com%2Fapi%2F%3Fkey%3D58935484-00451dceb7c73ea9738908fda%26q%3Dyellow%2Bflowers%26image_type%3Dphoto%26pretty%3Dtrue&q=dollar+bills&per_page=30&safesearch=true&image_type=photo&orientation=horizontal&min_width=1600
-  pixabay error office work 400 Client Error: Bad Request for url: https://pixabay.com/api/videos/?key=https%3A%2F%2Fpixabay.com%2Fapi%2F%3Fkey%3D58935484-00451dceb7c73ea9738908fda%26q%3Dyellow%2Bflowers%26image_type%3Dphoto%26pretty%3Dtrue&q=office+work&per_page=30&safesearch=true
-  pixabay error office work 400 Client Error: Bad Request for url: https://pixabay.com/api/?key=https%3A%2F%2Fpixabay.com%2Fapi%2F%3Fkey%3D58935484-00451dceb7c73ea9738908fda%26q%3Dyellow%2Bflowers%26image_type%3Dphoto%26pretty%3Dtrue&q=office+work&per_page=30&safesearch=true&image_type=photo&orientation=horizontal&min_width=1600
-  pixabay error family home 400 Client Error: Bad Request for url: https://pixabay.com/api/videos/?key=https%3A%2F%2Fpixabay.com%2Fapi%2F%3Fkey%3D58935484-00451dceb7c73ea9738908fda%26q%3Dyellow%2Bflowers%26image_type%3Dphoto%26pretty%3Dtrue&q=family+home&per_page=30&safesearch=true
-  pixabay error family home 400 Client Error: Bad Request for url: https://pixabay.com/api/?key=https%3A%2F%2Fpixabay.com%2Fapi%2F%3Fkey%3D58935484-00451dceb7c73ea9738908fda%26q%3Dyellow%2Bflowers%26image_type%3Dphoto%26pretty%3Dtrue&q=family+home&per_page=30&safesearch=true&image_type=photo&orientation=horizontal&min_width=1600
-  pixabay error busy street 400 Client Error: Bad Request for url: https://pixabay.com/api/videos/?key=https%3A%2F%2Fpixabay.com%2Fapi%2F%3Fkey%3D58935484-00451dceb7c73ea9738908fda%26q%3Dyellow%2Bflowers%26image_type%3Dphoto%26pretty%3Dtrue&q=busy+street&per_page=30&safesearch=true
-  pixabay error busy street 400 Client Error: Bad Request for url: https://pixabay.com/api/?key=https%3A%2F%2Fpixabay.com%2Fapi%2F%3Fkey%3D58935484-00451dceb7c73ea9738908fda%26q%3Dyellow%2Bflowers%26image_type%3Dphoto%26pretty%3Dtrue&q=busy+street&per_page=30&safesearch=true&image_type=photo&orientation=horizontal&min_width=1600
-Traceback (most recent call last):
-  File "<frozen runpy>", line 198, in _run_module_as_main
-  File "<frozen runpy>", line 88, in _run_code
-  File "/home/runner/work/american-money-crisis/american-money-crisis/amc/main.py", line 114, in <module>
-    main()
-  File "/home/runner/work/american-money-crisis/american-money-crisis/amc/main.py", line 83, in main
-    video, thumb = assemble.build(s, work, narration, words, video)
-                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/american-money-crisis/american-money-crisis/amc/assemble.py", line 92, in build
-    visuals.render_beat(beat, beat["dur"], out, stock, work / "tmp")
-  File "/home/runner/work/american-money-crisis/american-money-crisis/amc/visuals.py", line 256, in render_beat
-    path, kind = stock.get(beat.get("query", "money"))
-                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/american-money-crisis/american-money-crisis/amc/visuals.py", line 89, in get
-    raise RuntimeError(f"No stock media found for '{query}'")
-RuntimeError: No stock media found for 'stressed man laptop'
-result: failure | Tue Dec  1 21:27:02 UTC 2026
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.6-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 10h26m38.36646587s.",
+    "status": "RESOURCE_EXHAUSTED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.Help",
+        "links": [
+          {
+            "description": "Learn more about Gemini API quotas",
+            "url": "https://aistudio.google.com/docs/rate-limits"
+          }
+        ]
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.QuotaFailure",
+        "violations": [
+          {
+            "description": "Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.",
+            "quotaMetric": "generativelanguage.googleapis.com/generate_content_free_tier_requests",
+            "quotaId": "GenerateRequestsPerDayPerProjectPerModel-FreeTier",
+            "quotaDimensions": {
+              "model": "gemini-3.6-flash",
+              "location": "global"
+            },
+            "quotaValue": "20"
+          }
+        
+  [gemini] gemini-3.5-flash ok (18103 chars)
+Final words: 1612 sections: 8
+  voice s0: 55.5s
+  voice s1: 77.3s
+  tts retry 0 The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is us
+  voice s2: 90.8s
+  tts retry 0 The service closed the connection before it finished sending the audio, so the audio is truncated (close code 1006, rece
+  voice s3: 91.4s
+  voice s4: 95.4s
+  voice s5: 89.3s
+  tts retry 0 The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is us
+  voice s6: 84.1s
+  voice s7: 50.4s
+  visuals s0: 9 beats
+  visuals s1: 12 beats
+  visuals s2: 14 beats
+  visuals s3: 15 beats
+  visuals s4: 15 beats
+  visuals s5: 14 beats
+  visuals s6: 13 beats
+  visuals s7: 8 beats
+Uploading media to Zernio
+Zernio post: 6b0f45daa01d80cbd81c4209
+DONE Why Your Credit Score Drops Even When You Pay Your Bills on Time https://www.youtube.com/watch?v=SVx--EBaSqc
+result: success | Tue Dec  1 22:11:20 UTC 2026
