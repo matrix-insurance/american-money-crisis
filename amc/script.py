@@ -58,7 +58,14 @@ def generate(prompt, search=False, json_mode=False, temperature=0.8, quick=False
     models = _candidate_models()[:2] if quick else _candidate_models()
     for model in models:
         for attempt in range(1 if quick else 3):
-            r = requests.post(f"{BASE}/models/{model}:generateContent", headers=_headers(), json=body, timeout=300)
+            try:
+                r = requests.post(f"{BASE}/models/{model}:generateContent", headers=_headers(), json=body,
+                                  timeout=480)
+            except requests.RequestException as e:
+                last = f"{model}: network/timeout {e}"
+                print("  [gemini]", last[:200])
+                time.sleep(10)
+                continue
             if r.status_code == 200:
                 data = r.json()
                 cands = data.get("candidates") or []
