@@ -71,12 +71,14 @@ def main():
     outdir = config.OUTPUT / f"{today}-{slug}"
     outdir.mkdir(parents=True, exist_ok=True)
 
-    sp = work / "script.json"
+    sp = config.ROOT / "cache" / f"{slug}.json"  # committed, so a failed run does not redo the script
+    sp.parent.mkdir(exist_ok=True)
     if sp.exists():
         s = json.loads(sp.read_text())
     else:
         s = scriptmod.make_script(topic, today)
         sp.write_text(json.dumps(s, indent=2))
+    (work / "script.json").write_text(json.dumps(s, indent=2))
 
     narration, words, total = voice.narrate(s, work)
     video = work / "video.mp4"

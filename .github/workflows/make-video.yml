@@ -82,6 +82,6 @@ jobs:
           echo "result: ${{ job.status }} | $(date -u)" >> logs/last-run.log || true
           git config user.name "amc-bot"
           git config user.email "amc-bot@users.noreply.github.com"
-          for p in output topics.csv logs; do [ -e "$p" ] && git add "$p"; done
+          for p in output topics.csv logs cache; do [ -e "$p" ] && git add "$p"; done
           git commit -m "Video: $(ls -t output | head -1)" || echo "nothing to commit"
           git pull --rebase -q && git push

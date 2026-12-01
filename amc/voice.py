@@ -45,7 +45,8 @@ def narrate(script, work):
                 if duration(mp3) > 1:
                     break
             except Exception as e:  # network hiccups
-                print("  tts retry", attempt, e)
+                print("  tts retry", attempt, str(e)[:120])
+                import time; time.sleep(3 + attempt * 5)
         else:
             raise RuntimeError(f"TTS failed for section {i}")
         subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(mp3), "-af", f"apad=pad_dur={PAUSE}",

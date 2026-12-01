@@ -1,5 +1,6 @@
 """Visual beats: Pixabay stock video/photos, animated FRED charts, stat and title cards."""
 import hashlib
+import re
 import math
 import subprocess
 from pathlib import Path
@@ -24,7 +25,9 @@ class Stock:
         self.cache = cache
         self.cache.mkdir(parents=True, exist_ok=True)
         self.used = set()
-        self.key = config.env("PIXABAY_API_KEY")
+        raw = config.env("PIXABAY_API_KEY")
+        m = re.search(r"key=([^&\s]+)", raw)
+        self.key = m.group(1) if m else raw  # accepts a bare key or a pasted API URL
         self._results = {}
 
     def _search(self, kind, query):
@@ -39,7 +42,7 @@ class Stock:
                 r.raise_for_status()
                 self._results[k] = r.json().get("hits", [])
             except Exception as e:
-                print("  pixabay error", query, e)
+                print("  pixabay error", query, str(e).split(" for url")[0])
                 self._results[k] = []
         return self._results[k]
 
