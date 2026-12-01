@@ -45,7 +45,7 @@ def _candidate_models():
     return _MODELS
 
 
-def generate(prompt, search=False, json_mode=False, temperature=0.8):
+def generate(prompt, search=False, json_mode=False, temperature=0.8, quick=False):
     body = {
         "contents": [{"role": "user", "parts": [{"text": prompt}]}],
         "generationConfig": {"temperature": temperature, "maxOutputTokens": 16384},
@@ -55,8 +55,9 @@ def generate(prompt, search=False, json_mode=False, temperature=0.8):
     if json_mode:
         body["generationConfig"]["responseMimeType"] = "application/json"
     last = None
-    for model in _candidate_models():
-        for attempt in range(3):
+    models = _candidate_models()[:2] if quick else _candidate_models()
+    for model in models:
+        for attempt in range(1 if quick else 3):
             r = requests.post(f"{BASE}/models/{model}:generateContent", headers=_headers(), json=body, timeout=300)
             if r.status_code == 200:
                 data = r.json()
@@ -158,6 +159,13 @@ Return ONLY JSON:
 }}"""
 
 
+NO_SEARCH_NOTE = """
+
+IMPORTANT: you cannot browse right now. For anything that changes often (rates, prices, averages, limits)
+use ONLY the LIVE US DATA above, or describe it without a precise number. Stable rules (how credit scores,
+taxes, loans work; long-standing laws) are fine. Mark yearly thresholds with the year you know them for and
+say "check the current figure" where it matters. Never invent statistics."""
+
 REVIEW_PROMPT = """You are a strict editor and fact-checker for a finance YouTube channel.
 Compare the SCRIPT JSON to the RESEARCH BRIEF.
 Fix in place:
@@ -178,6 +186,27 @@ SCRIPT JSON:
 {script}"""
 
 
+def fred_snapshot():
+    import requests as rq
+    lines = []
+    for sid, (label, mode) in config.FRED_SERIES.items():
+        try:
+            r = rq.get("https://api.stlouisfed.org/fred/series/observations",
+                       params={"series_id": sid, "api_key": config.env("FRED_API_KEY"), "file_type": "json",
+                               "sort_order": "desc", "limit": 14}, timeout=30)
+            obs = [o for o in r.json()["observations"] if o["value"] not in (".", "")]
+            d, v = obs[0]["date"], float(obs[0]["value"])
+            if mode == "yoy":
+                prev = next((float(o["value"]) for o in obs if o["date"][:4] == str(int(d[:4]) - 1) and o["date"][5:] == d[5:]), None)
+                if not prev:
+                    continue
+                v = (v / prev - 1) * 100
+            lines.append(f"- {label}: {v:,.2f} (as of {d}, FRED {sid})")
+        except Exception as e:
+            print("  fred snapshot skip", sid, e)
+    return "\n".join(lines)
+
+
 def word_count(script):
     return sum(len(s["narration"].split()) for s in script["sections"])
 
@@ -185,7 +214,15 @@ def word_count(script):
 def make_script(topic, today):
     series = ", ".join(f"{k} ({v[0]})" for k, v in config.FRED_SERIES.items())
     print("Researching:", topic)
-    research, grounded = generate(RESEARCH_PROMPT.format(topic=topic, today=today), search=True, temperature=0.4)
+    snapshot = fred_snapshot()
+    rp = RESEARCH_PROMPT.format(topic=topic, today=today) + "\n\nLIVE US DATA (FRED, use these exact figures for current numbers):\n" + snapshot
+    try:
+        research, grounded = generate(rp, search=True, temperature=0.4, quick=True)
+    except RuntimeError as e:
+        print("  Google Search grounding not available on this key (free tier). Using model knowledge + live FRED data.")
+        research, grounded = generate(rp + NO_SEARCH_NOTE, temperature=0.3)
+        grounded = []
+    research = "LIVE FRED DATA:\n" + snapshot + "\n\n" + research
     print("Writing script")
     raw, _ = generate(SCRIPT_PROMPT.format(topic=topic, research=research, series=series,
                                            min_words=config.MIN_WORDS, max_words=config.MAX_WORDS),
