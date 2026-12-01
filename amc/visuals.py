@@ -301,12 +301,12 @@ def thumbnail(script, stock: Stock, out_jpg: Path):
     d = ImageDraw.Draw(img)
     text = script.get("thumbnail_text", "MONEY TRAP").upper()
     font, lines = _fit_lines(d, text, lambda s: _font(s), 700, 170, 80, 3)
-    y = (th - len(lines) * (font.size + 8)) / 2
+    y = (th - len(lines) * (font.size + 8)) / 2 - 20
     for i, l in enumerate(lines):
         color = config.GOLD if i == len(lines) - 1 else config.WHITE
         d.text((60, y), l, font=font, fill=color, stroke_width=6, stroke_fill="black")
         y += font.size + 8
-    d.rectangle([60, y + 10, 260, y + 26], fill=config.RED)
+    d.rectangle([60, y + 40, 260, y + 56], fill=config.RED)
     img = img.filter(ImageFilter.UnsharpMask(radius=2, percent=60))
     img.save(out_jpg, quality=90)
     return out_jpg

@@ -122,7 +122,7 @@ Write plain text with headings. End with a line "SOURCES:" listing the organizat
 
 SCRIPT_PROMPT = """You write long-form YouTube scripts for "American Money Crisis" (faceless channel: narrator
 voice + stock footage + data charts). Audience: everyday Americans and immigrants new to the US money system.
-Tone: calm, clear, a little urgent, never fear-mongering, never clickbait lies. Plain 8th-grade English,
+Tone: calm, clear, a little urgent, never fear-mongering, never clickbait lies. Never claim a specific point drop ("up to 45 points") or legal claim unless it is in the research brief. Plain 8th-grade English,
 short sentences, talk directly to "you". No filler like "In today's video", "buckle up", "let's dive in",
 "delve", "game-changer", "in conclusion". No em dashes.
 
