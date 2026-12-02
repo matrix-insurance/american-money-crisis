@@ -148,26 +148,34 @@ def _bg():
     return img
 
 
+def _draw_center(d, text, font, y_top, fill, **kw):
+    """Draw text horizontally centered with its real ink box starting at y_top; returns ink bottom."""
+    l, t, r, b = d.textbbox((0, 0), text, font=font, stroke_width=kw.get("stroke_width", 0))
+    d.text(((W - (r - l)) / 2 - l, y_top - t), text, font=font, fill=fill, **kw)
+    return y_top + (b - t)
+
+
 def stat_card(beat, out_png):
     img = _bg()
     d = ImageDraw.Draw(img)
     d.rectangle([0, 0, 24, H], fill=config.RED)
-    font, lines = _fit_lines(d, beat.get("big", ""), lambda s: _font(s), W - 300, 300, 120, 1)
-    y = H // 2 - 220
-    for l in lines:
-        tw = d.textlength(l, font=font)
-        d.text(((W - tw) / 2, y), l, font=font, fill=config.GOLD)
-        y += font.size + 10
-    lf, llines = _fit_lines(d, beat.get("label", ""), lambda s: _font(s, head=False), W - 360, 70, 44, 2)
-    y += 30
-    for l in llines:
-        tw = d.textlength(l, font=lf)
-        d.text(((W - tw) / 2, y), l, font=lf, fill=config.WHITE)
-        y += lf.size + 14
+    big = beat.get("big", "")
+    font, _ = _fit_lines(d, big, lambda s: _font(s), W - 300, 280, 110, 1)
+    lf, llines = _fit_lines(d, beat.get("label", ""), lambda s: _font(s, head=False), W - 420, 64, 40, 2)
+    # measure block, keep it above the caption zone (bottom ~ 900px)
+    bl, bt, br, bb = d.textbbox((0, 0), big, font=font)
+    big_h = bb - bt
+    line_h = [d.textbbox((0, 0), l, font=lf)[3] - d.textbbox((0, 0), l, font=lf)[1] for l in llines]
+    block = big_h + 60 + sum(line_h) + 18 * (len(llines) - 1)
+    y = max(90, (860 - block) / 2)
+    y = _draw_center(d, big, font, y, config.GOLD, stroke_width=3, stroke_fill="#000000")
+    y += 60
+    for l, h in zip(llines, line_h):
+        _draw_center(d, l, lf, y, config.WHITE)
+        y += h + 18
     if beat.get("source"):
-        sf = _font(34, head=False)
-        s = "Source: " + beat["source"]
-        d.text(((W - d.textlength(s, font=sf)) / 2, H - 120), s, font=sf, fill=config.GREY)
+        sf = _font(30, head=False)
+        _draw_center(d, "Source: " + beat["source"], sf, min(y + 30, 880), config.GREY)
     img.save(out_png)
 
 
@@ -177,7 +185,7 @@ def title_card(beat, out_png, number=None):
     text = beat.get("text", "").upper()
     font, lines = _fit_lines(d, text, lambda s: _font(s), W - 360, 170, 80, 3)
     total = len(lines) * (font.size + 16)
-    y = (H - total) / 2
+    y = (860 - total) / 2 + 40
     bar_y = y - 50
     d.rectangle([(W - 220) / 2, bar_y, (W + 220) / 2, bar_y + 14], fill=config.RED)
     for l in lines:
@@ -254,7 +262,7 @@ def render_beat(beat, dur, out_mp4: Path, stock: Stock, tmp: Path):
     if t in ("stat", "title"):
         png = tmp / (out_mp4.stem + ".png")
         (stat_card if t == "stat" else title_card)(beat, png)
-        _ken_burns(png, frames, out_mp4, zoom_speed=0.0004)
+        _punch_in(png, frames, out_mp4)
         return
     path, kind = stock.get(beat.get("query", "money"))
     if kind == "photo":
@@ -263,6 +271,15 @@ def render_beat(beat, dur, out_mp4: Path, stock: Stock, tmp: Path):
         subprocess.run(["ffmpeg", "-y", "-v", "error", "-stream_loop", "-1", "-i", str(path),
                         "-vf", f"{vf_cover},fps={FPS},eq=brightness=-0.03:saturation=1.05",
                         "-frames:v", str(frames), *X264, str(out_mp4)], check=True)
+
+
+def _punch_in(img_path, frames, out_mp4):
+    """Card 'pops' in (fast zoom-out over 8 frames) then drifts slowly: feels alive, not static."""
+    z = "if(lte(on,8),1.22-0.22*on/8,1+0.0005*(on-8))"
+    vf = (f"scale={W * 2}:{H * 2},zoompan=z='{z}':d={frames}:x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)'"
+          f":s={W}x{H}:fps={FPS},setsar=1")
+    subprocess.run(["ffmpeg", "-y", "-v", "error", "-loop", "1", "-i", str(img_path), "-vf", vf,
+                    "-frames:v", str(frames), *X264, str(out_mp4)], check=True)
 
 
 def _ken_burns(img_path, frames, out_mp4, zoom_speed=0.0007):

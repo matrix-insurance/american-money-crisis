@@ -12,14 +12,14 @@ CHANNEL_NAME = "American Money Crisis"
 # Voice: natural US male narrator. Alternatives: en-US-ChristopherNeural,
 # en-US-BrianMultilingualNeural, en-US-AvaMultilingualNeural (female).
 VOICE = os.environ.get("VOICE", "en-US-AndrewMultilingualNeural")
-VOICE_RATE = os.environ.get("VOICE_RATE", "+4%")
+VOICE_RATE = os.environ.get("VOICE_RATE", "+10%")
 
 # Script length: ~1,350-1,600 words is about 9-11 minutes of narration.
 MIN_WORDS = int(os.environ.get("MIN_WORDS", "1300"))
 MAX_WORDS = int(os.environ.get("MAX_WORDS", "1700"))
 
 W, H, FPS = 1920, 1080, 30
-SECONDS_PER_BEAT = 6.5  # a new visual roughly every 6-7 seconds keeps attention
+SECONDS_PER_BEAT = 4.8  # a new visual roughly every 6-7 seconds keeps attention
 
 # Brand colors
 NAVY = "#0b1d33"

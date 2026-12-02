@@ -43,13 +43,14 @@ def _ass_time(t):
 
 
 def captions(words, out_ass: Path):
+    """Short phrase captions (max ~5 words), break at punctuation, numbers highlighted in gold."""
     groups, cur = [], []
     for w in words:
-        if cur and (len(cur) >= 6 or w["end"] - cur[0]["start"] > 2.4 or w["start"] - cur[-1]["end"] > 0.45):
+        if cur and (len(cur) >= 5 or w["end"] - cur[0]["start"] > 2.0 or w["start"] - cur[-1]["end"] > 0.35):
             groups.append(cur)
             cur = []
         cur.append(w)
-        if w["text"].endswith((".", "?", "!")):
+        if w["text"].endswith((".", "?", "!", ",", ":", ";")) and len(cur) >= 2:
             groups.append(cur)
             cur = []
     if cur:
@@ -62,21 +63,38 @@ WrapStyle: 0
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: Cap,DejaVu Sans,58,&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,1,0,0,0,100,100,0,0,3,14,0,2,200,200,70,1
+Style: Cap,DejaVu Sans,62,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,1,0,0,0,100,100,0,0,1,5,2,2,200,200,80,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 """
+    import re as _re
     lines = []
     for i, g in enumerate(groups):
         start = g[0]["start"]
-        end = g[-1]["end"] + 0.15
+        end = g[-1]["end"] + 0.12
         if i + 1 < len(groups):
             end = min(end, groups[i + 1][0]["start"])
-        text = " ".join(w["text"] for w in g).replace("{", "(").replace("}", ")")
-        lines.append(f"Dialogue: 0,{_ass_time(start)},{_ass_time(end)},Cap,,0,0,0,,{text}")
+        toks = []
+        for w in g:
+            t = w["text"].replace("{", "(").replace("}", ")")
+            if _re.search(r"\d", t):
+                t = "{\\c&H00B4F4&}" + t + "{\\c&HFFFFFF&}"  # gold numbers
+            toks.append(t)
+        pop = "{\\fscx92\\fscy92\\t(0,90,\\fscx100\\fscy100)}"
+        lines.append(f"Dialogue: 0,{_ass_time(start)},{_ass_time(end)},Cap,,0,0,0,,{pop}" + " ".join(toks))
     out_ass.write_text(head + "\n".join(lines) + "\n")
     return out_ass
+
+
+def whoosh(path: Path):
+    """Procedural whoosh SFX (filtered noise sweep), no licensing issues."""
+    if not path.exists():
+        subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "lavfi", "-i",
+                        "anoisesrc=color=pink:duration=0.6:amplitude=0.6", "-af",
+                        "highpass=f=300,lowpass=f=5000,afade=t=in:d=0.25,afade=t=out:st=0.3:d=0.3,volume=0.5",
+                        "-ar", "48000", "-ac", "2", str(path)], check=True)
+    return path
 
 
 def build(script, work: Path, narration: Path, words, out_mp4: Path):
@@ -96,15 +114,40 @@ def build(script, work: Path, narration: Path, words, out_mp4: Path):
     lst.write_text("".join(f"file '{p}'\n" for p in order))
     ass = captions(words, work / "captions.ass")
 
+    # whoosh on title/stat/chart beats (pattern interrupts)
+    sfx_times, t = [], 0.0
+    for sec in script["sections"]:
+        for b in sec["beats"]:
+            if b["type"] in ("title", "stat", "chart") and t > 1:
+                sfx_times.append(max(0.0, t - 0.25))
+            t += b["dur"]
+    sfx = whoosh(work / "whoosh.wav")
     music = sorted(p for p in MUSIC_DIR.glob("*") if p.suffix.lower() in (".mp3", ".wav", ".m4a")) \
         if MUSIC_DIR.exists() else []
     cmd = ["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", str(lst), "-i", str(narration)]
+    inputs, mix = 2, ["[1:a]"]
+    parts = []
     if music:
         cmd += ["-stream_loop", "-1", "-i", str(random.choice(music))]
-        afilter = ("[2:a]volume=0.07,afade=t=in:d=2[m];[1:a][m]amix=inputs=2:duration=first:normalize=0,"
-                   "loudnorm=I=-14:TP=-1.5:LRA=11[a]")
+        parts.append(f"[{inputs}:a]volume=0.16,afade=t=in:d=2[m]")
+        mix.append("[m]")
+        inputs += 1
+    if sfx_times:
+        cmd += ["-i", str(sfx)]
+        n = len(sfx_times)
+        split = "".join(f"[s{i}]" for i in range(n))
+        parts.append(f"[{inputs}:a]volume=0.55,asplit={n}{split}" if n > 1 else f"[{inputs}:a]volume=0.55[s0]")
+        for i, st in enumerate(sfx_times):
+            ms = int(st * 1000)
+            parts.append(f"[s{i}]adelay={ms}|{ms}[d{i}]")
+            mix.append(f"[d{i}]")
+        inputs += 1
+    if len(mix) > 1:
+        parts.append("".join(mix) + f"amix=inputs={len(mix)}:duration=first:normalize=0,"
+                     "loudnorm=I=-14:TP=-1.5:LRA=11[a]")
     else:
-        afilter = "[1:a]loudnorm=I=-14:TP=-1.5:LRA=11[a]"
+        parts.append("[1:a]loudnorm=I=-14:TP=-1.5:LRA=11[a]")
+    afilter = ";".join(parts)
     cmd += ["-filter_complex", f"[0:v]ass={ass}[v];{afilter}", "-map", "[v]", "-map", "[a]",
             "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p",
             "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-shortest", "-movflags", "+faststart", str(out_mp4)]

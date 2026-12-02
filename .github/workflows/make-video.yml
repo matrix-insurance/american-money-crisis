@@ -14,7 +14,7 @@ on:
   push:
     branches: [main]
     paths: ["triggers/run.txt"]   # edit this file to start a run (first line = optional topic)
-  schedule:
+  # schedule:   # paused until the new style is approved
     # Mon, Wed, Fri at 9:00 AM Pakistan time (04:00 UTC)
     # - cron: "0 4 * * 1,3,5"   # paused until the new style is approved
 
