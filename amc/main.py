@@ -60,6 +60,10 @@ def main():
     ap.add_argument("--topic", default="")
     ap.add_argument("--no-upload", action="store_true")
     a = ap.parse_args()
+    if a.topic.strip().upper().startswith("THUMB"):
+        from . import thumbs
+        thumbs.run_job()
+        raise SystemExit(0)
     if a.topic.strip().upper().startswith("SAMPLES"):
         from . import samples
         samples.run()
