@@ -19,11 +19,12 @@ TTS_MODELS = ["gemini-3.8-flash-tts", "gemini-3.1-flash-tts-preview", "gemini-3.
 BASE = "https://generativelanguage.googleapis.com/v1beta"
 
 NOTES = ("### DIRECTOR'S NOTES\n"
-         "Style: top YouTube documentary narrator for a US money channel. Confident, warm, slightly urgent, "
-         "conversational American English, like telling a friend a story they need to hear. Punch key words and "
-         "numbers, short natural pauses before reveals, curious tone on questions. Never robotic, never "
-         "announcer-like, never sing-song.\n"
-         "Pace: engaging and steady, about 155 words per minute.\n"
+         "Style: high-energy, motivating YouTube money narrator, like a coach who genuinely wants the listener to win. "
+         "Excited, punchy, upbeat American delivery with real emotion: shock on surprising facts, urgency on "
+         "warnings, big confident lift on solutions and the final takeaways. Smile in the voice. Stress key words and "
+         "numbers hard, quick dramatic pause before each reveal. Never flat, never monotone, never sleepy, never "
+         "announcer-like.\n"
+         "Pace: lively and fast, about 170 words per minute, slowing slightly only on the big reveal lines.\n"
          "Read ONLY the transcript below, word for word, nothing else.\n\n#### TRANSCRIPT\n")
 
 

@@ -123,6 +123,8 @@ Write plain text with headings. End with a line "SOURCES:" listing the organizat
 SCRIPT_PROMPT = """You write long-form YouTube scripts for "American Money Crisis", a faceless documentary-style
 finance channel (narrator voice + stock footage + data charts). Audience: everyday Americans and immigrants new to
 the US money system. Your scripts must feel like a gripping mini-documentary, NOT a lecture or a blog post read aloud.
+Energy: exciting and motivating. The viewer should finish feeling "I can actually do this": empowering
+language, wins and quick action steps, momentum building toward the end, never doom-and-gloom.
 
 TOPIC: "{topic}"
 
