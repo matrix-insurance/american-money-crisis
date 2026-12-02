@@ -48,7 +48,7 @@ def _candidate_models():
 def generate(prompt, search=False, json_mode=False, temperature=0.8, quick=False):
     body = {
         "contents": [{"role": "user", "parts": [{"text": prompt}]}],
-        "generationConfig": {"temperature": temperature, "maxOutputTokens": 16384},
+        "generationConfig": {"temperature": temperature, "maxOutputTokens": 32768},
     }
     if search:
         body["tools"] = [{"google_search": {}}]
@@ -249,7 +249,14 @@ def make_script(topic, today):
     raw, _ = generate(SCRIPT_PROMPT.format(topic=topic, research=research, series=series,
                                            min_words=config.MIN_WORDS, max_words=config.MAX_WORDS),
                       json_mode=True, temperature=0.9)
-    script = _json(raw)
+    try:
+        script = _json(raw)
+    except Exception:
+        print("  script JSON invalid, retrying once")
+        raw, _ = generate(SCRIPT_PROMPT.format(topic=topic, research=research, series=series,
+                                               min_words=config.MIN_WORDS, max_words=config.MAX_WORDS),
+                          json_mode=True, temperature=0.8)
+        script = _json(raw)
     for i in range(2):
         words = word_count(script)
         print(f"Review pass {i + 1} (words={words})")
@@ -257,7 +264,14 @@ def make_script(topic, today):
                                                series=series, min_words=config.MIN_WORDS,
                                                max_words=config.MAX_WORDS),
                           json_mode=True, temperature=0.5)
-        script = _json(raw)
+        try:
+            fixed = _json(raw)
+            if len(fixed.get("sections", [])) >= len(script["sections"]) - 1 and word_count(fixed) > words * 0.7:
+                script = fixed
+            else:
+                print("  review output looked truncated; keeping previous version")
+        except Exception as e:
+            print("  review output not valid JSON; keeping previous version:", str(e)[:120])
         if config.MIN_WORDS * 0.9 <= word_count(script) <= config.MAX_WORDS * 1.1:
             break
     script["topic"] = topic
