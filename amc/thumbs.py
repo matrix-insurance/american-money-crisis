@@ -77,6 +77,7 @@ def _arrow(d, x, y, size, color, up=True):
 def render(spec, person=None):
     accent = spec.get("accent", "gold")
     img = _background(accent)
+    px = TW
     if person is not None:
         h = int(TH * 1.02)
         w = int(person.width * h / person.height)
@@ -84,11 +85,12 @@ def render(spec, person=None):
         alpha = p.split()[-1]
         outline = alpha.filter(ImageFilter.MaxFilter(17))
         shadow = alpha.filter(ImageFilter.GaussianBlur(25))
-        x = TW - w + int(w * 0.08)
+        x = max(TW - w + int(w * 0.08), 700)
         y = TH - h + 10
         img.paste((0, 0, 0), (x + 12, y + 12), shadow)
         img.paste((255, 255, 255), (x, y), outline)
         img.paste(p, (x, y), alpha)
+        px = x
     d = ImageDraw.Draw(img)
     lines = spec["lines"]
     max_w = 720 if person is not None else 1150
@@ -118,8 +120,11 @@ def render(spec, person=None):
         d.rounded_rectangle([40, 34, 40 + bw + 44, 34 + 84], radius=12, fill=COLORS["red"], outline=(0, 0, 0), width=4)
         d.text((62, 44), spec["badge"], font=bf, fill=(255, 255, 255))
     if spec.get("arrow") and person is not None:
-        ax = min(text_right + 40, 760)
-        _arrow(d, ax, 230, 200, COLORS.get(accent, COLORS["green"]), up=spec["arrow"] == "up")
+        gap = px - text_right
+        if gap >= 120:
+            size = min(200, gap - 30)
+            _arrow(d, text_right + (gap - size * 0.55) / 2 + size * 0.2, 260, size,
+                   COLORS.get(accent, COLORS["green"]), up=spec["arrow"] == "up")
     img = img.filter(ImageFilter.UnsharpMask(radius=2, percent=70))
     return img
 
@@ -158,9 +163,8 @@ def run_job():
     """triggers/thumb.json: {"post_id": "...", "slug": "...", "spec": {...}, "apply": null | index}"""
     job = json.loads((config.ROOT / "triggers" / "thumb.json").read_text())
     outdir = config.ROOT / "thumbs" / job["slug"]
-    if job.get("apply") is None:
-        paths = candidates(job["spec"], outdir)
-        print("  candidates:", [p.name for p in paths])
-    else:
+    paths = candidates(job["spec"], outdir)
+    print("  candidates:", [p.name for p in paths])
+    if job.get("apply") is not None:
         apply(job["post_id"], outdir / f"thumb_{job['apply']}.jpg")
         print("  applied thumb", job["apply"])
