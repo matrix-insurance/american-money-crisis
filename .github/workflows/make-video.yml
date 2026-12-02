@@ -55,7 +55,9 @@ jobs:
           ZERNIO_API_KEY: ${{ secrets.ZERNIO_API_KEY }}
           ZERNIO_YOUTUBE_ACCOUNT_ID: ${{ vars.ZERNIO_YOUTUBE_ACCOUNT_ID }}
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
-          VOICE: ${{ vars.VOICE || 'en-US-AndrewMultilingualNeural' }}
+          VOICE: ${{ vars.VOICE || 'en-US-BrianMultilingualNeural' }}
+          GEMINI_VOICE: ${{ vars.GEMINI_VOICE || 'Charon' }}
+          TTS_ENGINE: ${{ vars.TTS_ENGINE || 'gemini' }}
           UPLOAD: ${{ github.event_name != 'workflow_dispatch' && 'true' || inputs.upload }}
         run: |
           set -o pipefail
