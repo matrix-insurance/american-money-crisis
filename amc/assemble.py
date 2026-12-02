@@ -152,5 +152,14 @@ def build(script, work: Path, narration: Path, words, out_mp4: Path):
             "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p",
             "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-shortest", "-movflags", "+faststart", str(out_mp4)]
     subprocess.run(cmd, check=True)
-    thumb = visuals.thumbnail(script, stock, out_mp4.with_name("thumbnail.jpg"))
+    thumb = out_mp4.with_name("thumbnail.jpg")
+    try:
+        from . import thumbs
+        spec = script.get("thumbnail") or {}
+        spec.setdefault("lines", [{"text": w} for w in script.get("thumbnail_text", "MONEY TRAP").split()[:3]])
+        best = thumbs.candidates(spec, out_mp4.parent / "thumbs", n_photos=3)[0]
+        thumb.write_bytes(best.read_bytes())
+    except Exception as e:
+        print("  new thumbnail failed, using basic one:", e)
+        visuals.thumbnail(script, stock, thumb)
     return out_mp4, thumb
