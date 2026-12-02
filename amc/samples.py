@@ -16,11 +16,14 @@ TEXT = ("Open your banking app right now and look at your last credit card payme
         "It is how American credit actually works, and almost nobody explains it. "
         "By the end of this video, you will know exactly why it happens, and the one simple date that fixes it.")
 
-STYLE = ("You are a top YouTube documentary narrator for a US personal finance channel. Read this like a gripping "
-         "story: confident, warm, slightly urgent, natural American delivery, real pauses for suspense, punch the key "
-         "words, speed up on lists and slow down on the reveal. Never sound robotic.\n\n")
+STYLE = ("### DIRECTOR'S NOTES\n"
+         "Style: top YouTube documentary narrator for a US money channel. Confident, warm, slightly urgent, "
+         "conversational American English, like telling a friend a story they need to hear. Punch key words and "
+         "numbers, short natural pauses before reveals. Never robotic, never announcer-like.\n"
+         "Pace: brisk and engaging, about 165 words per minute. Do not drag.\n"
+         "Read ONLY the transcript below, nothing else.\n\n#### TRANSCRIPT\n")
 
-GEMINI_VOICES = ["Charon", "Orus", "Fenrir", "Iapetus", "Algenib", "Puck", "Kore", "Sulafat"]
+GEMINI_VOICES = ["Charon", "Orus", "Fenrir", "Iapetus", "Puck", "Algenib"]
 EDGE_VOICES = [("en-US-AndrewMultilingualNeural", "+12%"), ("en-US-BrianMultilingualNeural", "+10%"),
                ("en-US-ChristopherNeural", "+10%"), ("en-US-SteffanNeural", "+10%")]
 
@@ -64,6 +67,16 @@ def run():
             print("gemini", m, v, res[:300])
             if res == "ok":
                 break
+    try:
+        from faster_whisper import WhisperModel
+        wm = WhisperModel("base.en", device="cpu", compute_type="int8")
+        for f in sorted(out.glob("gemini_*.mp3")):
+            segs, info = wm.transcribe(str(f))
+            text = " ".join(x.text.strip() for x in segs)
+            print("CHECK", f.name, f"{info.duration:.1f}s", round(len(text.split()) / info.duration * 60), "wpm |", text[:160])
+    except Exception as e:
+        print("whisper check failed", e)
+    return
     for v, rate in EDGE_VOICES:
         try:
             asyncio.run(_edge(v, rate, out / f"edge_{v.split('-')[2]}.mp3"))

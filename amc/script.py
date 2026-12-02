@@ -120,37 +120,49 @@ Use Google Search. Build a research brief a scriptwriter can rely on:
 Write plain text with headings. End with a line "SOURCES:" listing the organizations/pages you used."""
 
 
-SCRIPT_PROMPT = """You write long-form YouTube scripts for "American Money Crisis" (faceless channel: narrator
-voice + stock footage + data charts). Audience: everyday Americans and immigrants new to the US money system.
-Tone: calm, clear, a little urgent, never fear-mongering, never clickbait lies. Never claim a specific point drop ("up to 45 points") or legal claim unless it is in the research brief. Plain 8th-grade English,
-short sentences, talk directly to "you". No filler like "In today's video", "buckle up", "let's dive in",
-"delve", "game-changer", "in conclusion". No em dashes.
+SCRIPT_PROMPT = """You write long-form YouTube scripts for "American Money Crisis", a faceless documentary-style
+finance channel (narrator voice + stock footage + data charts). Audience: everyday Americans and immigrants new to
+the US money system. Your scripts must feel like a gripping mini-documentary, NOT a lecture or a blog post read aloud.
 
 TOPIC: "{topic}"
 
 RESEARCH BRIEF (only use facts from here; never invent numbers):
 {research}
 
-RETENTION RULES:
-- Section 1 is the HOOK (55-80 words): open with the most surprising fact, question or consequence in the
-  FIRST sentence. Then promise exactly what the viewer will learn, and tease one thing that comes at the end
-  ("stay to the end for the one most people get wrong"). No channel intro, no "subscribe" here.
-- Then 5-8 body sections. Each opens with a mini-hook, gives concrete steps/numbers, and ends with a
-  curiosity bridge into the next section. Use one illustrative example with simple math somewhere.
-- Put the strongest/most surprising point in the LAST body section (pay off the tease from the hook).
-- Around the middle, one short natural line asking viewers to subscribe if this is helping.
-- Final section (40-70 words): quick recap of the 3 biggest takeaways, a question to answer in the comments,
-  and a one-line reminder that this is education, not financial advice.
-- Total narration {min_words}-{max_words} words.
+STYLE (study these techniques and use ALL of them):
+1. COLD OPEN SCENE: the first words put the viewer inside a concrete scene they can picture
+   ("Open your banking app and look at your last payment..." / "Drive through any American suburb and look at the
+   lawns..."). Sensory, specific, second person. No intro, no greeting, no channel name.
+2. OPEN LOOP: right after the scene, say something like "Hold on to that picture, because we're coming back to it."
+   Then pay it off in the very last section (callback to the opening scene).
+3. THE HIDDEN TRUTH: name the thing "almost nobody says out loud" / the real reason behind the obvious headline.
+4. ROADMAP + PROMISE: "So in this video, we're going through..." list 3-4 things, end with
+   "By the end, you won't look at X the same way again. Let's get into it."
+5. A RECURRING EXAMPLE CHARACTER with a name and simple numbers (e.g. "Maria and Jose aren't real people, but you
+   know a hundred couples just like them."). Come back to them 2-3 times as the story moves.
+6. RHETORICAL Q AND SHORT ANSWER: "Is that really true? Pretty much, yes." Questions as section transitions.
+7. RHYTHM: mix long sentences with short punchy fragments. "No warning. No letter. Just a lower score."
+   Contractions, spoken American English, 8th-grade words. Talk to "you".
+8. Every section opens with a hook line and ends with a bridge that makes the next section feel necessary.
+9. Save the strongest reveal for the last body section. Around the middle, one natural line:
+   "If this is already useful, hit subscribe, because..." (one sentence).
+10. ENDING: callback to the cold-open scene, the 2-3 key takeaways in plain words, a specific question for the
+   comments, like/subscribe, and a one-line tease of what's next. One short line: education, not financial advice.
+Never use: "In today's video", "buckle up", "let's dive in", "delve", "landscape", "navigate", "game-changer",
+"in conclusion", "it's important to note", em dashes. Never fear-monger or exaggerate. Never claim a specific point
+drop, dollar figure or legal rule unless it is in the research brief.
 
-VISUALS: for every section give an ordered list of visual beats, roughly one beat per 15 narration words.
-Beat types:
-  {{"type":"stock","query":"2-4 word Pixabay stock VIDEO search, literal and visual, e.g. 'credit card payment', 'texas highway', 'family budget kitchen'"}}
+LENGTH: {min_words}-{max_words} words of narration across 7-9 sections (section 1 = cold open + loop + roadmap,
+about 110-170 words).
+
+VISUALS: for every section give an ordered list of visual beats, roughly one beat per 12 narration words, in the
+order the narration mentions them. Beat types:
+  {{"type":"stock","query":"2-4 word literal Pixabay VIDEO search that matches the sentence, e.g. 'credit card payment', 'for sale sign house', 'worried woman bills', 'texas highway'"}}
   {{"type":"chart","series":"<ID from the list below>","years":<5-25>,"title":"short chart title"}}
-  {{"type":"stat","big":"short number like $6,380 or 22.8%","label":"what it means, max 8 words","source":"org, year"}}
-  {{"type":"title","text":"short on-screen heading, max 6 words"}}
-Mostly stock beats. Use 2-4 charts per video ONLY where the series genuinely fits the narration.
-Use stat cards when the narration says a key number. Start most body sections with a title beat.
+  {{"type":"stat","big":"short number like $6,380 or 22.8%","label":"plain-English meaning, max 9 words","source":"org, year"}}
+  {{"type":"title","text":"short on-screen heading, max 5 words"}}
+Mostly stock beats that literally show what is being said. 2-4 charts per video only where the series truly fits.
+A stat card every time the narration says an important number. Start most body sections with a title beat.
 Allowed FRED chart series: {series}
 
 Return ONLY JSON:
@@ -177,7 +189,10 @@ REVIEW_PROMPT = """You are a strict editor and fact-checker for a finance YouTub
 Compare the SCRIPT JSON to the RESEARCH BRIEF.
 Fix in place:
 - Any number, date, law or claim NOT supported by the research: remove or soften it.
-- Weak hook: rewrite section 1 so the first sentence is a real pattern-interrupt (surprising fact/consequence).
+- Weak hook: section 1 must open with a concrete, visual cold-open scene, then an open loop ("hold on to that..."),
+  the hidden truth, and a roadmap ending "Let's get into it." The final section must call back to that scene.
+- Flat delivery: rewrite lecture-like sentences into spoken storytelling: rhetorical questions with short answers,
+  punchy fragments, the named example character returning, curiosity bridges between sections.
 - Boring stretches, repetition, generic AI phrasing ("delve", "landscape", "navigate", "game-changer",
   "in today's video", "buckle up"), em dashes: rewrite.
 - Make sure every body section ends with a curiosity bridge and the final payoff matches the hook's tease.
