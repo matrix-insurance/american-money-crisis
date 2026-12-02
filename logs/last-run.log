@@ -1,125 +1,5 @@
-Researching: How to Build Your Credit Score From Zero in America
-Gemini models (in order): ['gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3.1-pro-preview-customtools', 'gemini-3.1-pro-preview']
-  [gemini] fallback: gemini-3.8-flash: HTTP 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. ",
-    "status": "RESOURCE_EXHAUSTED",
-    "details": [
-      {
-        "@type": "type.googleapis.com/google.rpc.Help",
-        "links": [
-          {
-            "description": "Learn more about Gemini API quotas",
-            "url": "https://aistudio.google.com/docs/rate-limits"
-          }
-        ]
-      }
-    ]
-  }
-}
-
-  [gemini] fallback: gemini-3.7-flash: HTTP 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. ",
-    "status": "RESOURCE_EXHAUSTED",
-    "details": [
-      {
-        "@type": "type.googleapis.com/google.rpc.Help",
-        "links": [
-          {
-            "description": "Learn more about Gemini API quotas",
-            "url": "https://aistudio.google.com/docs/rate-limits"
-          }
-        ]
-      }
-    ]
-  }
-}
-
-  Google Search grounding not available on this key (free tier). Using model knowledge + live FRED data.
-  [gemini] fallback: gemini-3.8-flash: HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  [gemini] fallback: gemini-3.7-flash: HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  [gemini] gemini-3.6-flash ok (7965 chars)
-Writing script
-  [gemini] fallback: gemini-3.8-flash: HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  [gemini] fallback: gemini-3.7-flash: HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  [gemini] gemini-3.6-flash ok (26305 chars)
-Review pass 1 (words=1562)
-  [gemini] fallback: gemini-3.8-flash: HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  [gemini] fallback: gemini-3.7-flash: HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  [gemini] gemini-3.6-flash ok (19891 chars)
-Final words: 1689 sections: 8
-  voice s0: gemini gemini-3.8-flash-tts (Algenib)
-  voice s0: 60.8s
-  voice s1: gemini gemini-3.8-flash-tts (Algenib)
-  voice s1: 84.6s
-  voice s2: gemini gemini-3.8-flash-tts (Algenib)
-  voice s2: 82.1s
-  voice s3: gemini gemini-3.8-flash-tts (Algenib)
-  voice s3: 81.3s
-  voice s4: gemini gemini-3.8-flash-tts (Algenib)
-  voice s4: 73.2s
-  voice s5: gemini gemini-3.8-flash-tts (Algenib)
-  voice s5: 75.5s
-  voice s6: gemini gemini-3.8-flash-tts (Algenib)
-  voice s6: 84.0s
-  voice s7: gemini gemini-3.8-flash-tts (Algenib)
-  voice s7: 55.8s
-  aligning captions (whisper)
-Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-  visuals s0: 13 beats
-  visuals s1: 18 beats
-  visuals s2: 18 beats
-  visuals s3: 17 beats
-  visuals s4: 16 beats
-  visuals s5: 16 beats
-  visuals s6: 18 beats
-  visuals s7: 12 beats
-Uploading media to Zernio
-Zernio post: 6b10712c34c414b61bfa1bd1
-DONE How to Build Your Credit Score From Zero in America (Fast & Zero Debt) https://www.youtube.com/watch?v=oQUdHazurdQ
-result: success | Wed Dec  2 19:28:31 UTC 2026
+[0;93m2026-12-02 19:40:02.497838329 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+Downloading data from 'https://github.com/danielgatis/rembg/releases/download/v0.0.0/isnet-general-use.onnx' to file '/home/runner/.rembg/models/isnet-general-use/isnet-general-use.onnx'.
+  0%|                                               | 0.00/179M [00:00<?, ?B/s]  8%|███▏                                   | 14.8M/179M [00:00<00:01, 148MB/s] 17%|██████▋                                | 30.5M/179M [00:00<00:00, 153MB/s] 26%|██████████▏                            | 46.6M/179M [00:00<00:00, 157MB/s] 35%|█████████████▋                         | 62.5M/179M [00:00<00:00, 158MB/s] 44%|█████████████████                      | 78.3M/179M [00:00<00:00, 157MB/s] 53%|████████████████████▋                  | 94.8M/179M [00:00<00:00, 160MB/s] 62%|████████████████████████▊               | 111M/179M [00:00<00:00, 161MB/s] 71%|████████████████████████████▍           | 127M/179M [00:00<00:00, 161MB/s] 80%|████████████████████████████████        | 143M/179M [00:00<00:00, 159MB/s] 89%|███████████████████████████████████▋    | 159M/179M [00:01<00:00, 160MB/s] 98%|███████████████████████████████████████▎| 175M/179M [00:01<00:00, 160MB/s]  0%|                                               | 0.00/179M [00:00<?, ?B/s]100%|███████████████████████████████████████| 179M/179M [00:00<00:00, 1.65TB/s]
+  candidates: ['thumb_0.jpg', 'thumb_1.jpg', 'thumb_2.jpg', 'thumb_3.jpg']
+result: success | Wed Dec  2 19:40:42 UTC 2026
