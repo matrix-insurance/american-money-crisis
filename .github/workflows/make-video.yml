@@ -56,7 +56,7 @@ jobs:
           ZERNIO_YOUTUBE_ACCOUNT_ID: ${{ vars.ZERNIO_YOUTUBE_ACCOUNT_ID }}
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
           VOICE: ${{ vars.VOICE || 'en-US-BrianMultilingualNeural' }}
-          GEMINI_VOICE: ${{ vars.GEMINI_VOICE || 'Charon' }}
+          GEMINI_VOICE: ${{ vars.GEMINI_VOICE || 'Algenib' }}
           TTS_ENGINE: ${{ vars.TTS_ENGINE || 'gemini' }}
           UPLOAD: ${{ github.event_name != 'workflow_dispatch' && 'true' || inputs.upload }}
         run: |

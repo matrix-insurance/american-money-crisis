@@ -14,8 +14,8 @@ import requests
 from . import config
 
 PAUSE = 0.45  # breathing room between sections (seconds)
-GEMINI_VOICE = os.environ.get("GEMINI_VOICE") or "Charon"
-TTS_MODELS = ["gemini-3.8-flash-tts", "gemini-3.1-flash-tts-preview"]
+GEMINI_VOICE = os.environ.get("GEMINI_VOICE") or "Algenib"
+TTS_MODELS = ["gemini-3.8-flash-tts", "gemini-3.1-flash-tts-preview", "gemini-3.8-flash-lite-tts"]
 BASE = "https://generativelanguage.googleapis.com/v1beta"
 
 NOTES = ("### DIRECTOR'S NOTES\n"
