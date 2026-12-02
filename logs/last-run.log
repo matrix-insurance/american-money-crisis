@@ -2,17 +2,21 @@ TTS models: ['gemini-3.8-flash-tts', 'gemini-3.8-flash-lite-tts', 'gemini-3.1-fl
 gemini gemini-3.8-flash-tts Charon ok
 gemini gemini-3.8-flash-tts Orus ok
 gemini gemini-3.8-flash-tts Fenrir ok
-gemini gemini-3.8-flash-tts Iapetus ok
+gemini gemini-3.8-flash-tts Iapetus HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quot
+gemini gemini-3.8-flash-lite-tts Iapetus ok
+gemini gemini-3.8-flash-tts Puck HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quot
+gemini gemini-3.8-flash-lite-tts Puck ok
 gemini gemini-3.8-flash-tts Algenib HTTP 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quot
 gemini gemini-3.8-flash-lite-tts Algenib ok
-gemini gemini-3.8-flash-tts Puck ok
-gemini gemini-3.8-flash-tts Kore ok
-gemini gemini-3.8-flash-tts Sulafat ok
-edge en-US-AndrewMultilingualNeural The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md
-edge en-US-BrianMultilingualNeural ok
-edge en-US-ChristopherNeural ok
-edge en-US-SteffanNeural ok
-result: success | Wed Dec  2 01:19:29 UTC 2026
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+whisper check failed open() got an unexpected keyword argument 'metadata_errors'
+result: success | Wed Dec  2 01:31:17 UTC 2026
