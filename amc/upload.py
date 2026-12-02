@@ -45,7 +45,7 @@ def _put(path, content_type):
     return pre["publicUrl"]
 
 
-def upload(video, thumb, title, description, tags):
+def upload(video, thumb, title, description, tags, scheduled_for=None):
     account = youtube_account_id()
     print("Uploading media to Zernio")
     video_url = _put(video, "video/mp4")
@@ -65,8 +65,13 @@ def upload(video, thumb, title, description, tags):
                 "containsSyntheticMedia": False,  # stock footage + charts, no realistic fake people/events
             },
         }],
-        "publishNow": True,
     }
+    if scheduled_for:  # uploaded early as private, YouTube releases it publicly at this time
+        body["scheduledFor"] = scheduled_for
+        body["timezone"] = "America/New_York"
+        body["platforms"][0]["platformSpecificData"]["visibility"] = "public"
+    else:
+        body["publishNow"] = True
     r = requests.post(f"{API}/posts", headers=_h(), json=body, timeout=120)
     if r.status_code >= 300:
         raise RuntimeError(f"Zernio post failed: {r.status_code} {r.text[:500]}")
@@ -74,7 +79,7 @@ def upload(video, thumb, title, description, tags):
     post_id = post.get("_id") or post.get("id")
     print("Zernio post:", post_id)
     url = None
-    for _ in range(60):  # wait up to ~20 min for YouTube processing
+    for _ in range(15 if scheduled_for else 60):  # wait for YouTube processing
         time.sleep(20)
         g = requests.get(f"{API}/posts/{post_id}", headers=_h(), timeout=60)
         if g.status_code != 200:

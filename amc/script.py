@@ -250,15 +250,25 @@ def make_script(topic, today):
         research, grounded = generate(rp + NO_SEARCH_NOTE, temperature=0.3)
         grounded = []
     research = "LIVE FRED DATA:\n" + snapshot + "\n\n" + research
+    hook_note = ""
+    try:
+        from . import package
+        hooks = package.best_hooks(topic, research)
+        if hooks:
+            hook_note = ("\n\nOPENING HOOK (scored best of 8 against 21 hook formulas, formula: "
+                         f"{hooks[0]['formula']}): the narration of section 1 MUST start with this exact sentence, "
+                         f"then flow into the cold-open scene:\n\"{hooks[0]['hook']}\"")
+    except Exception as e:
+        print("  hook step skipped:", e)
     print("Writing script")
-    raw, _ = generate(SCRIPT_PROMPT.format(topic=topic, research=research, series=series,
+    raw, _ = generate(hook_note + "\n\n" + SCRIPT_PROMPT.format(topic=topic, research=research, series=series,
                                            min_words=config.MIN_WORDS, max_words=config.MAX_WORDS),
                       json_mode=True, temperature=0.9)
     try:
         script = _json(raw)
     except Exception:
         print("  script JSON invalid, retrying once")
-        raw, _ = generate(SCRIPT_PROMPT.format(topic=topic, research=research, series=series,
+        raw, _ = generate(hook_note + "\n\n" + SCRIPT_PROMPT.format(topic=topic, research=research, series=series,
                                                min_words=config.MIN_WORDS, max_words=config.MAX_WORDS),
                           json_mode=True, temperature=0.8)
         script = _json(raw)
@@ -283,6 +293,11 @@ def make_script(topic, today):
     script["research"] = research
     script["grounding_sources"] = grounded
     _sanitize(script)
+    try:
+        from . import package
+        package.package(script)
+    except Exception as e:
+        print("  packaging step skipped:", e)
     print("Final words:", word_count(script), "sections:", len(script["sections"]))
     return script
 

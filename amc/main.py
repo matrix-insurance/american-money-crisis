@@ -5,7 +5,7 @@ import csv
 import json
 import os
 import re
-from datetime import date
+from datetime import date, datetime, timedelta
 
 from . import assemble, config, script as scriptmod, upload, voice
 
@@ -35,6 +35,21 @@ def mark_topic(title, status, url=""):
         w.writerows(rows)
 
 
+def release_time():
+    """Next 12:00 PM US Eastern that is at least 18 hours away (time for the owner to review)."""
+    from zoneinfo import ZoneInfo
+    now = datetime.now(ZoneInfo("America/New_York"))
+    taken_file = config.ROOT / "research" / "release_dates.txt"  # one YYYY-MM-DD per line, one long video per day
+    taken = set(taken_file.read_text().split()) if taken_file.exists() else set()
+    t = now.replace(hour=12, minute=0, second=0, microsecond=0)
+    while t - now < timedelta(hours=18) or t.strftime("%Y-%m-%d") in taken:
+        t += timedelta(days=1)
+    taken_file.parent.mkdir(exist_ok=True)
+    with open(taken_file, "a") as f:
+        f.write(t.strftime("%Y-%m-%d") + "\n")
+    return t
+
+
 def fmt(t):
     t = int(t)
     return f"{t // 60}:{t % 60:02d}"
@@ -60,6 +75,10 @@ def main():
     ap.add_argument("--topic", default="")
     ap.add_argument("--no-upload", action="store_true")
     a = ap.parse_args()
+    if a.topic.strip().upper().startswith("VIRAL"):
+        from . import viral
+        viral.run()
+        raise SystemExit(0)
     if a.topic.strip().upper().startswith("THUMB"):
         from . import thumbs
         thumbs.run_job()
@@ -93,29 +112,58 @@ def main():
     video, thumb = assemble.build(s, work, narration, words, video)
     desc = description(s)
 
-    post_id, url = None, None
+    # Shorts cut from the long video (yt-shorts rules)
+    short_files = []
+    try:
+        from . import shorts
+        for i, sh in enumerate(shorts.pick(s, words)):
+            f, t = shorts.render(sh, video, work, i)
+            short_files.append((sh, f, t))
+    except Exception as e:
+        print("  shorts skipped:", e)
+
+    post_id, url, release = None, None, None
+    short_urls = []
     if not a.no_upload and os.environ.get("UPLOAD", "true").lower() == "true":
-        post_id, url = upload.upload(str(video), str(thumb), s["title"], desc, s.get("tags", []))
-        mark_topic(topic, "uploaded-private", url or "")
+        release = release_time()
+        post_id, url = upload.upload(str(video), str(thumb), s["title"], desc, s.get("tags", []),
+                                     scheduled_for=release.isoformat(timespec="minutes"))
+        for i, (sh, f, t) in enumerate(short_files):
+            when = (release + timedelta(days=1 + i)).replace(hour=15)  # 3 PM ET on the following days
+            sdesc = f"{sh['title']}\n\nFull video on the channel: {s['title']}\n#shorts #money #usa"
+            try:
+                spid, surl = upload.upload(str(f), str(t), sh["title"][:95] + " #shorts", sdesc,
+                                           s.get("tags", [])[:8], scheduled_for=when.isoformat(timespec="minutes"))
+                short_urls.append((sh["title"], when, surl or spid))
+            except Exception as e:
+                print("  short upload failed:", e)
+        mark_topic(topic, "scheduled", url or str(post_id))
     else:
         mark_topic(topic, "rendered", "")
+    for i, (sh, f, t) in enumerate(short_files):
+        (outdir / f"short{i}.jpg").write_bytes(t.read_bytes())
 
     # review file for the human check
     (outdir / "script.json").write_text(json.dumps({k: v for k, v in s.items() if k != "research"}, indent=2))
     (outdir / "research.md").write_text(s.get("research", ""))
     (outdir / "thumbnail.jpg").write_bytes(thumb.read_bytes())
     review = [f"# {s['title']}", "", f"- Topic: {topic}", f"- Length: {fmt(total)}",
-              f"- YouTube (PRIVATE until you approve): {url or 'not uploaded'}", f"- Zernio post: {post_id}",
-              "", "## Before you click Public", "- Watch the hook (first 30s) and spot-check numbers vs research.md",
-              "- Check thumbnail.jpg and the title", "- In YouTube Studio: Visibility -> Public (or Schedule)",
-              "", "## Title", s["title"], "", "## Description", "```", desc, "```", "", "## Script"]
+              f"- Goes PUBLIC automatically at: {release:%a %d %b %Y, %I:%M %p} US Eastern" if release else "- Not uploaded",
+              f"- YouTube: {url or 'appears in Studio as Scheduled'}", f"- Zernio post: {post_id}",
+              "", "## Shorts", *[f"- {t} -> public {w:%a %d %b %I:%M %p} ET ({u})" for t, w, u in short_urls],
+              "", "## Before it goes live", "- Watch the hook (first 30s) and spot-check numbers vs research.md",
+              "- Don't like it? Delete it in YouTube Studio before the release time.",
+              "", "## Title (best of 10, linted)", s["title"], "",
+              *[f"- {c['score']}: {c['title']}" for c in s.get("title_candidates", [])],
+              "", "## Target searches", *[f"- {q}" for q in s.get("search_queries", [])],
+              "", "## Description", "```", desc, "```", "", "## Script"]
     for sec in s["sections"]:
         review += [f"### [{fmt(sec['start'])}] {sec['heading']}", sec["narration"], ""]
     (outdir / "REVIEW.md").write_text("\n".join(review))
     summary = os.environ.get("GITHUB_STEP_SUMMARY")
     if summary:
         with open(summary, "a") as f:
-            f.write(f"## {s['title']}\n\nLength {fmt(total)}. YouTube (private): {url}\n\n"
+            f.write(f"## {s['title']}\n\nLength {fmt(total)}. Release: {release} ET. {url}\n\n"
                     f"Review file: output/{outdir.name}/REVIEW.md\n")
     print("DONE", s["title"], url)
 
