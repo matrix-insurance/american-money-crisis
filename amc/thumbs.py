@@ -24,12 +24,12 @@ def _font(size):
     return ImageFont.truetype(config.first_existing(config.HEAD_FONT_CANDIDATES), size)
 
 
-def _pixabay_people(query, n=4):
+def _pixabay_people(query, n=4, people=True):
     raw = config.env("PIXABAY_API_KEY")
     m = re.search(r"key=([^&\s]+)", raw)
     key = m.group(1) if m else raw
     r = requests.get("https://pixabay.com/api/", params={"key": key, "q": query, "image_type": "photo",
-                                                         "category": "people", "per_page": 30,
+                                                         **({"category": "people"} if people else {}), "per_page": 30,
                                                          "safesearch": "true", "min_width": 1000}, timeout=40)
     hits = r.json().get("hits", [])
     out = []
@@ -78,6 +78,19 @@ def render(spec, person=None):
     accent = spec.get("accent", "gold")
     img = _background(accent)
     px = TW
+    if person is not None and spec.get("cutout") is False:
+        # full-bleed photo on the right half, fading into the dark text side (for places/objects, not people)
+        ph = person.convert("RGB")
+        sc = max(760 / ph.width, TH / ph.height)
+        ph = ph.resize((int(ph.width * sc) + 1, int(ph.height * sc) + 1))
+        ph = ph.crop((0, 0, 760, TH))
+        fade = Image.new("L", (760, TH))
+        fd = ImageDraw.Draw(fade)
+        for x in range(760):
+            fd.line([(x, 0), (x, TH)], fill=int(255 * min(1, x / 300)))
+        img.paste(ph, (TW - 760, 0), fade)
+        person = None
+        px = TW - 420
     if person is not None:
         h = int(TH * 1.02)
         w = int(person.width * h / person.height)
@@ -134,7 +147,8 @@ def candidates(spec, outdir: Path, n_photos=4):
     paths = []
     people = []
     try:
-        people = [_cutout(p) for p in _pixabay_people(spec.get("photo", "shocked man"), n_photos)]
+        photos = _pixabay_people(spec.get("photo", "shocked man"), n_photos, people=spec.get("cutout", True))
+        people = [_cutout(p) for p in photos] if spec.get("cutout", True) else photos
     except Exception as e:
         print("  person photos failed:", e)
     for i, p in enumerate(people or [None]):

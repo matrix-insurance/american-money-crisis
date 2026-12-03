@@ -93,8 +93,11 @@ def main():
     if a.topic.strip().upper().startswith("META"):
         import requests
         job = json.loads((config.ROOT / "triggers" / "meta.json").read_text())
+        fields = dict(job["fields"])
+        if job.get("thumb_path"):
+            fields["thumbnailUrl"] = upload._put(str(config.ROOT / job["thumb_path"]), "image/jpeg")
         r = requests.post(f"{upload.API}/posts/{job['post_id']}/update-metadata", headers=upload._h(),
-                          json={"platform": "youtube", **job["fields"]}, timeout=120)
+                          json={"platform": "youtube", **fields}, timeout=120)
         print("  metadata update:", r.status_code, r.text[:400])
         r.raise_for_status()
         raise SystemExit(0)
