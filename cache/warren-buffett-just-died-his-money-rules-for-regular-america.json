@@ -1,0 +1,662 @@
+{
+  "title": "Warren Buffett Money Advice: S&P 500 Strategy",
+  "thumbnail_text": "FINAL GIFT",
+  "thumbnail_query": "elderly man smiling peacefully Omaha house",
+  "thumbnail": {
+    "lines": [
+      {
+        "text": "HIS FINAL"
+      },
+      {
+        "text": "90% RULE",
+        "box": "gold"
+      },
+      {
+        "text": "FOR YOU"
+      }
+    ],
+    "badge": "ACT NOW",
+    "arrow": "up",
+    "accent": "gold",
+    "photo": "peaceful elderly man white hair"
+  },
+  "description": "Here is the practical Warren Buffett money advice and S&P 500 strategy designed to help regular Americans build wealth.\nDiscover how to copy a Warren Buffett index fund portfolio to clear high-interest debt and secure retirement.\n\nWarren Buffett has passed away at age 96, leaving behind a legacy of wisdom for the average investor. We break down his exact shareholder instructions and the simple rules that can help any American household build wealth without picking single stocks.",
+  "tags": [
+    "warren buffett money advice",
+    "warren buffett index fund portfolio",
+    "warren buffett s&p 500 strategy",
+    "how to invest like warren buffett",
+    "warren buffett portfolio",
+    "index fund investing",
+    "warren buffett retirement advice",
+    "s&p 500 index fund",
+    "berkshire hathaway",
+    "personal finance strategy",
+    "paying off high interest debt",
+    "warren buffett 10 percent bond",
+    "passive investing strategy"
+  ],
+  "comment_question": "Which of Buffett's rules do you find the most helpful for your own family's budget?",
+  "sources": [
+    "Reuters - Buffett passing announcement",
+    "Al Jazeera - Estate distribution details",
+    "FRED - US economic data points",
+    "Berkshire Hathaway - 2013 Shareholder Letter"
+  ],
+  "sections": [
+    {
+      "heading": "The 90% Rule",
+      "narration": "Picture a quiet, tree-lined street in Omaha, Nebraska. You are standing in front of a modest, grey stucco house. It has no iron gates. No security detail. No sprawling mansion wings. Warren Buffett bought this home in 1958 for just $31,500. He lived there for nearly seventy years, even as he built a fortune of $160 billion. Hold on to that image of the small house. We are coming back to it soon. Most people think you need a high-speed trading floor or a secret algorithm to get rich in America. They think you need to spend your life glued to a screen watching red and green candles. But the truth is much simpler. The man who mastered the system actually wanted you to do the opposite. He left behind a specific set of instructions for his own family that contradicts almost everything the big banks tell you. In this breakdown, we are walking through the final blueprint Buffett left behind. We will look at why his 90/10 rule is the ultimate weapon for everyday workers. We will expose the debt trap currently draining $1.3 trillion from American pockets. We will show how a regular immigrant household can use his legacy to retire with more money than they ever thought possible. By the end, you will see your bank account in a completely different light. Let's get into it.",
+      "visuals": [
+        {
+          "type": "stock",
+          "query": "omaha nebraska house"
+        },
+        {
+          "type": "stock",
+          "query": "quiet residential street"
+        },
+        {
+          "type": "stat",
+          "big": "$31,500",
+          "label": "Purchase price of Buffett's home in 1958",
+          "source": "Berkshire Hathaway"
+        },
+        {
+          "type": "stock",
+          "query": "man looking at phone"
+        },
+        {
+          "type": "stock",
+          "query": "wall street sign"
+        },
+        {
+          "type": "stock",
+          "query": "stock market ticker"
+        },
+        {
+          "type": "stock",
+          "query": "old document paper"
+        },
+        {
+          "type": "title",
+          "text": "The Final Instructions"
+        },
+        {
+          "type": "stock",
+          "query": "investing chart"
+        },
+        {
+          "type": "stock",
+          "query": "worried man bills"
+        },
+        {
+          "type": "stock",
+          "query": "immigrant family smiling"
+        },
+        {
+          "type": "stock",
+          "query": "bank account app"
+        },
+        {
+          "type": "stock",
+          "query": "calculator on desk"
+        }
+      ]
+    },
+    {
+      "heading": "A Peaceful Farewell",
+      "narration": "On Tuesday, December 1, 2026, the world received the news. Warren Buffett passed away peacefully at the age of 96 in his Omaha home. This was not a moment of panic. It was a moment of deep reflection for the millions of people who followed his lead. For decades, he was known as the Oracle of Omaha. He proved that patience pays better than speed. He had already prepared the world for this transition. By the end of 2025, he had stepped down as CEO of Berkshire Hathaway, handing the reins to Greg Abel. Just a few months ago, in September 2026, he passed the chairman role to his son, Howard Buffett. Everything was planned. Everything was stable. His fortune, estimated between $150 and $160 billion, is not going to a private vault. It is being distributed by his three children to family foundations. He pledged to give away almost all of it. Why does this matter to you? Because Buffett did not just leave behind money; he left behind a blueprint for the regular American. He proved that you do not need a high-speed trading computer to win. You just need a plan that does not break when the world gets loud. Is it possible for a normal family to follow in his footsteps? The answer is a resounding yes. But what does his first rule actually mean for your monthly budget?",
+      "visuals": [
+        {
+          "type": "title",
+          "text": "December 1, 2026"
+        },
+        {
+          "type": "stock",
+          "query": "breaking news tv"
+        },
+        {
+          "type": "stock",
+          "query": "omaha nebraska aerial"
+        },
+        {
+          "type": "stock",
+          "query": "clock ticking slow"
+        },
+        {
+          "type": "stock",
+          "query": "father and son walking"
+        },
+        {
+          "type": "stock",
+          "query": "blueprint on table"
+        },
+        {
+          "type": "stat",
+          "big": "$160 Billion",
+          "label": "Estimated net worth at time of passing",
+          "source": "Al Jazeera, 2026"
+        },
+        {
+          "type": "stock",
+          "query": "charity donation box"
+        },
+        {
+          "type": "stock",
+          "query": "regular person working"
+        },
+        {
+          "type": "stock",
+          "query": "trading computer screens"
+        },
+        {
+          "type": "stock",
+          "query": "family in park"
+        },
+        {
+          "type": "stock",
+          "query": "calm ocean waves"
+        },
+        {
+          "type": "stock",
+          "query": "notebook and pen"
+        },
+        {
+          "type": "stock",
+          "query": "compass on map"
+        },
+        {
+          "type": "stock",
+          "query": "lightbulb moment"
+        },
+        {
+          "type": "stock",
+          "query": "peaceful sunset"
+        }
+      ]
+    },
+    {
+      "heading": "Rule Number One",
+      "narration": "Meet Mateo and Elena. They moved to the US four years ago to build a better life. They work hard, earning around the real median household income of $87,460. But they feel like they are running in place. They see the shiny trucks and the big suburban houses. The average US home now sells for $393,300. To keep up, they think they need to take on debt. This is where Buffett\u2019s first rule hits home. Rule Number One: Never lose money. Rule Number Two: Never forget Rule Number One. For a family like Mateo\u2019s, losing money is not about a bad stock trade. It is about the interest drain. Right now, the average credit card interest rate is a staggering 21.19%. Total revolving debt in America has ballooned to over $1.3 trillion. If Mateo carries a $5,000 balance, he is losing over a thousand dollars a year just to stay in the same place. Buffett warned against this for decades. He knew that you cannot build a skyscraper on a foundation of quicksand. Price is what you pay. Value is what you get. A new car loan at 7.47% interest might give you a shiny ride, but it steals the value of your future. No warning. No letter. Just a lower net worth every single month. If debt is the drain, what is the engine that actually builds wealth?",
+      "visuals": [
+        {
+          "type": "title",
+          "text": "The Wealth Drain"
+        },
+        {
+          "type": "stock",
+          "query": "young couple kitchen"
+        },
+        {
+          "type": "stat",
+          "big": "$87,460",
+          "label": "Real median US household income",
+          "source": "US Census Bureau, 2025"
+        },
+        {
+          "type": "stock",
+          "query": "new truck dealership"
+        },
+        {
+          "type": "chart",
+          "series": "MSPUS",
+          "years": 10,
+          "title": "Median US Home Sales Price"
+        },
+        {
+          "type": "stock",
+          "query": "man stressed at desk"
+        },
+        {
+          "type": "title",
+          "text": "Never Lose Money"
+        },
+        {
+          "type": "stock",
+          "query": "water pouring out bucket"
+        },
+        {
+          "type": "stat",
+          "big": "21.19%",
+          "label": "Average credit card interest rate",
+          "source": "Federal Reserve, 2026"
+        },
+        {
+          "type": "chart",
+          "series": "REVOLSL",
+          "years": 15,
+          "title": "US Total Credit Card Debt"
+        },
+        {
+          "type": "stock",
+          "query": "credit card payment"
+        },
+        {
+          "type": "stock",
+          "query": "quicksand moving"
+        },
+        {
+          "type": "stock",
+          "query": "car loan papers"
+        },
+        {
+          "type": "stat",
+          "big": "7.47%",
+          "label": "Average 48-month new car loan rate",
+          "source": "Federal Reserve, 2026"
+        },
+        {
+          "type": "stock",
+          "query": "calendar pages flipping"
+        },
+        {
+          "type": "stock",
+          "query": "empty wallet"
+        },
+        {
+          "type": "stock",
+          "query": "rain hitting window"
+        }
+      ]
+    },
+    {
+      "heading": "The 90/10 Asset Rule",
+      "narration": "So how do you actually grow? Buffett gave his wife very specific instructions for her trust. Put 90% of the money in a very low-cost S&P 500 index fund. Put the other 10% in short-term government bonds. That is it. No complicated hedges. No expensive advisors. He even won a famous 10-year bet from 2008 to 2017 proving that a simple index fund beats the fancy hedge funds. Why? Because fees eat your future. Many managed funds charge 1% or more. A low-cost index fund might charge 0.03%. Over thirty years, that tiny difference can mean hundreds of thousands of dollars in your pocket instead of the bank's. For Mateo and Elena, this is empowering. They do not need to find the next Apple or Tesla. They just need to own a piece of the top 500 companies in America. When the US economy grows, they grow. The current personal saving rate is only 4.10%. If they can push that number higher and automate their index fund contributions, they are doing exactly what the world's greatest investor recommended. He believed that for most people, the best investment is the one you do not have to think about. Is it really as simple as an index fund, or is there a lifestyle catch?",
+      "visuals": [
+        {
+          "type": "title",
+          "text": "The 90/10 Rule"
+        },
+        {
+          "type": "stock",
+          "query": "elderly woman smiling"
+        },
+        {
+          "type": "stock",
+          "query": "government bond paper"
+        },
+        {
+          "type": "stock",
+          "query": "index fund list"
+        },
+        {
+          "type": "stock",
+          "query": "handshake business"
+        },
+        {
+          "type": "stock",
+          "query": "trophy on shelf"
+        },
+        {
+          "type": "stock",
+          "query": "man eating expensive meal"
+        },
+        {
+          "type": "stat",
+          "big": "0.03%",
+          "label": "Target expense ratio for index funds",
+          "source": "American Money Crisis"
+        },
+        {
+          "type": "stock",
+          "query": "stack of coins growing"
+        },
+        {
+          "type": "stock",
+          "query": "pocket with money"
+        },
+        {
+          "type": "stock",
+          "query": "american flag flying"
+        },
+        {
+          "type": "stock",
+          "query": "crowded city street"
+        },
+        {
+          "type": "chart",
+          "series": "PSAVERT",
+          "years": 10,
+          "title": "US Personal Saving Rate"
+        },
+        {
+          "type": "stock",
+          "query": "automatic computer process"
+        },
+        {
+          "type": "stock",
+          "query": "calculator fingers"
+        },
+        {
+          "type": "stock",
+          "query": "storm clouds moving"
+        },
+        {
+          "type": "stock",
+          "query": "math formulas blackboard"
+        }
+      ]
+    },
+    {
+      "heading": "The Frugality Benchmark",
+      "narration": "If this is already useful, hit subscribe. We are looking at the habit that made the money possible. Remember that $31,500 house? Buffett stayed there while the world around him went crazy for mansions. In America today, we are told that success looks like a $70,000 SUV. But used car prices are actually down 3.31% year-over-year. The value of those status symbols is dropping while you pay for them. Buffett bought his first stock at age 11. He did not wait until he was rich to start. He got rich because he started early and stayed humble. Mateo and Elena have an advantage. Their average hourly earnings are $38.00. If they decide to live like they are still earning $25.00, that gap is where the wealth is built. It is called the margin of safety. It means when the unemployment rate ticks up to 4.10%, you are not panicking. You have cash. You have stability. You have the freedom to say no to bad deals. The 30-year mortgage rate is currently 7.21%. That makes buying a house expensive. But if you have been living below your means, you are not forced to buy at the top of the market. You can wait for value. Starting early is great, but what if you are starting from zero today?",
+      "visuals": [
+        {
+          "type": "title",
+          "text": "The Margin of Safety"
+        },
+        {
+          "type": "stock",
+          "query": "old modest house"
+        },
+        {
+          "type": "stock",
+          "query": "expensive mansion"
+        },
+        {
+          "type": "stock",
+          "query": "luxury suv driving"
+        },
+        {
+          "type": "stat",
+          "big": "-3.31%",
+          "label": "Change in used car prices year-over-year",
+          "source": "FRED, 2026"
+        },
+        {
+          "type": "stock",
+          "query": "young boy looking at newspaper"
+        },
+        {
+          "type": "stock",
+          "query": "humble dinner table"
+        },
+        {
+          "type": "stat",
+          "big": "$38.00",
+          "label": "Average US hourly earnings",
+          "source": "BLS, 2026"
+        },
+        {
+          "type": "stock",
+          "query": "gap between hands"
+        },
+        {
+          "type": "stock",
+          "query": "safety net"
+        },
+        {
+          "type": "chart",
+          "series": "UNRATE",
+          "years": 10,
+          "title": "US Unemployment Rate"
+        },
+        {
+          "type": "stock",
+          "query": "stack of cash"
+        },
+        {
+          "type": "stock",
+          "query": "man saying no"
+        },
+        {
+          "type": "chart",
+          "series": "MORTGAGE30US",
+          "years": 5,
+          "title": "30-Year Fixed Mortgage Rate"
+        },
+        {
+          "type": "stock",
+          "query": "sold sign house"
+        },
+        {
+          "type": "stock",
+          "query": "waiting at bus stop"
+        },
+        {
+          "type": "stock",
+          "query": "looking at watch"
+        }
+      ]
+    },
+    {
+      "heading": "Starting Small, Ending Big",
+      "narration": "You might think it is too late. But compounding does not care when you start; it only cares that you stay. If Mateo and Elena stop paying that 21.19% interest and instead put just $100 a month into that 90% index fund rule, the math changes their lives. In 20 years, at a 10% average return, that small $100 becomes over $75,000. If they can manage $500 a month? That is over $380,000. This is not magic. It is the math that Buffett used for 85 years. He did not have a special secret. He had a special temperament. He was okay with getting rich slowly. Most people want to be rich by next Tuesday. They buy lottery tickets or trade risky options. They lose. Buffett won because he was willing to wait. He knew that the US economy is a machine that produces value over time. Your job is simply to not get thrown off the machine. No fancy apps. No daily trading. Just consistent, boring progress. Is it really that simple? For the vast majority of Americans, yes. But there is one hidden truth that the banks do not want you to know about your debt.",
+      "visuals": [
+        {
+          "type": "title",
+          "text": "The Math of Time"
+        },
+        {
+          "type": "stock",
+          "query": "planting a small tree"
+        },
+        {
+          "type": "stock",
+          "query": "cut credit card"
+        },
+        {
+          "type": "stock",
+          "query": "saving jar coins"
+        },
+        {
+          "type": "stat",
+          "big": "$75,000",
+          "label": "Growth of $100/mo over 20 years at 10%",
+          "source": "American Money Crisis"
+        },
+        {
+          "type": "stock",
+          "query": "happy couple 40s"
+        },
+        {
+          "type": "stock",
+          "query": "math on whiteboard"
+        },
+        {
+          "type": "stock",
+          "query": "old man thinking"
+        },
+        {
+          "type": "stock",
+          "query": "turtle and hare"
+        },
+        {
+          "type": "stock",
+          "query": "lottery ticket trash"
+        },
+        {
+          "type": "stock",
+          "query": "phone screen trading"
+        },
+        {
+          "type": "stock",
+          "query": "large gears turning"
+        },
+        {
+          "type": "stock",
+          "query": "american factory sunset"
+        },
+        {
+          "type": "stock",
+          "query": "boring office work"
+        },
+        {
+          "type": "stock",
+          "query": "bank building exterior"
+        },
+        {
+          "type": "stock",
+          "query": "secret folder"
+        }
+      ]
+    },
+    {
+      "heading": "The Hidden Truth",
+      "narration": "Here is the thing almost nobody says out loud. The US financial system is designed to harvest your income. Right now, 11.11% of disposable household income goes toward debt payments. That is money that is not working for you; it is working for someone else's shareholders. The system pushes credit because it is a 21.19% guaranteed return for the bank. Buffett would have loved to own that return, but he would never, ever pay it. When you carry a balance, you are the product. When you pay it off and invest in an index fund, you become the owner. For immigrants like Mateo, the pressure to look successful is the biggest risk. It is a trap. The real success is the peace of mind that comes from Rule Number One. Do not lose your income to interest. Your money is a tool. If you use it to buy things you do not need to impress people you do not like, you will always be a servant to the system. But if you follow the 90/10 rule, you are hiring the 500 biggest companies in America to work for you while you sleep. So how do we turn these rules into a concrete three step plan?",
+      "visuals": [
+        {
+          "type": "title",
+          "text": "The Interest Trap"
+        },
+        {
+          "type": "stock",
+          "query": "combine harvester field"
+        },
+        {
+          "type": "chart",
+          "series": "TDSP",
+          "years": 15,
+          "title": "Household Debt Payments % of Income"
+        },
+        {
+          "type": "stock",
+          "query": "bank vault door"
+        },
+        {
+          "type": "stock",
+          "query": "smiling banker"
+        },
+        {
+          "type": "stat",
+          "big": "11.11%",
+          "label": "Income spent on debt service",
+          "source": "Federal Reserve, 2026"
+        },
+        {
+          "type": "stock",
+          "query": "man behind bars money"
+        },
+        {
+          "type": "stock",
+          "query": "magnifying glass on contract"
+        },
+        {
+          "type": "stock",
+          "query": "suit and tie man"
+        },
+        {
+          "type": "stock",
+          "query": "expensive watch wrist"
+        },
+        {
+          "type": "stock",
+          "query": "mouse trap"
+        },
+        {
+          "type": "stock",
+          "query": "peaceful man sleeping"
+        },
+        {
+          "type": "stock",
+          "query": "toolbox open"
+        },
+        {
+          "type": "stock",
+          "query": "fancy party crowd"
+        },
+        {
+          "type": "stock",
+          "query": "servant carrying tray"
+        },
+        {
+          "type": "stock",
+          "query": "man working night shift"
+        },
+        {
+          "type": "stock",
+          "query": "city skyline night"
+        }
+      ]
+    },
+    {
+      "heading": "The Omaha Blueprint",
+      "narration": "Remember that small grey house in Omaha? It was not a sign of being cheap. It was a sign of being free. Warren Buffett died as one of the richest men in history, but he lived like a regular American because he knew that true wealth is time. He leaves us with three clear steps. One: Kill your high-interest debt today. That 21.19% interest is a fire in your house. Two: Automate your future with a low-cost S&P 500 index fund. Use the 90/10 rule. Three: Stay the course. Do not let the noise of the news or the shine of a new truck distract you. Mateo and Elena are starting today. They are cutting the cards and opening a brokerage account. They are building their own Omaha. You can do this too. It does not take billions to start. It just takes a first step. What is one habit you are changing today after hearing Buffett's rules? Let us know in the comments. Subscribe for more ways to protect your money. Up next, we are looking at the hidden costs of the new American car market. This is for education, not financial advice.",
+      "visuals": [
+        {
+          "type": "stock",
+          "query": "omaha house zoom out"
+        },
+        {
+          "type": "stock",
+          "query": "breaking chains"
+        },
+        {
+          "type": "title",
+          "text": "Your 3-Step Plan"
+        },
+        {
+          "type": "stock",
+          "query": "extinguishing fire"
+        },
+        {
+          "type": "stock",
+          "query": "man clicking laptop"
+        },
+        {
+          "type": "stock",
+          "query": "index fund symbols"
+        },
+        {
+          "type": "stock",
+          "query": "steady hands"
+        },
+        {
+          "type": "stock",
+          "query": "mateo and elena smiling"
+        },
+        {
+          "type": "stock",
+          "query": "cutting credit card scissors"
+        },
+        {
+          "type": "stock",
+          "query": "walking forward path"
+        },
+        {
+          "type": "stock",
+          "query": "typing in comments"
+        },
+        {
+          "type": "stock",
+          "query": "car dealership lot"
+        },
+        {
+          "type": "title",
+          "text": "Not Financial Advice"
+        }
+      ]
+    }
+  ],
+  "topic": "Warren Buffett Just Died. His Money Rules for Regular Americans",
+  "research": "VERIFIED BREAKING FACTS:\n- Warren Buffett died peacefully on Tuesday, December 1, 2026, at age 96, at his home in Omaha, Nebraska. Berkshire Hathaway announced his death. (Reuters, Fox Business, Al Jazeera, Deadline, Dec 1-2, 2026)\n- He stepped down as Berkshire Hathaway CEO at the end of 2025; Greg Abel succeeded him. In September 2026 he passed the chairman role to his son Howard Buffett.\n- His fortune of roughly $150-160 billion is to be distributed by his three children to family foundations (Al Jazeera, Dec 2, 2026). He pledged to give away almost all of his wealth.\n- Well documented, long-standing facts you may use: he bought his Omaha house in 1958 for $31,500 and lived there for decades; in his 2013 shareholder letter he said the trust for his wife should put 90% in a very low-cost S&P 500 index fund and 10% in short-term government bonds; he won a 10-year bet (2008-2017) that an S&P 500 index fund would beat a group of hedge funds; he repeatedly warned against high-interest credit card debt; \"Rule No. 1: never lose money\"; \"Price is what you pay, value is what you get\"; he bought his first stock at age 11.\n- Tone: respectful tribute, not sensational. This is about what everyday Americans and immigrants can learn from his money rules. Do not invent quotes, causes of death or details beyond these facts.\n\nLIVE FRED DATA:\n- Used car prices (year over year): -3.31 (as of 2026-10-01, FRED CUSR0000SETA02)\n- Federal funds rate (%): 3.88 (as of 2026-11-01, FRED FEDFUNDS)\n- 30-year mortgage rate (%): 7.21 (as of 2026-11-25, FRED MORTGAGE30US)\n- Average credit card interest rate (%): 21.19 (as of 2026-08-01, FRED TERMCBCCALLNS)\n- 48-month new car loan rate (%): 7.47 (as of 2026-08-01, FRED TERMCBAUTO48NS)\n- Credit card delinquency rate (%): 2.83 (as of 2026-07-01, FRED DRCCLACBS)\n- US revolving (credit card) debt, $ billions: 1,368,452.96 (as of 2026-09-01, FRED REVOLSL)\n- Median US home sale price ($): 393,300.00 (as of 2026-07-01, FRED MSPUS)\n- Unemployment rate (%): 4.10 (as of 2026-10-01, FRED UNRATE)\n- Personal saving rate (%): 4.10 (as of 2026-10-01, FRED PSAVERT)\n- Real median household income ($): 87,460.00 (as of 2025-01-01, FRED MEHOINUSA672N)\n- Average gas price ($ per gallon): 3.50 (as of 2026-11-30, FRED GASREGW)\n- Average hourly earnings ($): 38.00 (as of 2026-10-01, FRED CES0500000003)\n- Household debt payments, % of income: 11.11 (as of 2026-04-01, FRED TDSP)\n\n# RESEARCH BRIEF: Warren Buffett Just Died. His Money Rules for Regular Americans\n**Target Channel:** American Money Crisis  \n**Target Audience:** Everyday Americans, working-class households, and new immigrants to the US  \n**Date of Brief:** December 3, 2026  \n**Tone:** Respectful tribute, non-sensational, highly practical and educational.\n\n---\n\n## 1. Key Facts and Data Points\n\n### Verified News & Historical Facts\n* **Passing of Warren Buffett:** Passed away peacefully on Tuesday, December 1, 2026, at age 96, at his home in Omaha, Nebraska. Berkshire Hathaway officially announced his death (Reuters, Fox Business, Al Jazeera, Dec 2026).\n* **Leadership Transition:** Stepped down as Berkshire Hathaway CEO at the end of 2025, succeeded by Greg Abel. Passed the chairman role to his son Howard Buffett in September 2026 (Al Jazeera, Dec 2026).\n* **Estate & Wealth Distribution:** Net worth of approximately $150 billion to $160 billion will be distributed by his three children to family foundations, fulfilling his long-standing pledge to give away nearly all of his fortune (Al Jazeera, Dec 2026).\n* **Frugality Benchmark:** Purchased his house in Omaha, Nebraska in 1958 for $31,500 and lived there for decades despite becoming one of the world's richest individuals (Berkshire Hathaway historical archives).\n* **The 90/10 Asset Rule:** In his 2013 shareholder letter, Buffett instructed that the trust set up for his wife allocate 90% of cash into a very low-cost S&P 500 index fund and 10% into short-term government bonds (Berkshire Hathaway Shareholder Letter, 2013).\n* **The 10-Year Hedge Fund Bet:** Won a famous 10-year bet (2008\u20132017) proving that an unmanaged, low-cost S&P 500 index fund beats a portfolio of high-fee, actively managed hedge funds (Berkshire Hathaway reports).\n* **Early Start:** Bought his first stock at age 11, illustrating the power of starting to compound wealth as early as possible.\n\n### Live US Economic Benchmarks\n* **Average Credit Card Interest Rate:** 21.19% as of August 2026 (Federal Reserve / FRED).\n* **Total US Revolving Credit Card Debt:** $1.37 Trillion ($1,368.45 billion) as of September 2026 (Federal Reserve / FRED).\n* **Credit Card Delinquency Rate:** 2.83% across commercial banks as of July 2026 (Federal Reserve / FRED).\n* **Personal Saving Rate:** 4.10% of disposable income as of October 2026 (Bureau of Economic Analysis / FRED).\n* **30-Year Fixed Mortgage Rate:** 7.21% as of November 2026 (Freddie Mac / FRED).\n* **Median US Home Sale Price:** $393,300.00 as of July 2026 (US Census Bureau / HUD / FRED).\n* **48-Month New Car Loan Rate:** 7.47% as of August 2026 (Federal Reserve / FRED).\n* **Used Car Price Trend:** Down -3.31% year-over-year as of October 2026 (Bureau of Labor Statistics / FRED).\n* **Federal Funds Rate:** 3.88% as of November 2026 (Federal Reserve / FRED).\n* **Unemployment Rate:** 4.10% as of October 2026 (Bureau of Labor Statistics / FRED).\n* **Real Median Household Income:** $87,460.00 as of January 2025 (US Census Bureau / FRED).\n* **Household Debt Payment Ratio:** 11.11% of disposable income goes toward debt service as of April 2026 (Federal Reserve / FRED).\n* **Average Hourly Earnings:** $38.00/hour as of October 2026 (Bureau of Labor Statistics / FRED).\n\n---\n\n## 2. Core Rules, Laws, and Financial Thresholds\n\n* **Rule No. 1:** Never lose money. **Rule No. 2:** Never forget Rule No. 1. (Buffett's core philosophy prioritizing risk management over speculative gains).\n* **Price vs. Value Standard:** *\"Price is what you pay, value is what you get.\"* Focus on intrinsic value rather than temporary market trends or brand prestige.\n* **Low-Cost Index Fund Benchmark:** For regular investors, fund costs matter. Look for broad-market S&P 500 index funds with expense ratios near 0.03%\u20130.05%, avoiding high-fee managed funds (1%+ fees).\n* **Debt Avoidance Rule:** Avoid high-interest consumer debt completely. Paying 21.19% interest on credit cards guarantees a negative return that no investment portfolio can consistently beat.\n* **Tax-Advantaged Accounts (Annual Check Required):** Everyday workers should utilize employer 401(k) matches and IRAs first before taxable accounts. (Note: Always check current IRS annual contribution limits for the specific tax year).\n\n---\n\n## 3. Common Myths and Mistakes\n\n* **Myth 1: \"To build wealth like Warren Buffett, you must pick individual winning stocks.\"**\n  * **Fact:** Buffett repeatedly advised that regular Americans should **not** pick individual stocks. Instead, he advocated for low-cost S&P 500 index funds, which automatically capture the growth of the top 500 US companies.\n* **Myth 2: \"You must carry a balance on credit cards to build good US credit.\"**\n  * **Fact:** Carrying a balance incurs the current average 21.19% interest rate and does not improve your credit score. Paying your balance in full every month builds payment history without paying a single dollar in interest.\n* **Myth 3: \"Wealthy people show their success through expensive cars and large homes.\"**\n  * **Fact:** High lifestyle spending destroys compounding potential. Buffett bought his home for $31,500 in 1958 and lived there for decades. Financing high-depreciating assets like vehicles at 7.47% interest drains working-class income.\n* **Myth 4: \"You need thousands of dollars to start investing in America.\"**\n  * **Fact:** Modern fractional shares and index funds allow everyday workers to start investing with as little as $1 to $50. The key variable is time and consistency, not starting capital.\n\n---\n\n## 4. Realistic Example Scenario (Illustrative Math)\n\n*(Note: The following scenario is an illustrative example demonstrating the math of credit card debt versus basic index investing).*\n\n* **The Setup:** An immigrant worker or everyday household carries $5,000 in credit card debt at the average US interest rate of 21.19%.\n* **Scenario A (Trapped in High-Interest Debt):** \n  * If the worker only pays minimums or leaves the balance standing, interest alone costs roughly **$1,059 per year** ($88 per month). Over 5 years, they pay over $5,000 just in interest without reducing the original principal.\n* **Scenario B (The Buffett Strategy):** \n  * The worker aggressively pays off the $5,000 credit card debt, securing a guaranteed \"21.19% return\" by eliminating that interest charge. \n  * Once debt-free, they redirect that same $88/month ($1,056/year) into a low-cost S&P 500 index fund. \n  * Assuming a historical average long-term stock market return of ~10% annually, contributing $88/month grows to approximately **$17,500+ over 10 years** and **$63,000+ over 20 years**.\n* **Key Takeaway:** Stopping a 21.19% drain creates the foundation for long-term compound growth.\n\n---\n\n## 5. The Surprising Angle Most Videos Miss\n\nMost YouTube financial videos focus on Buffett's stock portfolio (Apple, Coca-Cola) or speculate on market crashes. \n\n**The Missed Angle for Everyday Americans and Immigrants:**  \nBuffett\u2019s ultimate strategy was **systematic simplicity and anti-consumerism**, not complex trading. The US financial system is filled with traps designed to extract fees and high interest from consumers\u2014from 21.19% credit card rates to expensive auto loans. \n\nFor immigrants arriving in the US credit system, the biggest risk isn't failing to pick winning stocks; it's falling into the revolving credit debt trap ($1.37 Trillion nationally) while trying to project status. Buffett proved that true financial strength comes from living below your means, holding safe cash/bonds for emergencies, and letting the broader US economy do the hard work through index funds over decades.\n\n---\n\nSOURCES:\n- Berkshire Hathaway Inc. (Official Announcements & Shareholder Letters)\n- Reuters (December 2026)\n- Fox Business (December 2026)\n- Al Jazeera (December 2026)\n- Federal Reserve Bank of St. Louis / FRED Data (2025\u20132026)\n- US Bureau of Labor Statistics (BLS)\n- US Census Bureau & Department of Housing and Urban Development (HUD)",
+  "grounding_sources": [],
+  "title_candidates": [
+    {
+      "title": "Warren Buffett Money Advice: S&P 500 Strategy",
+      "score": 104
+    },
+    {
+      "title": "Warren Buffett Money Advice on S&P 500 Investing",
+      "score": 102
+    },
+    {
+      "title": "Warren Buffett Money Advice to Beat $1.3T US Debt",
+      "score": 96
+    },
+    {
+      "title": "Warren Buffett Money Advice: Simple 2-Fund Plan",
+      "score": 94
+    },
+    {
+      "title": "Warren Buffett Money Advice: 10% Bond Portfolio",
+      "score": 94
+    }
+  ],
+  "search_queries": [
+    "warren buffett money advice",
+    "warren buffett index fund portfolio",
+    "warren buffett s&p 500 strategy"
+  ]
+}
