@@ -1,12 +1,2 @@
-  metadata update: 400 {"error":"Can only update metadata on posts with \"published\" status. Current status: pending","type":"invalid_request_error","code":"invalid_field_value"}
-Traceback (most recent call last):
-  File "<frozen runpy>", line 198, in _run_module_as_main
-  File "<frozen runpy>", line 88, in _run_code
-  File "/home/runner/work/american-money-crisis/american-money-crisis/amc/main.py", line 196, in <module>
-    main()
-  File "/home/runner/work/american-money-crisis/american-money-crisis/amc/main.py", line 99, in main
-    r.raise_for_status()
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/models.py", line 1167, in raise_for_status
-    raise HTTPError(http_error_msg, response=self)
-requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://zernio.com/api/v1/posts/6b1136da4eb1b0891095f749/update-metadata
-result: failure | Thu Dec  3 09:49:11 UTC 2026
+  candidates: ['thumb_0.jpg', 'thumb_1.jpg', 'thumb_2.jpg', 'thumb_3.jpg']
+result: success | Thu Dec  3 09:50:58 UTC 2026
