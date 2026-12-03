@@ -90,6 +90,14 @@ def main():
     ap.add_argument("--topic", default="")
     ap.add_argument("--no-upload", action="store_true")
     a = ap.parse_args()
+    if a.topic.strip().upper().startswith("META"):
+        import requests
+        job = json.loads((config.ROOT / "triggers" / "meta.json").read_text())
+        r = requests.post(f"{upload.API}/posts/{job['post_id']}/update-metadata", headers=upload._h(),
+                          json={"platform": "youtube", **job["fields"]}, timeout=120)
+        print("  metadata update:", r.status_code, r.text[:400])
+        r.raise_for_status()
+        raise SystemExit(0)
     if a.topic.strip().upper().startswith("VIRAL"):
         from . import viral
         viral.run()
