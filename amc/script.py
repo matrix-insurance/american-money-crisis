@@ -238,18 +238,19 @@ def word_count(script):
     return sum(len(s["narration"].split()) for s in script["sections"])
 
 
-def make_script(topic, today):
+def make_script(topic, today, notes=""):
     series = ", ".join(f"{k} ({v[0]})" for k, v in config.FRED_SERIES.items())
     print("Researching:", topic)
     snapshot = fred_snapshot()
-    rp = RESEARCH_PROMPT.format(topic=topic, today=today) + "\n\nLIVE US DATA (FRED, use these exact figures for current numbers):\n" + snapshot
+    rp = (("VERIFIED BREAKING FACTS (true as of today, newer than your training data; they override what you "
+           "remember and MUST be used):\n" + notes + "\n\n") if notes else "") + RESEARCH_PROMPT.format(topic=topic, today=today) + "\n\nLIVE US DATA (FRED, use these exact figures for current numbers):\n" + snapshot
     try:
         research, grounded = generate(rp, search=True, temperature=0.4, quick=True)
     except RuntimeError as e:
         print("  Google Search grounding not available on this key (free tier). Using model knowledge + live FRED data.")
         research, grounded = generate(rp + NO_SEARCH_NOTE, temperature=0.3)
         grounded = []
-    research = "LIVE FRED DATA:\n" + snapshot + "\n\n" + research
+    research = (("VERIFIED BREAKING FACTS:\n" + notes + "\n\n") if notes else "") + "LIVE FRED DATA:\n" + snapshot + "\n\n" + research
     hook_note = ""
     try:
         from . import package

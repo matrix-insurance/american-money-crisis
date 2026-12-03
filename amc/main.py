@@ -35,9 +35,24 @@ def mark_topic(title, status, url=""):
         w.writerows(rows)
 
 
-def release_time():
+def job_notes(topic):
+    """triggers/notes.txt: 'TOPIC: ...' / optional 'RELEASE: YYYY-MM-DDTHH:MM' (US Eastern) / verified facts."""
+    p = config.ROOT / "triggers" / "notes.txt"
+    if not p.exists():
+        return None, ""
+    lines = p.read_text().splitlines()
+    head = {l.split(":", 1)[0].strip().upper(): l.split(":", 1)[1].strip() for l in lines[:3] if ":" in l}
+    if head.get("TOPIC", "").lower() != topic.lower():
+        return None, ""
+    facts = "\n".join(l for l in lines if not l.upper().startswith(("TOPIC:", "RELEASE:")))
+    return head.get("RELEASE"), facts.strip()
+
+
+def release_time(override=None):
     """Next 12:00 PM US Eastern that is at least 18 hours away (time for the owner to review)."""
     from zoneinfo import ZoneInfo
+    if override:
+        return datetime.fromisoformat(override).replace(tzinfo=ZoneInfo("America/New_York"))
     now = datetime.now(ZoneInfo("America/New_York"))
     taken_file = config.ROOT / "research" / "release_dates.txt"  # one YYYY-MM-DD per line, one long video per day
     taken = set(taken_file.read_text().split()) if taken_file.exists() else set()
@@ -91,6 +106,7 @@ def main():
         scriptmod.diagnose()
         raise SystemExit(0)
     topic = a.topic.strip() or next_topic()
+    release_override, notes = job_notes(topic)
     slug = re.sub(r"[^a-z0-9]+", "-", topic.lower()).strip("-")[:60]
     today = str(date.today())
     work = config.WORK / slug
@@ -103,7 +119,7 @@ def main():
     if sp.exists():
         s = json.loads(sp.read_text())
     else:
-        s = scriptmod.make_script(topic, today)
+        s = scriptmod.make_script(topic, today, notes)
         sp.write_text(json.dumps(s, indent=2))
     (work / "script.json").write_text(json.dumps(s, indent=2))
 
@@ -125,7 +141,7 @@ def main():
     post_id, url, release = None, None, None
     short_urls = []
     if not a.no_upload and os.environ.get("UPLOAD", "true").lower() == "true":
-        release = release_time()
+        release = release_time(release_override)
         post_id, url = upload.upload(str(video), str(thumb), s["title"], desc, s.get("tags", []),
                                      scheduled_for=release.isoformat(timespec="minutes"))
         for i, (sh, f, t) in enumerate(short_files):

@@ -19,7 +19,6 @@ on:
     - cron: "0 13 * * 1,3,5"   # video: Mon/Wed/Fri 6 PM Pakistan, goes public next day 12 PM US Eastern
     - cron: "0 10 * * 0"       # viral research: Sunday, adds new topics from competitor outliers
     - cron: "30 12 3 12 *"     # one-off: first viral research, Thu 3 Dec 5:30 PM Pakistan
-    - cron: "15 13 3 12 *"     # one-off: first full test video, Thu 3 Dec 6:15 PM Pakistan
 
 permissions:
   contents: write
