@@ -1,6 +1,2 @@
-  viral: @CasuallyFinance -> 15 videos
-  viral: @economylivesmatter -> 15 videos
-Gemini models (in order): ['gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3.1-pro-preview-customtools', 'gemini-3.1-pro-preview']
-  [gemini] gemini-3.8-flash ok (406 chars)
-  viral: added ['Americans Are Quietly Walking Away From Tipping Culture', 'The Smart Money Left Big Banks. Here’s Where It Went', 'Dollar Stores Are Dying Across America: Why Shoppers Left', 'Why Being Broke in America Is More Expensive Than Being Rich', 'Gen Z Ran the Numbers on College and Decided to Walk Away', 'Nobody Can Afford Childcare in America: The Hidden Crisis']
-result: success | Fri Dec  4 08:10:39 UTC 2026
+  metadata update: 200 {"success":true,"message":"Video metadata updated on youtube successfully","updatedFields":["title","thumbnailUrl"]}
+result: success | Fri Dec  4 09:13:46 UTC 2026
