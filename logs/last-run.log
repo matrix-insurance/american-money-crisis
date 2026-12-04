@@ -1,2 +1,121 @@
-  metadata update: 200 {"success":true,"message":"Video metadata updated on youtube successfully","updatedFields":["title","thumbnailUrl"]}
-result: success | Fri Dec  4 09:13:46 UTC 2026
+Researching: Americans Are Quietly Walking Away From Tipping Culture
+Gemini models (in order): ['gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3.1-pro-preview-customtools', 'gemini-3.1-pro-preview']
+  [gemini] fallback: gemini-3.8-flash: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. ",
+    "status": "RESOURCE_EXHAUSTED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.Help",
+        "links": [
+          {
+            "description": "Learn more about Gemini API quotas",
+            "url": "https://aistudio.google.com/docs/rate-limits"
+          }
+        ]
+      }
+    ]
+  }
+}
+
+  [gemini] fallback: gemini-3.7-flash: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. ",
+    "status": "RESOURCE_EXHAUSTED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.Help",
+        "links": [
+          {
+            "description": "Learn more about Gemini API quotas",
+            "url": "https://aistudio.google.com/docs/rate-limits"
+          }
+        ]
+      }
+    ]
+  }
+}
+
+  Google Search grounding not available on this key (free tier). Using model knowledge + live FRED data.
+  [gemini] gemini-3.8-flash ok (9477 chars)
+  [gemini] fallback: gemini-3.8-flash: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  [gemini] gemini-3.7-flash ok (1084 chars)
+  hook  55 [The Question] Society tells you to tip everywhere, yet Americans are quietly walking away from tipping culture to cut costs; should you stop?
+  hook  55 [The Mistake] If you are an immigrant budgeting, why are Americans quietly walking away from tipping culture to stop bleeding cash every week?
+  hook  54 [The Statistic] Federal data shows you save only 4.10%, so why are Americans quietly walking away from tipping culture to survive?
+Writing script
+  [gemini] fallback: gemini-3.8-flash: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  [gemini] gemini-3.7-flash ok (19649 chars)
+Review pass 1 (words=1419)
+  [gemini] gemini-3.8-flash ok (21612 chars)
+  [gemini] fallback: gemini-3.8-flash: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  [gemini] gemini-3.7-flash ok (1295 chars)
+  title 106 Tip fatigue costs $571 a year at checkout  issues=['mobile']
+  title 104 Tip fatigue is rising as credit debt hits $1.37T  issues=['mobile']
+  title 104 Tip fatigue breakdown: Why FLSA section 203m matters  issues=['mobile']
+Final words: 1641 sections: 8
+  voice s0: gemini gemini-3.8-flash-tts (Algenib)
+  voice s0: 64.0s
+  voice s1: gemini gemini-3.8-flash-tts (Algenib)
+  voice s1: 72.2s
+  voice s2: gemini gemini-3.8-flash-tts (Algenib)
+  voice s2: 76.0s
+  voice s3: gemini gemini-3.8-flash-tts (Algenib)
+  voice s3: 89.7s
+  voice s4: gemini gemini-3.8-flash-tts (Algenib)
+  voice s4: 72.2s
+  voice s5: gemini gemini-3.8-flash-tts (Algenib)
+  voice s5: 78.5s
+  voice s6: gemini gemini-3.8-flash-tts (Algenib)
+  voice s6: 64.7s
+  voice s7: gemini gemini-3.8-flash-tts (Algenib)
+  voice s7: 58.6s
+  aligning captions (whisper)
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+  visuals s0: 14 beats
+  visuals s1: 16 beats
+  visuals s2: 16 beats
+  visuals s3: 19 beats
+  visuals s4: 16 beats
+  visuals s5: 17 beats
+  visuals s6: 14 beats
+  visuals s7: 13 beats
+[0;93m2026-12-04 22:03:15.005911566 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+Downloading data from 'https://github.com/danielgatis/rembg/releases/download/v0.0.0/isnet-general-use.onnx' to file '/home/runner/.rembg/models/isnet-general-use/isnet-general-use.onnx'.
+  0%|                                               | 0.00/179M [00:00<?, ?B/s]  3%|█                                     | 5.16M/179M [00:00<00:03, 51.6MB/s] 10%|███▉                                  | 18.4M/179M [00:00<00:01, 99.0MB/s] 18%|██████▉                                | 31.9M/179M [00:00<00:01, 116MB/s] 26%|██████████                             | 45.9M/179M [00:00<00:01, 125MB/s] 33%|█████████████                          | 59.8M/179M [00:00<00:00, 130MB/s] 41%|████████████████                       | 73.6M/179M [00:00<00:00, 133MB/s] 49%|███████████████████▏                   | 87.9M/179M [00:00<00:00, 136MB/s] 57%|██████████████████████▊                 | 102M/179M [00:00<00:00, 137MB/s] 65%|█████████████████████████▉              | 116M/179M [00:00<00:00, 138MB/s] 73%|█████████████████████████████           | 130M/179M [00:01<00:00, 138MB/s] 80%|████████████████████████████████▏       | 144M/179M [00:01<00:00, 138MB/s] 88%|███████████████████████████████████▎    | 158M/179M [00:01<00:00, 139MB/s] 96%|██████████████████████████████████████▍ | 172M/179M [00:01<00:00, 139MB/s]  0%|                                               | 0.00/179M [00:00<?, ?B/s]100%|████████████████████████████████████████| 179M/179M [00:00<00:00, 879GB/s]
+  [gemini] gemini-3.8-flash ok (463 chars)
+  short 226-270s hook=46 The $2 Tipping Myth Exposed
+  short 302-345s hook=41 Who Really Gets That Automatic Tip?
+  short0: 51.7s
+  short1: 48.5s
+Uploading media to Zernio
+Zernio post: 6b133a6630d8d9f3bc62587f
+Uploading media to Zernio
+Zernio post: 6b133ba558a52e0a5f0f59c9
+Uploading media to Zernio
+Zernio post: 6b133cdaa679110d8eae223e
+DONE Tip fatigue costs $571 a year at checkout None
+result: success | Fri Dec  4 22:26:29 UTC 2026
