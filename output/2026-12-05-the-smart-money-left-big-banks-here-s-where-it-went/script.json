@@ -1,0 +1,1246 @@
+{
+  "title": "Where Rich People Put Savings in 2025 (3.88% Yield)",
+  "thumbnail_text": "DITCH BIG BANKS",
+  "thumbnail_query": "wealthy person looking at phone smiling bank balance",
+  "thumbnail": {
+    "lines": [
+      {
+        "text": "SMART CASH"
+      },
+      {
+        "text": "MOVES HERE",
+        "box": "gold"
+      },
+      {
+        "text": "NOT BANKS"
+      }
+    ],
+    "badge": "EARN MORE",
+    "arrow": "up",
+    "accent": "green",
+    "photo": "confident professional looking at smartphone screen"
+  },
+  "description": "If you want to know where rich people put savings to get maximum return, this video explains why major institutions pay low interest on retail deposits.\nLearn how institutional capital escapes near-zero yields and how to transition your emergency balance to earn up to 3.88% safely.\n\nDiscover where smart money is moving emergency cash while major brick-and-mortar banks continue to pay near-zero interest. Learn how everyday savers use Treasury bills, high-yield accounts, and brokerage sweeps to protect their money and earn real yield without taking stock market risk.",
+  "tags": [
+    "where rich people put savings",
+    "high yield savings account",
+    "high yield savings",
+    "fed funds rate yield",
+    "deposit beta explained",
+    "inertia subsidy",
+    "fdic insurance limit 250k",
+    "online high yield savings",
+    "emergency fund strategy",
+    "savings account yield 2025",
+    "personal finance savings",
+    "credit union yield vs mega institution"
+  ],
+  "comment_question": "What interest rate is your main bank paying you right now, and what is keeping you from moving that cash?",
+  "sources": [
+    "Federal Reserve Bank of St. Louis - FRED FEDFUNDS, TERMCBCCALLNS, TERMCBAUTO48NS, REVOLSL, PSAVERT, TDSP, MORTGAGE30US, DRCCLACBS, CUSR0000SETA02, MSPUS, UNRATE, MEHOINUSA672N, GASREGW, CES0500000003",
+    "Federal Deposit Insurance Corporation - Deposit Insurance Coverage and National Deposit Rates Benchmarks",
+    "Securities Investor Protection Corporation - Protection Overview and Limits",
+    "Bureau of the Fiscal Service - US Treasury 31 U.S.C. 3124 Tax Rules and TreasuryDirect Auction Guidelines"
+  ],
+  "sections": [
+    {
+      "heading": "The Vanishing Interest Rate",
+      "narration": "Picture yourself standing on a busy downtown corner in front of a giant commercial bank. You look up at six massive granite pillars, gleaming glass doors, and polished brass fixtures. Inside, dozens of tellers sit behind heavy counters while air conditioning hums smoothly overhead. Then you pull out your phone, unlock your mobile banking app, and check your monthly interest payment. Twelve cents. On a twenty thousand dollar deposit, you just earned twelve pennies for an entire month. It feels like a slap in the face. Hold on to that image of the shiny granite branch. We are coming back to it. Why can mega institutions afford billionaire real estate while paying you virtually zero return on your life savings? Because they rely on a dirty secret about human inertia. Most people never question where their money sits. But institutional capital already walked away. Where did that smart money go? We are unpacking why big banks underpay savers, revealing the exact accounts where institutional capital moved, and giving you a simple playbook to reclaim your cash yield immediately. Let's get into it.",
+      "visuals": [
+        {
+          "type": "stock",
+          "query": "person looking at phone outside big marble bank branch"
+        },
+        {
+          "type": "stat",
+          "big": "0.01%",
+          "label": "typical megabank savings account APY",
+          "source": "FDIC Benchmarks, 2026"
+        },
+        {
+          "type": "stock",
+          "query": "bank building exterior glass granite pillars"
+        },
+        {
+          "type": "stock",
+          "query": "empty bank teller counter luxury interior"
+        },
+        {
+          "type": "stock",
+          "query": "frustrated person looking at mobile banking balance"
+        },
+        {
+          "type": "stock",
+          "query": "financial district skyscrapers sun background"
+        },
+        {
+          "type": "title",
+          "text": "Where Cash Moves Today"
+        },
+        {
+          "type": "stock",
+          "query": "confident person holding smartphone street"
+        }
+      ],
+      "audio": "/home/runner/work/american-money-crisis/american-money-crisis/work/the-smart-money-left-big-banks-here-s-where-it-went/voice/s00.wav",
+      "start": 0.0,
+      "duration": 66.671667,
+      "beats": [
+        {
+          "type": "stock",
+          "query": "person looking at phone outside big marble bank branch",
+          "dur": 5.0
+        },
+        {
+          "type": "stat",
+          "big": "0.01%",
+          "label": "typical megabank savings account APY",
+          "source": "FDIC Benchmarks, 2026",
+          "dur": 4.0
+        },
+        {
+          "type": "stock",
+          "query": "bank building exterior glass granite pillars",
+          "dur": 5.0
+        },
+        {
+          "type": "stock",
+          "query": "empty bank teller counter luxury interior",
+          "dur": 5.0
+        },
+        {
+          "type": "stock",
+          "query": "frustrated person looking at mobile banking balance",
+          "dur": 5.0
+        },
+        {
+          "type": "stock",
+          "query": "financial district skyscrapers sun background",
+          "dur": 5.0
+        },
+        {
+          "type": "title",
+          "text": "Where Cash Moves Today",
+          "dur": 2.7333333333333334
+        },
+        {
+          "type": "stock",
+          "query": "confident person holding smartphone street",
+          "dur": 5.0
+        },
+        {
+          "type": "stock",
+          "query": "person looking at phone outside big marble bank branch",
+          "dur": 5.0
+        },
+        {
+          "type": "stock",
+          "query": "bank building exterior glass granite pillars",
+          "dur": 5.0
+        },
+        {
+          "type": "stock",
+          "query": "empty bank teller counter luxury interior",
+          "dur": 5.0
+        },
+        {
+          "type": "stock",
+          "query": "frustrated person looking at mobile banking balance",
+          "dur": 5.0
+        },
+        {
+          "type": "stock",
+          "query": "financial district skyscrapers sun background",
+          "dur": 5.0
+        },
+        {
+          "type": "stock",
+          "query": "confident person holding smartphone street",
+          "dur": 4.933333333333337
+        }
+      ]
+    },
+    {
+      "heading": "The Multi-Billion Dollar Gap",
+      "narration": "Meet Elena. Elena is not a Wall Street hedge fund manager. She is an immigrant engineer who arrived in the US five years ago. She works hard, saves diligently, and keeps a tight budget in an economy where the national personal saving rate sits at just 4.10%. Real median household income stands at $87,460, and average hourly earnings sit at $38.10. Everyday costs stay high, with gas averaging $3.50 a gallon and median home prices hovering around $393,300. Used car prices dropped 3.31% year over year, but buying a vehicle still takes real capital. Like millions of working Americans, Elena opened a checking and savings account at the very first major branch she saw near her apartment. Over five years of hard work, she built up $30,000 for emergency cash. Her bank pays her a typical 0.02% APY. How much interest does Elena earn on thirty thousand dollars after an entire year? Exactly six dollars. Six dollars. That barely buys two gallons of gas. Where is the rest of that interest going? Right now, the Federal Reserve sets the benchmark federal funds rate at 3.88%. Commercial banks park institutional money overnight at the Fed risk-free and collect that spread. Meanwhile, those same institutions lend your money back out on 48-month new car loans at 7.47%, 30-year mortgages at 7.21%, and credit cards at an average of 21.19% APR. Credit card delinquency rates reached 2.83%, while total revolving debt hit $1,368.45 billion. Household debt payments consume 11.11% of disposable income. The bank makes thousands on your balance while handing you pocket change. How do they get away with this?",
+      "visuals": [
+        {
+          "type": "title",
+          "text": "The Real Savings Spread"
+        },
+        {
+          "type": "stock",
+          "query": "young female engineer at desk writing"
+        },
+        {
+          "type": "chart",
+          "series": "PSAVERT",
+          "years": 5,
+          "title": "Personal Saving Rate (%)"
+        },
+        {
+          "type": "stat",
+          "big": "4.10%",
+          "label": "US personal saving rate",
+          "source": "BEA / FRED, 2026"
+        },
+        {
+          "type": "chart",
+          "series": "MEHOINUSA672N",
+          "years": 5,
+          "title": "Real Median Household Income ($)"
+        },
+        {
+          "type": "chart",
+          "series": "CES0500000003",
+          "years": 5,
+          "title": "Average Hourly Earnings ($)"
+        },
+        {
+          "type": "chart",
+          "series": "GASREGW",
+          "years": 5,
+          "title": "Average Regular Gas Price ($/gal)"
+        },
+        {
+          "type": "chart",
+          "series": "MSPUS",
+          "years": 5,
+          "title": "Median US Home Sale Price ($)"
+        },
+        {
+          "type": "chart",
+          "series": "CUSR0000SETA02",
+          "years": 5,
+          "title": "Used Car Price Inflation (YoY %)"
+        },
+        {
+          "type": "stat",
+          "big": "$6.00",
+          "label": "annual return on $30,000 at 0.02% APY",
+          "source": "FDIC Benchmarks, 2026"
+        },
+        {
+          "type": "chart",
+          "series": "FEDFUNDS",
+          "years": 5,
+          "title": "Federal Funds Rate (%)"
+        },
+        {
+          "type": "stat",
+          "big": "3.88%",
+          "label": "federal funds rate benchmark",
+          "source": "Federal Reserve, 2026"
+        },
+        {
+          "type": "chart",
+          "series": "TERMCBAUTO48NS",
+          "years": 5,
+          "title": "48-Month Car Loan Rate (%)"
+        },
+        {
+          "type": "chart",
+          "series": "MORTGAGE30US",
+          "years": 5,
+          "title": "30-Year Fixed Mortgage Rate (%)"
+        },
+        {
+          "type": "chart",
+          "series": "TERMCBCCALLNS",
+          "years": 5,
+          "title": "Credit Card Interest Rate (%)"
+        },
+        {
+          "type": "chart",
+          "series": "DRCCLACBS",
+          "years": 5,
+          "title": "Credit Card Delinquency Rate (%)"
+        },
+        {
+          "type": "chart",
+          "series": "REVOLSL",
+          "years": 10,
+          "title": "US Revolving Consumer Debt ($B)"
+        },
+        {
+          "type": "chart",
+          "series": "TDSP",
+          "years": 5,
+          "title": "Household Debt Service Ratio (%)"
+        },
+        {
+          "type": "stock",
+          "query": "credit card stack cash money background"
+        }
+      ],
+      "audio": "/home/runner/work/american-money-crisis/american-money-crisis/work/the-smart-money-left-big-banks-here-s-where-it-went/voice/s01.wav",
+      "start": 66.671667,
+      "duration": 112.011667,
+      "beats": [
+        {
+          "type": "title",
+          "text": "The Real Savings Spread",
+          "dur": 2.0
+        },
+        {
+          "type": "stock",
+          "query": "young female engineer at desk writing",
+          "dur": 3.6333333333333333
+        },
+        {
+          "type": "chart",
+          "series": "PSAVERT",
+          "years": 5,
+          "title": "Personal Saving Rate (%)",
+          "dur": 5.833333333333333
+        },
+        {
+          "type": "stat",
+          "big": "4.10%",
+          "label": "US personal saving rate",
+          "source": "BEA / FRED, 2026",
+          "dur": 2.9
+        },
+        {
+          "type": "chart",
+          "series": "MEHOINUSA672N",
+          "years": 5,
+          "title": "Real Median Household Income ($)",
+          "dur": 5.833333333333333
+        },
+        {
+          "type": "chart",
+          "series": "CES0500000003",
+          "years": 5,
+          "title": "Average Hourly Earnings ($)",
+          "dur": 5.833333333333333
+        },
+        {
+          "type": "chart",
+          "series": "GASREGW",
+          "years": 5,
+          "title": "Average Regular Gas Price ($/gal)",
+          "dur": 5.833333333333333
+        },
+        {
+          "type": "chart",
+          "series": "MSPUS",
+          "years": 5,
+          "title": "Median US Home Sale Price ($)",
+          "dur": 5.833333333333333
+        },
+        {
+          "type": "chart",
+          "series": "CUSR0000SETA02",
+          "years": 5,
+          "title": "Used Car Price Inflation (YoY %)",
+          "dur": 5.833333333333333
+        },
+        {
+          "type": "stat",
+          "big": "$6.00",
+          "label": "annual return on $30,000 at 0.02% APY",
+          "source": "FDIC Benchmarks, 2026",
+          "dur": 2.9
+        },
+        {
+          "type": "chart",
+          "series": "FEDFUNDS",
+          "years": 5,
+          "title": "Federal Funds Rate (%)",
+          "dur": 5.833333333333333
+        },
+        {
+          "type": "stat",
+          "big": "3.88%",
+          "label": "federal funds rate benchmark",
+          "source": "Federal Reserve, 2026",
+          "dur": 2.9
+        },
+        {
+          "type": "chart",
+          "series": "TERMCBAUTO48NS",
+          "years": 5,
+          "title": "48-Month Car Loan Rate (%)",
+          "dur": 5.833333333333333
+        },
+        {
+          "type": "chart",
+          "series": "MORTGAGE30US",
+          "years": 5,
+          "title": "30-Year Fixed Mortgage Rate (%)",
+          "dur": 5.833333333333333
+        },
+        {
+          "type": "chart",
+          "series": "TERMCBCCALLNS",
+          "years": 5,
+          "title": "Credit Card Interest Rate (%)",
+          "dur": 5.833333333333333
+        },
+        {
+          "type": "chart",
+          "series": "DRCCLACBS",
+          "years": 5,
+          "title": "Credit Card Delinquency Rate (%)",
+          "dur": 5.833333333333333
+        },
+        {
+          "type": "chart",
+          "series": "REVOLSL",
+          "years": 10,
+          "title": "US Revolving Consumer Debt ($B)",
+          "dur": 5.833333333333333
+        },
+        {
+          "type": "chart",
+          "series": "TDSP",
+          "years": 5,
+          "title": "Household Debt Service Ratio (%)",
+          "dur": 5.833333333333333
+        },
+        {
+          "type": "stock",
+          "query": "credit card stack cash money background",
+          "dur": 3.6333333333333333
+        },
+        {
+          "type": "stock",
+          "query": "young female engineer at desk writing",
+          "dur": 3.6333333333333333
+        },
+        {
+          "type": "stock",
+          "query": "credit card stack cash money background",
+          "dur": 3.6333333333333333
+        },
+        {
+          "type": "stock",
+          "query": "young female engineer at desk writing",
+          "dur": 3.6333333333333333
+        },
+        {
+          "type": "stock",
+          "query": "credit card stack cash money background",
+          "dur": 3.6333333333333333
+        },
+        {
+          "type": "stock",
+          "query": "young female engineer at desk writing",
+          "dur": 3.6666666666666714
+        }
+      ]
+    },
+    {
+      "heading": "The Inertia Subsidy",
+      "narration": "Why do commercial banks keep savings yields near zero? Are they being malicious? Not necessarily. It boils down to structural mechanics. Banking analysts call this the inertia subsidy. Megabanks do not actually care about capturing retail savings deposits. Their revenue engines rely on corporate credit lines, payment handling, and sticky checking balances. Think about your own daily checking account. Your paycheck lands there via direct deposit. Your electric bill, phone bill, and rent pull from it automatically. Changing all those links takes effort and time. Banks track this behavior through a metric known as deposit beta. They know that because people rarely switch their primary checking accounts, most will leave their emergency savings sitting in the exact same branch out of sheer habit. You leave twenty or thirty thousand dollars earning 0.01% because moving it feels like work. That gives the bank a massive pool of near-free funding. Smart money broke out of this cycle years ago. Wealthy individuals do not treat a bank as a one-stop shop. They decouple their finances. They keep a checking account at a branch for monthly cash flow, but they sweep every spare savings dollar into vehicles that reflect actual market yields. What is the first place that money goes?",
+      "visuals": [
+        {
+          "type": "title",
+          "text": "The Inertia Subsidy Exposed"
+        },
+        {
+          "type": "stock",
+          "query": "corporate bank boardroom executive meeting"
+        },
+        {
+          "type": "stock",
+          "query": "stressed person working at desk with laptop"
+        },
+        {
+          "type": "stock",
+          "query": "direct deposit payroll screen graphic"
+        },
+        {
+          "type": "chart",
+          "series": "UNRATE",
+          "years": 5,
+          "title": "Unemployment Rate (%)"
+        },
+        {
+          "type": "chart",
+          "series": "CPIAUCSL",
+          "years": 5,
+          "title": "Consumer Price Index Inflation (%)"
+        },
+        {
+          "type": "chart",
+          "series": "CUSR0000SEHA",
+          "years": 5,
+          "title": "Rent Inflation Rate (YoY %)"
+        },
+        {
+          "type": "chart",
+          "series": "CPIUFDSL",
+          "years": 5,
+          "title": "Food Price Inflation (YoY %)"
+        },
+        {
+          "type": "stock",
+          "query": "automatic utility bill payment laptop"
+        },
+        {
+          "type": "stock",
+          "query": "wealthy investor office looking at smartphone"
+        },
+        {
+          "type": "stock",
+          "query": "digital money transfer network graphics"
+        }
+      ],
+      "audio": "/home/runner/work/american-money-crisis/american-money-crisis/work/the-smart-money-left-big-banks-here-s-where-it-went/voice/s02.wav",
+      "start": 178.683334,
+      "duration": 72.191667,
+      "beats": [
+        {
+          "type": "title",
+          "text": "The Inertia Subsidy Exposed",
+          "dur": 2.2
+        },
+        {
+          "type": "stock",
+          "query": "corporate bank boardroom executive meeting",
+          "dur": 4.033333333333333
+        },
+        {
+          "type": "stock",
+          "query": "stressed person working at desk with laptop",
+          "dur": 4.033333333333333
+        },
+        {
+          "type": "stock",
+          "query": "direct deposit payroll screen graphic",
+          "dur": 4.033333333333333
+        },
+        {
+          "type": "chart",
+          "series": "UNRATE",
+          "years": 5,
+          "title": "Unemployment Rate (%)",
+          "dur": 6.433333333333334
+        },
+        {
+          "type": "chart",
+          "series": "CPIAUCSL",
+          "years": 5,
+          "title": "Consumer Price Index Inflation (%)",
+          "dur": 6.433333333333334
+        },
+        {
+          "type": "chart",
+          "series": "CUSR0000SEHA",
+          "years": 5,
+          "title": "Rent Inflation Rate (YoY %)",
+          "dur": 6.433333333333334
+        },
+        {
+          "type": "chart",
+          "series": "CPIUFDSL",
+          "years": 5,
+          "title": "Food Price Inflation (YoY %)",
+          "dur": 6.433333333333334
+        },
+        {
+          "type": "stock",
+          "query": "automatic utility bill payment laptop",
+          "dur": 4.033333333333333
+        },
+        {
+          "type": "stock",
+          "query": "wealthy investor office looking at smartphone",
+          "dur": 4.033333333333333
+        },
+        {
+          "type": "stock",
+          "query": "digital money transfer network graphics",
+          "dur": 4.033333333333333
+        },
+        {
+          "type": "stock",
+          "query": "corporate bank boardroom executive meeting",
+          "dur": 4.033333333333333
+        },
+        {
+          "type": "stock",
+          "query": "stressed person working at desk with laptop",
+          "dur": 4.033333333333333
+        },
+        {
+          "type": "stock",
+          "query": "direct deposit payroll screen graphic",
+          "dur": 4.033333333333333
+        },
+        {
+          "type": "stock",
+          "query": "automatic utility bill payment laptop",
+          "dur": 4.033333333333333
+        },
+        {
+          "type": "stock",
+          "query": "wealthy investor office looking at smartphone",
+          "dur": 3.933333333333337
+        }
+      ]
+    },
+    {
+      "heading": "High-Yield Accounts and the FDIC Myth",
+      "narration": "The most common destination is an online high-yield savings account. Yet many people hesitate to move their money because of a major myth. Millions believe cash is only safe if it sits inside a famous brick-and-mortar bank down the street. Is that true? Not at all. Deposit insurance does not scale with bank size. Under the Federal Deposit Insurance Act, FDIC coverage protects up to $250,000 per depositor, per insured bank, for each account category. Credit unions carry the exact same $250,000 limit through the National Credit Union Administration. An online bank with three billion in assets carries the exact same government protection as a megabank with three trillion in assets. Online institutions do not spend money on marble pillars, physical branch rent, or armies of local staff. They operate digitally, pass those cost savings to customers, and offer interest rates aligned with the 3.88% federal funds rate. Modern online accounts link directly to your existing checking account, letting you move cash electronically in one or two business days. If this breakdown is helping you spot hidden leaks in your cash flow, hit the subscribe button right now. It helps us keep bringing you clear, fact-backed financial analysis every week. But what if you want to bypass banks entirely?",
+      "visuals": [
+        {
+          "type": "title",
+          "text": "The FDIC Safety Rule"
+        },
+        {
+          "type": "stock",
+          "query": "smartphone showing high yield bank app"
+        },
+        {
+          "type": "stat",
+          "big": "$250,000",
+          "label": "standard FDIC insurance limit per depositor",
+          "source": "FDIC, 2026"
+        },
+        {
+          "type": "stock",
+          "query": "credit union building sign exterior"
+        },
+        {
+          "type": "stock",
+          "query": "american flag flying near government building"
+        },
+        {
+          "type": "stock",
+          "query": "server data center rack lights"
+        },
+        {
+          "type": "stock",
+          "query": "online bank transfer completed on mobile app"
+        },
+        {
+          "type": "stock",
+          "query": "smiling person checking portfolio on laptop"
+        }
+      ],
+      "audio": "/home/runner/work/american-money-crisis/american-money-crisis/work/the-smart-money-left-big-banks-here-s-where-it-went/voice/s03.wav",
+      "start": 250.875001,
+      "duration": 75.921667,
+      "beats": [
+        {
+          "type": "title",
+          "text": "The FDIC Safety Rule",
+          "dur": 2.7333333333333334
+        },
+        {
+          "type": "stock",
+          "query": "smartphone showing high yield bank app",
+          "dur": 4.933333333333334
+        },
+        {
+          "type": "stat",
+          "big": "$250,000",
+          "label": "standard FDIC insurance limit per depositor",
+          "source": "FDIC, 2026",
+          "dur": 3.966666666666667
+        },
+        {
+          "type": "stock",
+          "query": "credit union building sign exterior",
+          "dur": 4.933333333333334
+        },
+        {
+          "type": "stock",
+          "query": "american flag flying near government building",
+          "dur": 4.933333333333334
+        },
+        {
+          "type": "stock",
+          "query": "server data center rack lights",
+          "dur": 4.933333333333334
+        },
+        {
+          "type": "stock",
+          "query": "online bank transfer completed on mobile app",
+          "dur": 4.933333333333334
+        },
+        {
+          "type": "stock",
+          "query": "smiling person checking portfolio on laptop",
+          "dur": 4.933333333333334
+        },
+        {
+          "type": "stock",
+          "query": "smartphone showing high yield bank app",
+          "dur": 4.933333333333334
+        },
+        {
+          "type": "stock",
+          "query": "credit union building sign exterior",
+          "dur": 4.933333333333334
+        },
+        {
+          "type": "stock",
+          "query": "american flag flying near government building",
+          "dur": 4.933333333333334
+        },
+        {
+          "type": "stock",
+          "query": "server data center rack lights",
+          "dur": 4.933333333333334
+        },
+        {
+          "type": "stock",
+          "query": "online bank transfer completed on mobile app",
+          "dur": 4.933333333333334
+        },
+        {
+          "type": "stock",
+          "query": "smiling person checking portfolio on laptop",
+          "dur": 4.933333333333334
+        },
+        {
+          "type": "stock",
+          "query": "smartphone showing high yield bank app",
+          "dur": 4.933333333333334
+        },
+        {
+          "type": "stock",
+          "query": "credit union building sign exterior",
+          "dur": 5.099999999999994
+        }
+      ]
+    },
+    {
+      "heading": "US Treasury Bills and the State Tax Secret",
+      "narration": "That brings us to the second place smart money moves cash: short-term US Treasury Bills, or T-Bills. When you buy a T-Bill, you lend money directly to the federal government. No commercial bank middleman sits in between. You can buy maturities ranging from 4 weeks up to 52 weeks, backed directly by the US government. But here is the major detail that standard banking videos miss: state and local tax exemption. Under Title 31 of the United States Code, Section 3124, interest earned on direct US Treasury obligations is completely exempt from state and local income taxes. You still pay federal income tax, but state tax authorities cannot touch a single dollar of that yield. Why does this matter? If you live in a high-tax state like California, New York, or New Jersey, a bank CD paying 4.00% is hit by state income taxes. A 4.00% Treasury Bill keeps all state tax savings in your pocket, generating a higher after-tax return. You can purchase T-Bills with zero fees through TreasuryDirect or inside a standard brokerage account. You can even set them to automatically roll over when they mature, building a continuous 4-week cash ladder. But what if you need daily access to your funds without waiting for auctions?",
+      "visuals": [
+        {
+          "type": "title",
+          "text": "The Treasury Bill Advantage"
+        },
+        {
+          "type": "stock",
+          "query": "us treasury building exterior washington dc"
+        },
+        {
+          "type": "stock",
+          "query": "person buying treasury bonds on laptop screen"
+        },
+        {
+          "type": "title",
+          "text": "31 U.S.C. Section 3124"
+        },
+        {
+          "type": "stock",
+          "query": "tax forms calculator pen notebook"
+        },
+        {
+          "type": "stock",
+          "query": "new york skyline high rise buildings"
+        },
+        {
+          "type": "stock",
+          "query": "growth chart upward arrow wealth"
+        },
+        {
+          "type": "stock",
+          "query": "automated system schedule graphics"
+        }
+      ],
+      "audio": "/home/runner/work/american-money-crisis/american-money-crisis/work/the-smart-money-left-big-banks-here-s-where-it-went/voice/s04.wav",
+      "start": 326.796668,
+      "duration": 70.981667,
+      "beats": [
+        {
+          "type": "title",
+          "text": "The Treasury Bill Advantage",
+          "dur": 2.7666666666666666
+        },
+        {
+          "type": "stock",
+          "query": "us treasury building exterior washington dc",
+          "dur": 5.033333333333333
+        },
+        {
+          "type": "stock",
+          "query": "person buying treasury bonds on laptop screen",
+          "dur": 5.033333333333333
+        },
+        {
+          "type": "title",
+          "text": "31 U.S.C. Section 3124",
+          "dur": 2.7666666666666666
+        },
+        {
+          "type": "stock",
+          "query": "tax forms calculator pen notebook",
+          "dur": 5.033333333333333
+        },
+        {
+          "type": "stock",
+          "query": "new york skyline high rise buildings",
+          "dur": 5.033333333333333
+        },
+        {
+          "type": "stock",
+          "query": "growth chart upward arrow wealth",
+          "dur": 5.033333333333333
+        },
+        {
+          "type": "stock",
+          "query": "automated system schedule graphics",
+          "dur": 5.033333333333333
+        },
+        {
+          "type": "stock",
+          "query": "us treasury building exterior washington dc",
+          "dur": 5.033333333333333
+        },
+        {
+          "type": "stock",
+          "query": "person buying treasury bonds on laptop screen",
+          "dur": 5.033333333333333
+        },
+        {
+          "type": "stock",
+          "query": "tax forms calculator pen notebook",
+          "dur": 5.033333333333333
+        },
+        {
+          "type": "stock",
+          "query": "new york skyline high rise buildings",
+          "dur": 5.033333333333333
+        },
+        {
+          "type": "stock",
+          "query": "growth chart upward arrow wealth",
+          "dur": 5.033333333333333
+        },
+        {
+          "type": "stock",
+          "query": "automated system schedule graphics",
+          "dur": 5.033333333333333
+        },
+        {
+          "type": "stock",
+          "query": "us treasury building exterior washington dc",
+          "dur": 5.033333333333331
+        }
+      ]
+    },
+    {
+      "heading": "Brokerage Sweeps and Money Market Funds",
+      "narration": "The third option favorite among institutions is brokerage cash sweeps and Money Market Mutual Funds. Major brokerage platforms allow your uninvested cash to earn current market yields automatically. But you need to understand the structural difference between two common options. First, there are FDIC insured cash sweep programs. In a sweep setup, the brokerage automatically moves your uninvested cash into partner commercial banks behind the scenes. This provides FDIC coverage up to $250,000 per partner bank while earning yield. Second, there are Money Market Mutual Funds. This is where many investors get confused. A Money Market Fund is an investment security, not a bank deposit. It holds short-term debt instruments like US Treasuries and repo agreements. Because it is a security, it is protected by SIPC insurance up to $500,000 per customer, which includes up to $250,000 for uninvested cash claims if the brokerage firm fails. SIPC does not protect against investment loss or guarantee share value. However, government money market funds carry extremely low credit risk because they hold federal government debt. They provide rapid liquidity, letting you sell shares and move cash back to your checking account quickly. How does all of this look when you put it into practice?",
+      "visuals": [
+        {
+          "type": "title",
+          "text": "Sweeps vs Money Market Funds"
+        },
+        {
+          "type": "stock",
+          "query": "stock broker workstation multiple charts"
+        },
+        {
+          "type": "stock",
+          "query": "digital cash flow line transfer graphic"
+        },
+        {
+          "type": "stat",
+          "big": "$500,000",
+          "label": "standard SIPC coverage limit per customer",
+          "source": "SIPC, 2026"
+        },
+        {
+          "type": "stock",
+          "query": "magnifying glass inspecting investment contract"
+        },
+        {
+          "type": "stock",
+          "query": "investor reviewing asset allocation tablet"
+        },
+        {
+          "type": "stock",
+          "query": "fast digital transfer completed laptop"
+        }
+      ],
+      "audio": "/home/runner/work/american-money-crisis/american-money-crisis/work/the-smart-money-left-big-banks-here-s-where-it-went/voice/s05.wav",
+      "start": 397.778335,
+      "duration": 82.49,
+      "beats": [
+        {
+          "type": "title",
+          "text": "Sweeps vs Money Market Funds",
+          "dur": 2.6
+        },
+        {
+          "type": "stock",
+          "query": "stock broker workstation multiple charts",
+          "dur": 4.766666666666667
+        },
+        {
+          "type": "stock",
+          "query": "digital cash flow line transfer graphic",
+          "dur": 4.766666666666667
+        },
+        {
+          "type": "stat",
+          "big": "$500,000",
+          "label": "standard SIPC coverage limit per customer",
+          "source": "SIPC, 2026",
+          "dur": 3.8
+        },
+        {
+          "type": "stock",
+          "query": "magnifying glass inspecting investment contract",
+          "dur": 4.766666666666667
+        },
+        {
+          "type": "stock",
+          "query": "investor reviewing asset allocation tablet",
+          "dur": 4.766666666666667
+        },
+        {
+          "type": "stock",
+          "query": "fast digital transfer completed laptop",
+          "dur": 4.766666666666667
+        },
+        {
+          "type": "stock",
+          "query": "stock broker workstation multiple charts",
+          "dur": 4.766666666666667
+        },
+        {
+          "type": "stock",
+          "query": "digital cash flow line transfer graphic",
+          "dur": 4.766666666666667
+        },
+        {
+          "type": "stock",
+          "query": "magnifying glass inspecting investment contract",
+          "dur": 4.766666666666667
+        },
+        {
+          "type": "stock",
+          "query": "investor reviewing asset allocation tablet",
+          "dur": 4.766666666666667
+        },
+        {
+          "type": "stock",
+          "query": "fast digital transfer completed laptop",
+          "dur": 4.766666666666667
+        },
+        {
+          "type": "stock",
+          "query": "stock broker workstation multiple charts",
+          "dur": 4.766666666666667
+        },
+        {
+          "type": "stock",
+          "query": "digital cash flow line transfer graphic",
+          "dur": 4.766666666666667
+        },
+        {
+          "type": "stock",
+          "query": "magnifying glass inspecting investment contract",
+          "dur": 4.766666666666667
+        },
+        {
+          "type": "stock",
+          "query": "investor reviewing asset allocation tablet",
+          "dur": 4.766666666666667
+        },
+        {
+          "type": "stock",
+          "query": "fast digital transfer completed laptop",
+          "dur": 4.766666666666667
+        },
+        {
+          "type": "stock",
+          "query": "stock broker workstation multiple charts",
+          "dur": 4.599999999999994
+        }
+      ]
+    },
+    {
+      "heading": "Elena's Transformation and Your Setup",
+      "narration": "Let's return to Elena and see how decoupling changed her finances. Elena did not close her traditional bank account. She kept her primary checking account open at the local branch with one month of living expenses to cover daily bills and direct deposit. But she moved her remaining $30,000 emergency balance into a high-yield cash setup earning roughly 3.80% APY. What was her old return? Six dollars a year. Under her new setup, that same $30,000 generates $1,140 every single year. That is $1,134 in additional income deposited into her account. She did not trade risky stocks. She did not buy speculative crypto. She did not work extra shifts. She simply stopped handing her bank free capital. Setting this up takes less than thirty minutes. You open a verified high-yield savings or brokerage cash account, connect your existing checking account, and transfer your emergency reserves. You keep your everyday convenience while capturing real yield. How can you execute this exact plan starting today?",
+      "visuals": [
+        {
+          "type": "title",
+          "text": "Elena's Cash Makeover"
+        },
+        {
+          "type": "stock",
+          "query": "confident woman smiling working on laptop"
+        },
+        {
+          "type": "stock",
+          "query": "checking account checkbook ledger close up"
+        },
+        {
+          "type": "stat",
+          "big": "$1,140",
+          "label": "annual return on $30,000 at 3.80% APY",
+          "source": "Yield Comparison, 2026"
+        },
+        {
+          "type": "stat",
+          "big": "+$1,134",
+          "label": "net annual gain from moving cash",
+          "source": "Case Study, 2026"
+        },
+        {
+          "type": "stock",
+          "query": "piggy bank filling with coins growth"
+        },
+        {
+          "type": "stock",
+          "query": "stopwatch timing thirty minutes desk"
+        },
+        {
+          "type": "stock",
+          "query": "happy person looking at banking app phone"
+        }
+      ],
+      "audio": "/home/runner/work/american-money-crisis/american-money-crisis/work/the-smart-money-left-big-banks-here-s-where-it-went/voice/s06.wav",
+      "start": 480.26833500000004,
+      "duration": 68.97,
+      "beats": [
+        {
+          "type": "title",
+          "text": "Elena's Cash Makeover",
+          "dur": 2.6666666666666665
+        },
+        {
+          "type": "stock",
+          "query": "confident woman smiling working on laptop",
+          "dur": 4.866666666666666
+        },
+        {
+          "type": "stock",
+          "query": "checking account checkbook ledger close up",
+          "dur": 4.866666666666666
+        },
+        {
+          "type": "stat",
+          "big": "$1,140",
+          "label": "annual return on $30,000 at 3.80% APY",
+          "source": "Yield Comparison, 2026",
+          "dur": 3.9
+        },
+        {
+          "type": "stat",
+          "big": "+$1,134",
+          "label": "net annual gain from moving cash",
+          "source": "Case Study, 2026",
+          "dur": 3.9
+        },
+        {
+          "type": "stock",
+          "query": "piggy bank filling with coins growth",
+          "dur": 4.866666666666666
+        },
+        {
+          "type": "stock",
+          "query": "stopwatch timing thirty minutes desk",
+          "dur": 4.866666666666666
+        },
+        {
+          "type": "stock",
+          "query": "happy person looking at banking app phone",
+          "dur": 4.866666666666666
+        },
+        {
+          "type": "stock",
+          "query": "confident woman smiling working on laptop",
+          "dur": 4.866666666666666
+        },
+        {
+          "type": "stock",
+          "query": "checking account checkbook ledger close up",
+          "dur": 4.866666666666666
+        },
+        {
+          "type": "stock",
+          "query": "piggy bank filling with coins growth",
+          "dur": 4.866666666666666
+        },
+        {
+          "type": "stock",
+          "query": "stopwatch timing thirty minutes desk",
+          "dur": 4.866666666666666
+        },
+        {
+          "type": "stock",
+          "query": "happy person looking at banking app phone",
+          "dur": 4.866666666666666
+        },
+        {
+          "type": "stock",
+          "query": "confident woman smiling working on laptop",
+          "dur": 4.866666666666666
+        },
+        {
+          "type": "stock",
+          "query": "checking account checkbook ledger close up",
+          "dur": 4.966666666666676
+        }
+      ]
+    },
+    {
+      "heading": "Taking Back Your Cash Yield",
+      "narration": "Remember that giant bank branch on the downtown corner with the granite pillars and brass doors from the start of our video? Now you know who paid for it. It was funded by millions of everyday account holders leaving thousands of dollars parked at 0.01%. You do not have to pay that inertia tax anymore. Here is your three-step playbook: First, keep no more than one month of operating expenses in a zero-yield checking account. Second, make sure every dollar of your emergency fund sits in an account protected by FDIC insurance, NCUA coverage, or direct US Treasury backing. Third, if you live in a state with income tax, evaluate short-term T-Bills to keep your interest earnings exempt from state taxes. Take twenty minutes this week to check your savings APY and make the move. You worked hard for your money, and it should work just as hard for you. What interest rate is your main bank paying you right now, and what is keeping you from moving that cash? Drop your answers in the comments below. Hit like and subscribe so you never miss an episode, and check out our full breakdown on debt cycles next. This video is for educational purposes only and does not constitute financial advice.",
+      "visuals": [
+        {
+          "type": "title",
+          "text": "The Action Playbook"
+        },
+        {
+          "type": "stock",
+          "query": "grand bank building exterior columns sunny day"
+        },
+        {
+          "type": "stock",
+          "query": "person taking cash out of wallet smiling"
+        },
+        {
+          "type": "stock",
+          "query": "checklist clipboard checking off action items"
+        },
+        {
+          "type": "stock",
+          "query": "treasury bill certificate document overlay"
+        },
+        {
+          "type": "stock",
+          "query": "person relaxed drinking coffee at desk laptop"
+        },
+        {
+          "type": "stock",
+          "query": "typing youtube comment on keyboard"
+        },
+        {
+          "type": "stock",
+          "query": "subscribe button animation mouse cursor"
+        },
+        {
+          "type": "title",
+          "text": "Education, Not Financial Advice"
+        }
+      ],
+      "audio": "/home/runner/work/american-money-crisis/american-money-crisis/work/the-smart-money-left-big-banks-here-s-where-it-went/voice/s07.wav",
+      "start": 549.238335,
+      "duration": 74.09,
+      "beats": [
+        {
+          "type": "title",
+          "text": "The Action Playbook",
+          "dur": 2.7
+        },
+        {
+          "type": "stock",
+          "query": "grand bank building exterior columns sunny day",
+          "dur": 4.9
+        },
+        {
+          "type": "stock",
+          "query": "person taking cash out of wallet smiling",
+          "dur": 4.9
+        },
+        {
+          "type": "stock",
+          "query": "checklist clipboard checking off action items",
+          "dur": 4.9
+        },
+        {
+          "type": "stock",
+          "query": "treasury bill certificate document overlay",
+          "dur": 4.9
+        },
+        {
+          "type": "stock",
+          "query": "person relaxed drinking coffee at desk laptop",
+          "dur": 4.9
+        },
+        {
+          "type": "stock",
+          "query": "typing youtube comment on keyboard",
+          "dur": 4.9
+        },
+        {
+          "type": "stock",
+          "query": "subscribe button animation mouse cursor",
+          "dur": 4.9
+        },
+        {
+          "type": "title",
+          "text": "Education, Not Financial Advice",
+          "dur": 2.7
+        },
+        {
+          "type": "stock",
+          "query": "grand bank building exterior columns sunny day",
+          "dur": 4.9
+        },
+        {
+          "type": "stock",
+          "query": "person taking cash out of wallet smiling",
+          "dur": 4.9
+        },
+        {
+          "type": "stock",
+          "query": "checklist clipboard checking off action items",
+          "dur": 4.9
+        },
+        {
+          "type": "stock",
+          "query": "treasury bill certificate document overlay",
+          "dur": 4.9
+        },
+        {
+          "type": "stock",
+          "query": "person relaxed drinking coffee at desk laptop",
+          "dur": 4.9
+        },
+        {
+          "type": "stock",
+          "query": "typing youtube comment on keyboard",
+          "dur": 4.9
+        },
+        {
+          "type": "stock",
+          "query": "subscribe button animation mouse cursor",
+          "dur": 4.999999999999986
+        }
+      ]
+    }
+  ],
+  "topic": "The Smart Money Left Big Banks. Here\u2019s Where It Went",
+  "grounding_sources": [],
+  "title_candidates": [
+    {
+      "title": "Where Rich People Put Savings in 2025 (3.88% Yield)",
+      "score": 96
+    },
+    {
+      "title": "Rich People Put Savings in 3.88% FDIC Insured Accounts",
+      "score": 96
+    },
+    {
+      "title": "Rich People Put Savings in Online Vaults for 3.88% Yield",
+      "score": 94
+    },
+    {
+      "title": "Rich People Savings: Where $30,000 Earns 3.88% in 2025",
+      "score": 92
+    },
+    {
+      "title": "Where Rich People Store Savings Beyond 0.02% Accounts",
+      "score": 92
+    }
+  ],
+  "search_queries": [
+    "where rich people put savings",
+    "why major institutions pay low interest",
+    "high yield savings account vs standard savings"
+  ]
+}
