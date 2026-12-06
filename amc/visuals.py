@@ -247,6 +247,14 @@ def render_beat(beat, dur, out_mp4: Path, stock: Stock, tmp: Path):
     tmp.mkdir(parents=True, exist_ok=True)
     frames = max(1, int(round(dur * FPS)))
     vf_cover = f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},setsar=1"
+    if t in ("chart", "stat", "title"):
+        try:
+            from . import motion
+            if motion.available():
+                motion.render(beat, dur, out_mp4)
+                return
+        except Exception as e:
+            print("  motion beat failed, using basic version:", str(e)[:200])
     if t == "chart":
         try:
             fd = chart_frames(beat, tmp / (out_mp4.stem + "_frames"))

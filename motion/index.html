@@ -1,0 +1,223 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<!-- American Money Crisis motion beats, in the Lemo-Opuscar "Data Storytelling" style
+     (cream paper, red-blue pencil drawing every mark, handwritten notes pinned to the numbers).
+     Page contract: window.READY, window.DUR, window.render(t). Params: ?f=<job json in jobs/>. -->
+<style>
+@font-face{font-family:Caveat;src:url(fonts/Caveat.ttf)}
+@font-face{font-family:Newsreader;src:url(fonts/Newsreader.ttf)}
+@font-face{font-family:PlexMono;src:url(fonts/IBMPlexMono-Medium.ttf)}
+html,body{margin:0;background:#efe6d2;overflow:hidden}
+canvas{display:block}
+</style></head>
+<body><canvas id="c" width="1920" height="1080"></canvas>
+<script type="module">
+import { clamp, lerp, seg, ss, eo, eio, back, mulberry, hash, vnoise } from '/core/lib.js';
+
+const W = 1920, H = 1080;
+const cv = document.getElementById('c'), g = cv.getContext('2d');
+const PAPER = '#efe6d2', INK = '#2b2620', GRID = '#cfc3a8', BLUE = '#2f5d9e', RED = '#c3362b', FADE = '#8a7f6c';
+const HAND = '"Caveat", "Segoe Print", "Comic Sans MS", cursive';
+const SERIF = '"Newsreader", "IM Fell English", Georgia, serif';
+const MONO = '"PlexMono", "DejaVu Sans Mono", monospace';
+
+const q = new URLSearchParams(location.search);
+const job = await (await fetch('jobs/' + (q.get('f') || 'demo.json'))).json();
+window.DUR = job.dur || 6;
+
+// ---------- paper: fixed-seed fibre noise + faint dot grid (pre-rendered once) ----------
+const paper = document.createElement('canvas'); paper.width = W + 400; paper.height = H + 400;
+{
+  const p = paper.getContext('2d'), r = mulberry(7);
+  p.fillStyle = PAPER; p.fillRect(0, 0, paper.width, paper.height);
+  const img = p.getImageData(0, 0, paper.width, paper.height), d = img.data;
+  for (let i = 0; i < d.length; i += 4) { const n = (r() - .5) * 10; d[i] += n; d[i + 1] += n; d[i + 2] += n * .8; }
+  p.putImageData(img, 0, 0);
+  p.globalAlpha = .18; p.strokeStyle = '#a89878';
+  for (let k = 0; k < 900; k++) { const x = r() * paper.width, y = r() * paper.height, a = r() * 6.28, l = 6 + r() * 22;
+    p.lineWidth = .6; p.beginPath(); p.moveTo(x, y); p.lineTo(x + Math.cos(a) * l, y + Math.sin(a) * l); p.stroke(); }
+  p.globalAlpha = .35; p.fillStyle = GRID;
+  for (let x = 0; x < paper.width; x += 40) for (let y = 0; y < paper.height; y += 40) { p.beginPath(); p.arc(x, y, 1.3, 0, 6.28); p.fill(); }
+}
+
+// ---------- the red-blue pencil (tip end only, from the lower right) ----------
+function pencil(x, y, lift, lead, t) {
+  const ang = -2.35, L = 520, w = 34;
+  const sh = 10 + lift * 26;
+  g.save();
+  // shadow drifts farther and softer with lift
+  g.translate(x + sh, y + sh * .8); g.rotate(ang + Math.PI); g.globalAlpha = .16 - lift * .06;
+  g.filter = `blur(${4 + lift * 10}px)`; g.fillStyle = '#000'; g.fillRect(40, -w / 2, L, w); g.filter = 'none';
+  g.restore();
+  g.save();
+  g.translate(x, y - lift * 18); g.rotate(ang + Math.PI);
+  // sharpened wood cone
+  g.fillStyle = '#e2b27a'; g.beginPath(); g.moveTo(0, 0); g.lineTo(70, -w / 2); g.lineTo(70, w / 2); g.closePath(); g.fill();
+  g.strokeStyle = 'rgba(120,80,40,.5)'; g.lineWidth = 1.2;
+  for (let k = -1; k <= 1; k++) { g.beginPath(); g.moveTo(14, k * 2); g.lineTo(70, k * 10); g.stroke(); }
+  // graphite tip
+  g.fillStyle = lead === 'red' ? RED : BLUE; g.beginPath(); g.moveTo(0, 0); g.lineTo(18, -4.5); g.lineTo(18, 4.5); g.closePath(); g.fill();
+  // hex body: blue half then red half; highlight stripe
+  const bodyCol = lead === 'red' ? RED : BLUE;
+  g.fillStyle = bodyCol; g.fillRect(70, -w / 2, L, w);
+  g.fillStyle = 'rgba(255,255,255,.22)'; g.fillRect(70, -w / 2 + 5, L, 6);
+  g.fillStyle = 'rgba(0,0,0,.18)'; g.fillRect(70, w / 2 - 8, L, 8);
+  g.restore();
+}
+
+// ---------- handwriting: written on left to right, per-glyph jitter ----------
+function hand(text, x, y, size, col, p, seed = 1, align = 'left') {
+  g.save(); g.font = `600 ${size}px ${HAND}`; g.fillStyle = col; g.textBaseline = 'alphabetic';
+  const total = g.measureText(text).width;
+  let cx = align === 'center' ? x - total / 2 : align === 'right' ? x - total : x;
+  const shown = Math.floor(text.length * clamp(p)); let tipX = cx, tipY = y;
+  for (let i = 0; i < text.length; i++) {
+    const ch = text[i], w = g.measureText(ch).width;
+    if (i < shown) {
+      const j = hash(seed * 31 + i);
+      g.save(); g.translate(cx, y + (j - .5) * size * .06); g.rotate((j - .5) * .05); g.fillText(ch, 0, 0); g.restore();
+      tipX = cx + w; tipY = y - size * .3 + Math.sin(i * 2.1) * size * .12;
+    }
+    cx += w;
+  }
+  g.restore();
+  return { x: tipX, y: tipY, w: total };
+}
+
+// un-closed ring around a mark (pencil leader target)
+function ring(x, y, r, p, col, seed = 3, sy = .86) {
+  g.save(); g.strokeStyle = col; g.lineWidth = 4; g.lineCap = 'round'; g.beginPath();
+  const a0 = -2.2, span = 5.6 * clamp(p);
+  for (let k = 0; k <= 40; k++) { const a = a0 + span * k / 40; const rr = r * (1 + (vnoise(seed + k * .3) - .5) * .12);
+    const px = x + Math.cos(a) * rr, py = y + Math.sin(a) * rr * sy; k ? g.lineTo(px, py) : g.moveTo(px, py); }
+  g.stroke(); g.restore();
+}
+function wobblyLine(x0, y0, x1, y1, p, col, wdt = 3, seed = 5) {
+  g.save(); g.strokeStyle = col; g.lineWidth = wdt; g.lineCap = 'round'; g.beginPath();
+  const n = 30, m = Math.round(n * clamp(p));
+  for (let k = 0; k <= m; k++) { const u = k / n; const off = (vnoise(seed + u * 4) - .5) * 10 * Math.sin(u * Math.PI);
+    const px = lerp(x0, x1, u) + off * .3, py = lerp(y0, y1, u) + off; k ? g.lineTo(px, py) : g.moveTo(px, py); }
+  g.stroke(); g.restore();
+}
+
+function background(cam) {
+  g.setTransform(1, 0, 0, 1, 0, 0);
+  g.drawImage(paper, -200 - cam.x * .2, -200 - cam.y * .2);
+}
+
+// ---------- scenes ----------
+function sceneTitle(t, D) {
+  const cam = { x: 0, y: 0 }; background(cam);
+  const z = 1 + t * .01; g.setTransform(z, 0, 0, z, W / 2 * (1 - z), H / 2 * (1 - z));
+  const kick = (job.kicker || '').toUpperCase();
+  g.font = `500 30px ${MONO}`; g.fillStyle = FADE; g.globalAlpha = eo(seg(t, .05, .45));
+  g.textAlign = 'center'; g.fillText(kick, W / 2, 380); g.globalAlpha = 1;
+  // hairline rule drawn by the pencil
+  const rp = eio(seg(t, .15, .8)); wobblyLine(W / 2 - 360, 430, W / 2 + 360, 430, rp, INK, 2.5, 9);
+  // headline (serif, world space)
+  g.font = `600 112px ${SERIF}`; g.fillStyle = INK; g.textAlign = 'center';
+  const words = job.text.split(' '); const lines = []; let cur = '';
+  for (const w of words) { const tt = (cur + ' ' + w).trim(); if (g.measureText(tt).width > 1500 && cur) { lines.push(cur); cur = w; } else cur = tt; }
+  lines.push(cur);
+  lines.forEach((l, i) => { const a = eo(seg(t, .35 + i * .18, .9 + i * .18)); g.globalAlpha = a;
+    g.fillText(l, W / 2, 560 + i * 128 + (1 - a) * 24); });
+  g.globalAlpha = 1;
+  // handwritten aside in blue under it
+  if (job.note) { const tip = hand(job.note, W / 2, 560 + lines.length * 128 + 40, 62, BLUE, seg(t, 1.0, 1.0 + job.note.length * .045), 4, 'center');
+    const writing = t > 1.0 && t < 1.0 + job.note.length * .045; pencil(tip.x + 6, tip.y + 20, writing ? .05 + .05 * Math.sin(t * 40) : clamp((t - 1.0 - job.note.length * .045) * 2), 'blue'); }
+  else { const done = seg(t, .8, 1.4); pencil(W / 2 + 360 + done * 300, 430 + done * 200, done, 'blue'); }
+  g.textAlign = 'left';
+}
+
+function sceneStat(t, D) {
+  background({ x: 0, y: 0 });
+  // punch-in over 2 frames with decaying shake at the moment the number lands
+  const land = 1.0, k = seg(t, land, land + .06), shake = t > land ? Math.exp(-(t - land) * 8) * Math.sin((t - land) * 70) * 6 : 0;
+  const z = 1 + .04 * k + t * .006; g.setTransform(z, 0, 0, z, W / 2 * (1 - z) + shake, H / 2 * (1 - z));
+  const big = job.big || '';
+  // number written on by the red pencil
+  const wp = seg(t, .25, land);
+  const tip = hand(big, W / 2, 560, 300, RED, wp, 2, 'center');
+  // underline + un-closed ring after landing
+  ring(W / 2, 470, Math.max(260, tip.w * .6), eo(seg(t, land + .1, land + .7)), RED, 6, 190 / Math.max(260, tip.w * .6));
+  // label in serif, caption style with hairline rule and kicker
+  const la = eo(seg(t, land + .3, land + .9));
+  g.globalAlpha = la; wobblyLine(260, 715, 1660, 715, la, INK, 1.6, 11);
+  g.font = `500 64px ${SERIF}`; g.fillStyle = INK; g.textAlign = 'center';
+  g.fillText(job.label || '', W / 2, 795);
+  if (job.source) { g.font = `500 28px ${MONO}`; g.fillStyle = FADE; g.fillText(('SOURCE: ' + job.source).toUpperCase(), W / 2, 855); }
+  g.globalAlpha = 1; g.textAlign = 'left';
+  const writing = t > .25 && t < land; const lift = writing ? .04 + .04 * Math.abs(Math.sin(t * 30)) : clamp((t - land) * 1.5);
+  pencil(tip.x + 10, tip.y + 70, lift, 'red');
+}
+
+function sceneChart(t, D) {
+  const pts = job.points; const n = pts.length;
+  const ys = pts.map(p => p[1]); let ymin = Math.min(...ys), ymax = Math.max(...ys);
+  const pad = (ymax - ymin) * .15 || 1; ymin -= pad; ymax += pad;
+  const box = { x0: 230, x1: 1700, y0: 230, y1: 820 };
+  const X = i => lerp(box.x0, box.x1, i / (n - 1)), Y = v => lerp(box.y1, box.y0, (v - ymin) / (ymax - ymin));
+  const drawEnd = Math.max(2.2, D - 2.0), p = eio(seg(t, .6, drawEnd)); const k = p * (n - 1);
+  const ki = Math.floor(k), kf = k - ki;
+  const headX = lerp(X(ki), X(Math.min(n - 1, ki + 1)), kf), headY = lerp(Y(ys[ki]), Y(ys[Math.min(n - 1, ki + 1)]), kf);
+  // camera: track the newest mark at ~60% width, then pull back to the full view
+  const pull = eio(seg(t, drawEnd - .2, drawEnd + 1.0));
+  const zoom = lerp(1.35, 1.0, Math.max(pull, eo(seg(t, 0, .6)) * 0));
+  const cx = lerp(clamp(headX - W * .1, W / 2 - 300, W / 2 + 300), W / 2, pull), cy = lerp(headY * .5 + H / 4, H / 2, pull);
+  background({ x: cx - W / 2, y: cy - H / 2 });
+  g.setTransform(zoom, 0, 0, zoom, W / 2 - cx * zoom, H / 2 - cy * zoom);
+  // axes grow
+  const ax = eo(seg(t, 0, .7));
+  wobblyLine(box.x0, box.y1, lerp(box.x0, box.x1, ax), box.y1, 1, INK, 2.5, 1);
+  wobblyLine(box.x0, box.y1, box.x0, lerp(box.y1, box.y0, ax), 1, INK, 2.5, 2);
+  g.font = `500 24px ${MONO}`; g.fillStyle = FADE; g.globalAlpha = ax;
+  for (let j = 0; j <= 4; j++) { const v = lerp(ymin, ymax, j / 4), yy = Y(v);
+    g.fillText(fmt(v), box.x0 - 150, yy + 8); g.strokeStyle = GRID; g.lineWidth = 1; g.beginPath(); g.moveTo(box.x0, yy); g.lineTo(box.x1, yy); g.stroke(); }
+  const labels = job.xlabels || [];
+  labels.forEach(([i, s]) => { if (i <= k + .5) g.fillText(s, X(i) - 30, box.y1 + 44); });
+  g.globalAlpha = 1;
+  // series in ink, every mark lands with a pop
+  g.strokeStyle = INK; g.lineWidth = 4.5; g.lineJoin = 'round'; g.beginPath();
+  for (let i = 0; i <= ki; i++) { i ? g.lineTo(X(i), Y(ys[i])) : g.moveTo(X(i), Y(ys[i])); }
+  g.lineTo(headX, headY); g.stroke();
+  const stepDots = Math.max(1, Math.round(n / 40));
+  for (let i = 0; i <= ki; i += stepDots) { const tt = (i / (n - 1)); const born = lerp(.6, drawEnd, eio.inv ? tt : tt);
+    const pop = back(seg(t, born, born + .25)); g.fillStyle = valueCol(ys[i]); g.strokeStyle = INK; g.lineWidth = 2;
+    g.beginPath(); g.arc(X(i), Y(ys[i]), 7 * clamp(pop, 0, 1.3), 0, 6.28); g.fill(); g.stroke(); }
+  // title: the chart's own headline, in world space
+  g.font = `600 58px ${SERIF}`; g.fillStyle = INK; g.globalAlpha = eo(seg(t, .1, .8)); g.fillText(job.title || '', box.x0, 150);
+  g.font = `500 24px ${MONO}`; g.fillStyle = FADE; g.fillText((job.unit || '').toUpperCase(), box.x0, 190); g.globalAlpha = 1;
+  // pinned note on the last value, red lead for a record, blue otherwise
+  const last = ys[n - 1], lx = X(n - 1), ly = Y(last);
+  const notep = seg(t, drawEnd + .1, drawEnd + .1 + 1.2);
+  const lead = job.lead || 'red';
+  ring(lx, ly, 34, eo(seg(t, drawEnd, drawEnd + .5)), lead === 'red' ? RED : BLUE, 8);
+  const noteTxt = job.note || fmt(last);
+  const ny = ly < (box.y0 + box.y1) / 2 ? ly + 120 : ly - 90;
+  wobblyLine(lx - 30, ly + (ny > ly ? 30 : -30), lx - 160, ny - 20, eo(seg(t, drawEnd + .2, drawEnd + .5)), lead === 'red' ? RED : BLUE, 3, 12);
+  const tip = hand(noteTxt, lx - 170, ny, 56, lead === 'red' ? RED : BLUE, notep, 7, 'right');
+  // source strip
+  g.font = `500 22px ${MONO}`; g.fillStyle = FADE; g.fillText(('SOURCE: ' + (job.source || '')).toUpperCase(), box.x0, box.y1 + 80);
+  // pencil: drawing → writing the note → exit
+  const drawing = t > .6 && t < drawEnd;
+  let px = headX, py = headY, lift = drawing ? .03 + .05 * Math.abs(Math.sin(t * 22)) : .5;
+  if (t >= drawEnd) { px = notep > 0 && notep < 1 ? tip.x : lx + 40; py = notep > 0 && notep < 1 ? tip.y + 14 : ly + 40; lift = notep > 0 && notep < 1 ? .05 : seg(t, drawEnd + 1.4, drawEnd + 2.0) * 2; }
+  if (t < .6) { px = box.x0; py = box.y1; lift = 1 - seg(t, .2, .6); }
+  pencil(px, py, clamp(lift, 0, 2), lead);
+}
+function valueCol(v) { return '#d8cfbd'; }
+function fmt(v) {
+  const a = Math.abs(v), u = job.unit_fmt || '';
+  let s = a >= 1e6 ? (v / 1e6).toFixed(1) + 'M' : a >= 1e4 ? Math.round(v).toLocaleString('en-US') : a >= 100 ? v.toFixed(0) : v.toFixed(1);
+  if (u === '$') s = '$' + s; if (u === '%') s = s + '%'; return s;
+}
+
+window.render = t => {
+  g.setTransform(1, 0, 0, 1, 0, 0); g.clearRect(0, 0, W, H);
+  const D = window.DUR;
+  if (job.type === 'chart') sceneChart(t, D); else if (job.type === 'stat') sceneStat(t, D); else sceneTitle(t, D);
+  g.setTransform(1, 0, 0, 1, 0, 0);
+};
+await document.fonts.ready;
+window.READY = true;
+</script></body></html>

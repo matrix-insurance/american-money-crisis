@@ -50,6 +50,18 @@ jobs:
 
       - run: pip install -r requirements.txt
 
+      - name: Motion graphics engine (Lemo-Opuscar, pinned) and fonts
+        run: |
+          git clone -q https://github.com/lemomo-ai/lemo-opuscar ~/lemo-opuscar
+          git -C ~/lemo-opuscar checkout -q 439b98af08b04400f8fd8a8dd19cd773c0c96532
+          cd ~/lemo-opuscar && npm install --no-audit --no-fund --loglevel=error
+          node node_modules/playwright-core/cli.js install --with-deps chromium-headless-shell
+          mkdir -p "$GITHUB_WORKSPACE/motion/fonts" && cd "$GITHUB_WORKSPACE/motion/fonts"
+          curl -sSL -o Caveat.ttf "https://github.com/google/fonts/raw/main/ofl/caveat/Caveat%5Bwght%5D.ttf"
+          curl -sSL -o Newsreader.ttf "https://github.com/google/fonts/raw/main/ofl/newsreader/Newsreader%5Bopsz,wght%5D.ttf"
+          curl -sSL -o IBMPlexMono-Medium.ttf "https://github.com/google/fonts/raw/main/ofl/ibmplexmono/IBMPlexMono-Medium.ttf"
+          ls -la
+
       - name: Make video
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
