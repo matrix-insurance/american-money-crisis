@@ -81,7 +81,11 @@ def upload(video, thumb, title, description, tags, scheduled_for=None):
     url = None
     for _ in range(15 if scheduled_for else 60):  # wait for YouTube processing
         time.sleep(20)
-        g = requests.get(f"{API}/posts/{post_id}", headers=_h(), timeout=60)
+        try:
+            g = requests.get(f"{API}/posts/{post_id}", headers=_h(), timeout=60)
+        except requests.RequestException as e:
+            print("  status check failed (will retry):", str(e)[:120])
+            continue
         if g.status_code != 200:
             continue
         p = g.json().get("post", g.json())
