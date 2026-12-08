@@ -1,0 +1,1297 @@
+{
+  "title": "Middle class leaving high cost areas on $87,460 salary",
+  "thumbnail_text": "THE MIDDLE CLASS EXIT",
+  "thumbnail_query": "worried middle class couple kitchen bills",
+  "thumbnail": {
+    "lines": [
+      {
+        "text": "THE SMART"
+      },
+      {
+        "text": "EXIT",
+        "box": "gold"
+      },
+      {
+        "text": "PLAN"
+      }
+    ],
+    "badge": "ALERT",
+    "arrow": "down",
+    "accent": "gold",
+    "photo": "worried couple household budget"
+  },
+  "description": "If you are part of the middle class leaving high cost living areas, this video breaks down why middle class families earning $87k are still going broke.\nLearn how to avoid moving to zero tax state mistakes and navigate 7.21% mortgage rates with a realistic downshifting framework.\n\nDiscover why middle-class American families earning median incomes feel broke and how smart households are executing strategic downshifts. Learn about housing traps, tax rules, interest rate differentials, and actionable cash flow strategies.",
+  "tags": [
+    "middle class leaving high cost living",
+    "why middle class is broke",
+    "middle class budget breakdown",
+    "moving to zero tax state mistakes",
+    "texas property tax vs income tax",
+    "florida home insurance crisis",
+    "7 percent mortgage rate impact",
+    "how to downshift lifestyle",
+    "median income budget breakdown",
+    "high cost of living escape",
+    "credit card debt trap 2024",
+    "middle class liquidity trap"
+  ],
+  "comment_question": "Are you considering a defensive move or downsizing to boost your savings rate? Share your thoughts below!",
+  "sources": [
+    "Federal Reserve Bank of St. Louis (FRED Economic Data)",
+    "Freddie Mac Primary Mortgage Market Survey",
+    "Bureau of Labor Statistics (BLS)",
+    "U.S. Census Bureau & HUD",
+    "Internal Revenue Service (IRS)"
+  ],
+  "sections": [
+    {
+      "heading": "The Middle Class Trap",
+      "narration": "It is 9:30 on a Tuesday evening. The kids are finally asleep. You sit down at the kitchen table, unlock your phone, and open your banking app. The screen glows in the dark room. You see your direct deposit from last Friday, but the account balance is already dangerously low. You scroll down. The $580 car note cleared yesterday. The credit card minimum payment took another chunk. The grocery store run on Sunday took almost $300. Outside your window, the street looks calm. Two cars in every driveway, manicured lawns, porch lights glowing. Yet behind those front doors, families earning solid money are quietly running out of cash. Hold on to that kitchen table scene, because we are coming right back to it. Here is the hidden truth: earning an $87,460 salary does not make you secure anymore. The modern consumer framework was built to siphon off every spare penny through interest payments and rising fixed expenses. Smart households have figured this out. They are not waiting for relief. They are making a quiet, calculated exit. We will break this down across three key areas. First, the brutal household math trapping ordinary families. Second, the relocation traps and tax rules that trip up unsuspecting movers. Third, the step-by-step downshifting playbook you can use to free up thousands in monthly cash flow. Let's get into it.",
+      "visuals": [
+        {
+          "type": "stock",
+          "query": "stressed person checking phone banking app late night"
+        },
+        {
+          "type": "stat",
+          "big": "$87,460",
+          "label": "Real Median US Household Income",
+          "source": "US Census Bureau via FRED, 2025"
+        },
+        {
+          "type": "stock",
+          "query": "suburban neighborhood street quiet evening homes"
+        },
+        {
+          "type": "stock",
+          "query": "credit card bill statement on table with pen"
+        },
+        {
+          "type": "stock",
+          "query": "worried man reviewing documents serious expression"
+        },
+        {
+          "type": "stock",
+          "query": "calculator and house keys on wooden table"
+        },
+        {
+          "type": "stock",
+          "query": "person writing down financial goals notebook"
+        },
+        {
+          "type": "stock",
+          "query": "family walking into sunlit modern living room"
+        }
+      ],
+      "audio": "/home/runner/work/american-money-crisis/american-money-crisis/work/the-smart-middle-class-has-started-looking-for-the-exit/voice/s00.wav",
+      "start": 0.0,
+      "duration": 81.921667,
+      "beats": [
+        {
+          "type": "stock",
+          "query": "stressed person checking phone banking app late night",
+          "dur": 4.6
+        },
+        {
+          "type": "stat",
+          "big": "$87,460",
+          "label": "Real Median US Household Income",
+          "source": "US Census Bureau via FRED, 2025",
+          "dur": 3.6666666666666665
+        },
+        {
+          "type": "stock",
+          "query": "suburban neighborhood street quiet evening homes",
+          "dur": 4.6
+        },
+        {
+          "type": "stock",
+          "query": "credit card bill statement on table with pen",
+          "dur": 4.6
+        },
+        {
+          "type": "stock",
+          "query": "worried man reviewing documents serious expression",
+          "dur": 4.6
+        },
+        {
+          "type": "stock",
+          "query": "calculator and house keys on wooden table",
+          "dur": 4.6
+        },
+        {
+          "type": "stock",
+          "query": "person writing down financial goals notebook",
+          "dur": 4.6
+        },
+        {
+          "type": "stock",
+          "query": "family walking into sunlit modern living room",
+          "dur": 4.6
+        },
+        {
+          "type": "stock",
+          "query": "stressed person checking phone banking app late night",
+          "dur": 4.6
+        },
+        {
+          "type": "stock",
+          "query": "suburban neighborhood street quiet evening homes",
+          "dur": 4.6
+        },
+        {
+          "type": "stock",
+          "query": "credit card bill statement on table with pen",
+          "dur": 4.6
+        },
+        {
+          "type": "stock",
+          "query": "worried man reviewing documents serious expression",
+          "dur": 4.6
+        },
+        {
+          "type": "stock",
+          "query": "calculator and house keys on wooden table",
+          "dur": 4.6
+        },
+        {
+          "type": "stock",
+          "query": "person writing down financial goals notebook",
+          "dur": 4.6
+        },
+        {
+          "type": "stock",
+          "query": "family walking into sunlit modern living room",
+          "dur": 4.6
+        },
+        {
+          "type": "stock",
+          "query": "stressed person checking phone banking app late night",
+          "dur": 4.6
+        },
+        {
+          "type": "stock",
+          "query": "suburban neighborhood street quiet evening homes",
+          "dur": 4.6
+        },
+        {
+          "type": "stock",
+          "query": "credit card bill statement on table with pen",
+          "dur": 4.666666666666671
+        }
+      ]
+    },
+    {
+      "heading": "The Real Household Math",
+      "narration": "Can a household earn the national median income and still end up broke every month? Absolutely. Meet Dave and Sarah. They represent a typical dual-earner American household. Together, Dave and Sarah earn exactly $87,460 a year. That matches the real median household income in America, backed by average hourly earnings of $38.10 across private non-farm workers. After federal and state withholdings, payroll taxes, and standard employer health premiums, Dave and Sarah take home roughly $5,600 each month. On paper, they look like a picture of middle-class stability. In reality, their cash flow is bleeding out through four main pipes. First, housing. Renting or owning their suburban home eats $2,450 a month. Second, transportation. They have two cars. One is paid off, but the newer one carries a 48-month loan at 7.47%, demanding $580 monthly. Add insurance and regular gasoline at $3.50 per gallon, and wheels on the road cost them $980 every single month. Third, revolving credit card debt. Dave and Sarah carry $12,000 on cards. With the average commercial bank credit card rate sitting at 21.19%, their minimum payments and interest service eat $340 per month. Groceries, utilities, and routine medical co-pays take another $1,600. Add it all up: $5,370 in mandatory outflow. What is left over? Just $230. That gives them a personal saving rate of 4.10%, matching the national average. One broken transmission or surprise dental bill wipes that out and forces them to borrow again. So what is the structural force keeping families like Dave and Sarah locked in this cycle?",
+      "visuals": [
+        {
+          "type": "title",
+          "text": "The Real Household Math"
+        },
+        {
+          "type": "stat",
+          "big": "$87,460",
+          "label": "Median Household Annual Income",
+          "source": "FRED MEHOINUSA672N, 2025"
+        },
+        {
+          "type": "stat",
+          "big": "$38.10",
+          "label": "Average Hourly Earnings",
+          "source": "BLS via FRED, Nov 2026"
+        },
+        {
+          "type": "stat",
+          "big": "7.47%",
+          "label": "48-Month New Car Loan Rate",
+          "source": "Federal Reserve, Aug 2026"
+        },
+        {
+          "type": "stat",
+          "big": "$3.50",
+          "label": "Average Regular Gas Price",
+          "source": "EIA via FRED, Nov 2026"
+        },
+        {
+          "type": "stat",
+          "big": "21.19%",
+          "label": "Average Credit Card Interest Rate",
+          "source": "Federal Reserve, Aug 2026"
+        },
+        {
+          "type": "chart",
+          "series": "PSAVERT",
+          "years": 10,
+          "title": "US Personal Saving Rate (%)"
+        },
+        {
+          "type": "stat",
+          "big": "4.10%",
+          "label": "Personal Saving Rate",
+          "source": "BEA via FRED, Oct 2026"
+        },
+        {
+          "type": "stock",
+          "query": "auto mechanic fixing car engine bay"
+        }
+      ],
+      "audio": "/home/runner/work/american-money-crisis/american-money-crisis/work/the-smart-middle-class-has-started-looking-for-the-exit/voice/s01.wav",
+      "start": 81.921667,
+      "duration": 115.201667,
+      "beats": [
+        {
+          "type": "title",
+          "text": "The Real Household Math",
+          "dur": 2.6333333333333333
+        },
+        {
+          "type": "stat",
+          "big": "$87,460",
+          "label": "Median Household Annual Income",
+          "source": "FRED MEHOINUSA672N, 2025",
+          "dur": 3.8333333333333335
+        },
+        {
+          "type": "stat",
+          "big": "$38.10",
+          "label": "Average Hourly Earnings",
+          "source": "BLS via FRED, Nov 2026",
+          "dur": 3.8333333333333335
+        },
+        {
+          "type": "stat",
+          "big": "7.47%",
+          "label": "48-Month New Car Loan Rate",
+          "source": "Federal Reserve, Aug 2026",
+          "dur": 3.8333333333333335
+        },
+        {
+          "type": "stat",
+          "big": "$3.50",
+          "label": "Average Regular Gas Price",
+          "source": "EIA via FRED, Nov 2026",
+          "dur": 3.8333333333333335
+        },
+        {
+          "type": "stat",
+          "big": "21.19%",
+          "label": "Average Credit Card Interest Rate",
+          "source": "Federal Reserve, Aug 2026",
+          "dur": 3.8333333333333335
+        },
+        {
+          "type": "chart",
+          "series": "PSAVERT",
+          "years": 10,
+          "title": "US Personal Saving Rate (%)",
+          "dur": 7.7
+        },
+        {
+          "type": "stat",
+          "big": "4.10%",
+          "label": "Personal Saving Rate",
+          "source": "BEA via FRED, Oct 2026",
+          "dur": 3.8333333333333335
+        },
+        {
+          "type": "stock",
+          "query": "auto mechanic fixing car engine bay",
+          "dur": 4.8
+        },
+        {
+          "type": "stock",
+          "query": "auto mechanic fixing car engine bay",
+          "dur": 4.8
+        },
+        {
+          "type": "stock",
+          "query": "auto mechanic fixing car engine bay",
+          "dur": 4.8
+        },
+        {
+          "type": "stock",
+          "query": "auto mechanic fixing car engine bay",
+          "dur": 4.8
+        },
+        {
+          "type": "stock",
+          "query": "auto mechanic fixing car engine bay",
+          "dur": 4.8
+        },
+        {
+          "type": "stock",
+          "query": "auto mechanic fixing car engine bay",
+          "dur": 4.8
+        },
+        {
+          "type": "stock",
+          "query": "auto mechanic fixing car engine bay",
+          "dur": 4.8
+        },
+        {
+          "type": "stock",
+          "query": "auto mechanic fixing car engine bay",
+          "dur": 4.8
+        },
+        {
+          "type": "stock",
+          "query": "auto mechanic fixing car engine bay",
+          "dur": 4.8
+        },
+        {
+          "type": "stock",
+          "query": "auto mechanic fixing car engine bay",
+          "dur": 4.8
+        },
+        {
+          "type": "stock",
+          "query": "auto mechanic fixing car engine bay",
+          "dur": 4.8
+        },
+        {
+          "type": "stock",
+          "query": "auto mechanic fixing car engine bay",
+          "dur": 4.8
+        },
+        {
+          "type": "stock",
+          "query": "auto mechanic fixing car engine bay",
+          "dur": 4.8
+        },
+        {
+          "type": "stock",
+          "query": "auto mechanic fixing car engine bay",
+          "dur": 4.8
+        },
+        {
+          "type": "stock",
+          "query": "auto mechanic fixing car engine bay",
+          "dur": 4.8
+        },
+        {
+          "type": "stock",
+          "query": "auto mechanic fixing car engine bay",
+          "dur": 4.8
+        },
+        {
+          "type": "stock",
+          "query": "auto mechanic fixing car engine bay",
+          "dur": 5.066666666666677
+        }
+      ]
+    },
+    {
+      "heading": "The Liquidity Trap",
+      "narration": "The middle class is splitting into two distinct camps. Most people do not realize which side they are stuck on until they try to move. We call this the intra-class liquidity trap. In camp one, you have owners who locked in fixed mortgage rates between 2.5% and 4% years ago. Their home equity looks fantastic on paper, but they are cash-strapped. Why don't they sell and buy something cheaper? Because trading an older 3% loan for today's 30-year fixed mortgage rate of 7.21% destroys their cash flow. Even if they downsize to a lower purchase price, financing the smaller balance at 7.21% often produces a higher monthly payment than the house they already have. They are golden-handcuffed to their front porch. Then there is camp two: buyers on the outside looking in. They face a national median home sale price of $393,300 while dealing with double-digit debt costs. Nationwide, revolving credit card debt has climbed to $1,361.30 billion. Across all households, debt payments eat up 11.11% of disposable personal income. Is it any surprise credit card delinquency rates have risen to 2.83%? People are borrowing just to stay afloat. If you are finding this breakdown helpful, tap subscribe. We track these economic numbers every single week so you never get caught off guard. Instead of fighting this market head-on, informed families are pivoting. But if you decide to pack up your house and leave, there is an expensive set of state tax rules you must watch out for first.",
+      "visuals": [
+        {
+          "type": "title",
+          "text": "The Liquidity Trap"
+        },
+        {
+          "type": "chart",
+          "series": "MORTGAGE30US",
+          "years": 10,
+          "title": "30-Year Fixed Mortgage Rate (%)"
+        },
+        {
+          "type": "stat",
+          "big": "7.21%",
+          "label": "30-Year Fixed Mortgage Rate",
+          "source": "Freddie Mac, Dec 2026"
+        },
+        {
+          "type": "chart",
+          "series": "MSPUS",
+          "years": 10,
+          "title": "Median US Home Sale Price"
+        },
+        {
+          "type": "stat",
+          "big": "$393,300",
+          "label": "Median US Home Sale Price",
+          "source": "HUD/Census via FRED, Jul 2026"
+        },
+        {
+          "type": "chart",
+          "series": "REVOLSL",
+          "years": 10,
+          "title": "US Total Revolving Debt ($ Billions)"
+        },
+        {
+          "type": "stat",
+          "big": "$1,361.30B",
+          "label": "Total US Revolving Credit Card Debt",
+          "source": "Federal Reserve, Oct 2026"
+        },
+        {
+          "type": "stat",
+          "big": "11.11%",
+          "label": "Household Debt Service Ratio",
+          "source": "Federal Reserve, Apr 2026"
+        },
+        {
+          "type": "chart",
+          "series": "DRCCLACBS",
+          "years": 10,
+          "title": "Credit Card Delinquency Rate (%)"
+        },
+        {
+          "type": "stat",
+          "big": "2.83%",
+          "label": "Credit Card Delinquency Rate",
+          "source": "Federal Reserve, Jul 2026"
+        }
+      ],
+      "audio": "/home/runner/work/american-money-crisis/american-money-crisis/work/the-smart-middle-class-has-started-looking-for-the-exit/voice/s02.wav",
+      "start": 197.123334,
+      "duration": 91.181667,
+      "beats": [
+        {
+          "type": "title",
+          "text": "The Liquidity Trap",
+          "dur": 2.5
+        },
+        {
+          "type": "chart",
+          "series": "MORTGAGE30US",
+          "years": 10,
+          "title": "30-Year Fixed Mortgage Rate (%)",
+          "dur": 7.3
+        },
+        {
+          "type": "stat",
+          "big": "7.21%",
+          "label": "30-Year Fixed Mortgage Rate",
+          "source": "Freddie Mac, Dec 2026",
+          "dur": 3.6666666666666665
+        },
+        {
+          "type": "chart",
+          "series": "MSPUS",
+          "years": 10,
+          "title": "Median US Home Sale Price",
+          "dur": 7.3
+        },
+        {
+          "type": "stat",
+          "big": "$393,300",
+          "label": "Median US Home Sale Price",
+          "source": "HUD/Census via FRED, Jul 2026",
+          "dur": 3.6666666666666665
+        },
+        {
+          "type": "chart",
+          "series": "REVOLSL",
+          "years": 10,
+          "title": "US Total Revolving Debt ($ Billions)",
+          "dur": 7.3
+        },
+        {
+          "type": "stat",
+          "big": "$1,361.30B",
+          "label": "Total US Revolving Credit Card Debt",
+          "source": "Federal Reserve, Oct 2026",
+          "dur": 3.6666666666666665
+        },
+        {
+          "type": "stat",
+          "big": "11.11%",
+          "label": "Household Debt Service Ratio",
+          "source": "Federal Reserve, Apr 2026",
+          "dur": 3.6666666666666665
+        },
+        {
+          "type": "chart",
+          "series": "DRCCLACBS",
+          "years": 10,
+          "title": "Credit Card Delinquency Rate (%)",
+          "dur": 7.3
+        },
+        {
+          "type": "stat",
+          "big": "2.83%",
+          "label": "Credit Card Delinquency Rate",
+          "source": "Federal Reserve, Jul 2026",
+          "dur": 3.6666666666666665
+        },
+        {
+          "type": "stock",
+          "query": "The Liquidity Trap",
+          "dur": 4.566666666666666
+        },
+        {
+          "type": "stock",
+          "query": "The Liquidity Trap",
+          "dur": 4.566666666666666
+        },
+        {
+          "type": "stock",
+          "query": "The Liquidity Trap",
+          "dur": 4.566666666666666
+        },
+        {
+          "type": "stock",
+          "query": "The Liquidity Trap",
+          "dur": 4.566666666666666
+        },
+        {
+          "type": "stock",
+          "query": "The Liquidity Trap",
+          "dur": 4.566666666666666
+        },
+        {
+          "type": "stock",
+          "query": "The Liquidity Trap",
+          "dur": 4.566666666666666
+        },
+        {
+          "type": "stock",
+          "query": "The Liquidity Trap",
+          "dur": 4.566666666666666
+        },
+        {
+          "type": "stock",
+          "query": "The Liquidity Trap",
+          "dur": 4.566666666666666
+        },
+        {
+          "type": "stock",
+          "query": "The Liquidity Trap",
+          "dur": 4.6000000000000085
+        }
+      ]
+    },
+    {
+      "heading": "Relocation Reality Check",
+      "narration": "Does packing a moving truck and heading to a state with zero income tax solve your financial problems? Not automatically. In fact, doing it blindly can backfire fast. States without an individual income tax still have budgets to fund. How do they raise the cash? They lean on higher property tax rates, higher local sales taxes, and higher utility tariffs. Take Texas. You will not pay state income tax, but property tax rates rank among the highest in the nation. Or take Florida. Income tax savings can get completely eaten alive by soaring homeowner insurance premiums and rising HOA assessments. Then there is the audit trap. If you leave a high-tax state like California, New York, or New Jersey, state tax departments do not simply wish you good luck. They conduct statutory residency audits. Under the 183-day rule, spending more than 183 days inside their borders can trigger full state tax liability. Auditors look closely at near-and-dear connections: where your primary doctor practices, where your family stays, where you swipe debit cards, and where your cellphone connects to cell towers. Getting a new driver's license does not prove a change in domicile. To make matters tighter, the Tax Cuts and Jobs Act stripped moving expense deductions for non-military civilians. You pay every single dollar of moving costs out of pocket with after-tax money. But what if you could harvest the equity you already have, completely tax-free, and turn it into real cash flow?",
+      "visuals": [
+        {
+          "type": "title",
+          "text": "Relocation Reality Check"
+        },
+        {
+          "type": "stock",
+          "query": "highway sign welcome to florida sunset"
+        },
+        {
+          "type": "stock",
+          "query": "texas state sign open road sky"
+        },
+        {
+          "type": "stock",
+          "query": "property tax statement document reading"
+        },
+        {
+          "type": "stock",
+          "query": "storm damage home insurance concept Florida"
+        },
+        {
+          "type": "stock",
+          "query": "state revenue tax audit paperwork desk"
+        },
+        {
+          "type": "stock",
+          "query": "calendar checking off 183 days marker"
+        },
+        {
+          "type": "stock",
+          "query": "moving truck parked outside suburban home loading boxes"
+        },
+        {
+          "type": "stock",
+          "query": "hand paying cash moving truck driver invoice"
+        }
+      ],
+      "audio": "/home/runner/work/american-money-crisis/american-money-crisis/work/the-smart-middle-class-has-started-looking-for-the-exit/voice/s03.wav",
+      "start": 288.305001,
+      "duration": 88.271667,
+      "beats": [
+        {
+          "type": "title",
+          "text": "Relocation Reality Check",
+          "dur": 2.6333333333333333
+        },
+        {
+          "type": "stock",
+          "query": "highway sign welcome to florida sunset",
+          "dur": 4.766666666666667
+        },
+        {
+          "type": "stock",
+          "query": "texas state sign open road sky",
+          "dur": 4.766666666666667
+        },
+        {
+          "type": "stock",
+          "query": "property tax statement document reading",
+          "dur": 4.766666666666667
+        },
+        {
+          "type": "stock",
+          "query": "storm damage home insurance concept Florida",
+          "dur": 4.766666666666667
+        },
+        {
+          "type": "stock",
+          "query": "state revenue tax audit paperwork desk",
+          "dur": 4.766666666666667
+        },
+        {
+          "type": "stock",
+          "query": "calendar checking off 183 days marker",
+          "dur": 4.766666666666667
+        },
+        {
+          "type": "stock",
+          "query": "moving truck parked outside suburban home loading boxes",
+          "dur": 4.766666666666667
+        },
+        {
+          "type": "stock",
+          "query": "hand paying cash moving truck driver invoice",
+          "dur": 4.766666666666667
+        },
+        {
+          "type": "stock",
+          "query": "highway sign welcome to florida sunset",
+          "dur": 4.766666666666667
+        },
+        {
+          "type": "stock",
+          "query": "texas state sign open road sky",
+          "dur": 4.766666666666667
+        },
+        {
+          "type": "stock",
+          "query": "property tax statement document reading",
+          "dur": 4.766666666666667
+        },
+        {
+          "type": "stock",
+          "query": "storm damage home insurance concept Florida",
+          "dur": 4.766666666666667
+        },
+        {
+          "type": "stock",
+          "query": "state revenue tax audit paperwork desk",
+          "dur": 4.766666666666667
+        },
+        {
+          "type": "stock",
+          "query": "calendar checking off 183 days marker",
+          "dur": 4.766666666666667
+        },
+        {
+          "type": "stock",
+          "query": "moving truck parked outside suburban home loading boxes",
+          "dur": 4.766666666666667
+        },
+        {
+          "type": "stock",
+          "query": "hand paying cash moving truck driver invoice",
+          "dur": 4.766666666666667
+        },
+        {
+          "type": "stock",
+          "query": "highway sign welcome to florida sunset",
+          "dur": 4.766666666666667
+        },
+        {
+          "type": "stock",
+          "query": "texas state sign open road sky",
+          "dur": 4.599999999999994
+        }
+      ]
+    },
+    {
+      "heading": "Strategic Downshifting",
+      "narration": "Here is how the smart middle class actually breaks free. They do not run away. They execute a defensive downshift. The primary vehicle they use is IRS Section 121. Under Section 121, if you sell your primary residence, you can exclude up to $250,000 of capital gains from federal taxes if you are single, or up to $500,000 if you are married filing jointly. The rule is straightforward: you must have owned and occupied the home as your principal residence for at least two of the five years leading up to the sale. What do smart movers do with that tax-free equity? They do not rush out to sign another 30-year mortgage at 7.21%. Instead, they park their capital in low-risk cash equivalents. With the Federal Funds rate sitting at 3.88%, short-term yields allow families to earn steady interest without risking their principal. They choose to rent in secondary metros or downsize into modest housing while waiting for the housing market to settle. At the same time, they exploit deflationary pockets in the broader economy. Look at vehicle prices. Used car prices are down 3.31% year-over-year. Rather than holding a 48-month loan at 7.47%, savvy families pay cash for reliable used vehicles and wipe out monthly auto notes entirely. They prioritize liquid cash flow over suburban prestige. But what if your plan extends beyond American borders?",
+      "visuals": [
+        {
+          "type": "title",
+          "text": "Strategic Downshifting"
+        },
+        {
+          "type": "stock",
+          "query": "sold sign in front of attractive modern home"
+        },
+        {
+          "type": "stock",
+          "query": "tax form irs tax return documents close up"
+        },
+        {
+          "type": "chart",
+          "series": "FEDFUNDS",
+          "years": 10,
+          "title": "Federal Funds Effective Rate (%)"
+        },
+        {
+          "type": "stat",
+          "big": "3.88%",
+          "label": "Federal Funds Effective Rate",
+          "source": "Federal Reserve, Nov 2026"
+        },
+        {
+          "type": "chart",
+          "series": "CUSR0000SETA02",
+          "years": 5,
+          "title": "Used Cars Price Index YoY Change (%)"
+        },
+        {
+          "type": "stat",
+          "big": "-3.31%",
+          "label": "Used Car Price Trend YoY",
+          "source": "BLS via FRED, Oct 2026"
+        },
+        {
+          "type": "stock",
+          "query": "used car dealership lot inspect auto"
+        },
+        {
+          "type": "stock",
+          "query": "passport and plane tickets on desk travel concept"
+        }
+      ],
+      "audio": "/home/runner/work/american-money-crisis/american-money-crisis/work/the-smart-middle-class-has-started-looking-for-the-exit/voice/s04.wav",
+      "start": 376.576668,
+      "duration": 85.971667,
+      "beats": [
+        {
+          "type": "title",
+          "text": "Strategic Downshifting",
+          "dur": 2.566666666666667
+        },
+        {
+          "type": "stock",
+          "query": "sold sign in front of attractive modern home",
+          "dur": 4.7
+        },
+        {
+          "type": "stock",
+          "query": "tax form irs tax return documents close up",
+          "dur": 4.7
+        },
+        {
+          "type": "chart",
+          "series": "FEDFUNDS",
+          "years": 10,
+          "title": "Federal Funds Effective Rate (%)",
+          "dur": 7.5
+        },
+        {
+          "type": "stat",
+          "big": "3.88%",
+          "label": "Federal Funds Effective Rate",
+          "source": "Federal Reserve, Nov 2026",
+          "dur": 3.7333333333333334
+        },
+        {
+          "type": "chart",
+          "series": "CUSR0000SETA02",
+          "years": 5,
+          "title": "Used Cars Price Index YoY Change (%)",
+          "dur": 7.5
+        },
+        {
+          "type": "stat",
+          "big": "-3.31%",
+          "label": "Used Car Price Trend YoY",
+          "source": "BLS via FRED, Oct 2026",
+          "dur": 3.7333333333333334
+        },
+        {
+          "type": "stock",
+          "query": "used car dealership lot inspect auto",
+          "dur": 4.7
+        },
+        {
+          "type": "stock",
+          "query": "passport and plane tickets on desk travel concept",
+          "dur": 4.7
+        },
+        {
+          "type": "stock",
+          "query": "sold sign in front of attractive modern home",
+          "dur": 4.7
+        },
+        {
+          "type": "stock",
+          "query": "tax form irs tax return documents close up",
+          "dur": 4.7
+        },
+        {
+          "type": "stock",
+          "query": "used car dealership lot inspect auto",
+          "dur": 4.7
+        },
+        {
+          "type": "stock",
+          "query": "passport and plane tickets on desk travel concept",
+          "dur": 4.7
+        },
+        {
+          "type": "stock",
+          "query": "sold sign in front of attractive modern home",
+          "dur": 4.7
+        },
+        {
+          "type": "stock",
+          "query": "tax form irs tax return documents close up",
+          "dur": 4.7
+        },
+        {
+          "type": "stock",
+          "query": "used car dealership lot inspect auto",
+          "dur": 4.7
+        },
+        {
+          "type": "stock",
+          "query": "passport and plane tickets on desk travel concept",
+          "dur": 4.7
+        },
+        {
+          "type": "stock",
+          "query": "sold sign in front of attractive modern home",
+          "dur": 4.533333333333331
+        }
+      ]
+    },
+    {
+      "heading": "The Global Tax Playbook",
+      "narration": "If your exit plan involves moving abroad, you need to understand the reach of the Internal Revenue Code. A common myth is that boarding an international flight eliminates your US tax bill. It does not. The United States is one of only two countries on earth that enforces citizenship-based taxation. As long as you hold an American passport, you must file a federal tax return every single year, regardless of where you live. However, the tax code offers legitimate relief through the Foreign Earned Income Exclusion under IRS Section 911. To qualify, you must pass either the Bona Fide Residence Test or the Physical Presence Test, spending at least 330 full days abroad within a consecutive 12-month window. If you qualify, you can exclude foreign earned wages up to the statutory limit from federal taxation. But do not forget compliance. Under FBAR rules, if your aggregate foreign financial accounts exceed $10,000 at any point during the calendar year, you must file FinCEN Form 114. Failing to file can trigger severe penalties even if you owe zero dollars in actual tax. Understanding these exact rules turns international living from a legal risk into a clean wealth builder. Now let us see how Dave and Sarah applied these principles to transform their own monthly budget.",
+      "visuals": [
+        {
+          "type": "title",
+          "text": "The Global Tax Playbook"
+        },
+        {
+          "type": "stock",
+          "query": "airplane flying over ocean international flight"
+        },
+        {
+          "type": "stock",
+          "query": "us passport stamped tax documents legal paper"
+        },
+        {
+          "type": "stock",
+          "query": "calendar 330 days count physical presence test"
+        },
+        {
+          "type": "stock",
+          "query": "international bank transfer online laptop interface"
+        },
+        {
+          "type": "stat",
+          "big": "$10,000",
+          "label": "FBAR Reporting Threshold",
+          "source": "IRS / FinCEN, 2026"
+        },
+        {
+          "type": "stock",
+          "query": "fincen form 114 document on desk compliance"
+        },
+        {
+          "type": "stock",
+          "query": "digital nomad laptop working cafe beach background"
+        },
+        {
+          "type": "stock",
+          "query": "couple planning steps notebook tablet desk"
+        }
+      ],
+      "audio": "/home/runner/work/american-money-crisis/american-money-crisis/work/the-smart-middle-class-has-started-looking-for-the-exit/voice/s05.wav",
+      "start": 462.54833499999995,
+      "duration": 76.251667,
+      "beats": [
+        {
+          "type": "title",
+          "text": "The Global Tax Playbook",
+          "dur": 2.7333333333333334
+        },
+        {
+          "type": "stock",
+          "query": "airplane flying over ocean international flight",
+          "dur": 4.966666666666667
+        },
+        {
+          "type": "stock",
+          "query": "us passport stamped tax documents legal paper",
+          "dur": 4.966666666666667
+        },
+        {
+          "type": "stock",
+          "query": "calendar 330 days count physical presence test",
+          "dur": 4.966666666666667
+        },
+        {
+          "type": "stock",
+          "query": "international bank transfer online laptop interface",
+          "dur": 4.966666666666667
+        },
+        {
+          "type": "stat",
+          "big": "$10,000",
+          "label": "FBAR Reporting Threshold",
+          "source": "IRS / FinCEN, 2026",
+          "dur": 3.966666666666667
+        },
+        {
+          "type": "stock",
+          "query": "fincen form 114 document on desk compliance",
+          "dur": 4.966666666666667
+        },
+        {
+          "type": "stock",
+          "query": "digital nomad laptop working cafe beach background",
+          "dur": 4.966666666666667
+        },
+        {
+          "type": "stock",
+          "query": "couple planning steps notebook tablet desk",
+          "dur": 4.966666666666667
+        },
+        {
+          "type": "stock",
+          "query": "airplane flying over ocean international flight",
+          "dur": 4.966666666666667
+        },
+        {
+          "type": "stock",
+          "query": "us passport stamped tax documents legal paper",
+          "dur": 4.966666666666667
+        },
+        {
+          "type": "stock",
+          "query": "calendar 330 days count physical presence test",
+          "dur": 4.966666666666667
+        },
+        {
+          "type": "stock",
+          "query": "international bank transfer online laptop interface",
+          "dur": 4.966666666666667
+        },
+        {
+          "type": "stock",
+          "query": "fincen form 114 document on desk compliance",
+          "dur": 4.966666666666667
+        },
+        {
+          "type": "stock",
+          "query": "digital nomad laptop working cafe beach background",
+          "dur": 4.966666666666667
+        },
+        {
+          "type": "stock",
+          "query": "couple planning steps notebook tablet desk",
+          "dur": 5.0
+        }
+      ]
+    },
+    {
+      "heading": "The Master Exit Plan",
+      "narration": "How do you go from drowning in monthly payments to building real cash momentum? Let us revisit Dave and Sarah. They decided to stop financing an appearance of wealth and put this exit framework into practice. First, housing. Instead of continuing to pay $2,450 each month in their high-cost suburb, they relocated to a secondary market nearby, securing a comfortable rental for $1,700 a month. That single shift kept $750 in their pockets every thirty days. Second, transportation. They sold the financed vehicle, completely eliminating the $580 monthly loan payment at 7.47%. They bought a reliable, cash vehicle while used prices were down 3.31%, keeping their remaining insurance and gas costs at $400. Third, debt elimination. Dave and Sarah harvested their savings to wipe out the entire $12,000 credit card balance. That immediately stopped the 21.19% compounding interest, saving another $340 per month. Living essentials were adjusted to $1,500. Total monthly expenses plunged from $5,370 down to $3,600. Their monthly savings surged from a razor-thin $230 all the way to $2,000. That is an extra $24,000 stacked into cash reserves every single year. Conforming mortgage guidelines generally enforce a back-end debt-to-income ceiling between 36% and 43%, but Dave and Sarah pushed their consumer debt service ratio straight to zero. They did not need a raise. They just needed the right system. Now let us bring this back to your kitchen table.",
+      "visuals": [
+        {
+          "type": "title",
+          "text": "The Master Exit Plan"
+        },
+        {
+          "type": "stock",
+          "query": "hand writing step by step action plan notepad"
+        },
+        {
+          "type": "stock",
+          "query": "couple looking relieved reading financial budget tablet"
+        },
+        {
+          "type": "stock",
+          "query": "cozy modern apartment interior bright light"
+        },
+        {
+          "type": "stock",
+          "query": "keys handed over selling car deal shaking hands"
+        },
+        {
+          "type": "stock",
+          "query": "credit card cut in half paid off debt"
+        },
+        {
+          "type": "stat",
+          "big": "$2,000/mo",
+          "label": "New Monthly Savings Buffer",
+          "source": "Strategic Downshift Example"
+        },
+        {
+          "type": "stat",
+          "big": "36%-43%",
+          "label": "Standard Underwriting DTI Limit",
+          "source": "Fannie Mae / Freddie Mac Guidelines"
+        },
+        {
+          "type": "stock",
+          "query": "confident couple walking outdoors sunshine smiling"
+        }
+      ],
+      "audio": "/home/runner/work/american-money-crisis/american-money-crisis/work/the-smart-middle-class-has-started-looking-for-the-exit/voice/s06.wav",
+      "start": 538.800002,
+      "duration": 105.301667,
+      "beats": [
+        {
+          "type": "title",
+          "text": "The Master Exit Plan",
+          "dur": 2.7333333333333334
+        },
+        {
+          "type": "stock",
+          "query": "hand writing step by step action plan notepad",
+          "dur": 4.966666666666667
+        },
+        {
+          "type": "stock",
+          "query": "couple looking relieved reading financial budget tablet",
+          "dur": 4.966666666666667
+        },
+        {
+          "type": "stock",
+          "query": "cozy modern apartment interior bright light",
+          "dur": 4.966666666666667
+        },
+        {
+          "type": "stock",
+          "query": "keys handed over selling car deal shaking hands",
+          "dur": 4.966666666666667
+        },
+        {
+          "type": "stock",
+          "query": "credit card cut in half paid off debt",
+          "dur": 4.966666666666667
+        },
+        {
+          "type": "stat",
+          "big": "$2,000/mo",
+          "label": "New Monthly Savings Buffer",
+          "source": "Strategic Downshift Example",
+          "dur": 3.966666666666667
+        },
+        {
+          "type": "stat",
+          "big": "36%-43%",
+          "label": "Standard Underwriting DTI Limit",
+          "source": "Fannie Mae / Freddie Mac Guidelines",
+          "dur": 3.966666666666667
+        },
+        {
+          "type": "stock",
+          "query": "confident couple walking outdoors sunshine smiling",
+          "dur": 4.966666666666667
+        },
+        {
+          "type": "stock",
+          "query": "hand writing step by step action plan notepad",
+          "dur": 4.966666666666667
+        },
+        {
+          "type": "stock",
+          "query": "couple looking relieved reading financial budget tablet",
+          "dur": 4.966666666666667
+        },
+        {
+          "type": "stock",
+          "query": "cozy modern apartment interior bright light",
+          "dur": 4.966666666666667
+        },
+        {
+          "type": "stock",
+          "query": "keys handed over selling car deal shaking hands",
+          "dur": 4.966666666666667
+        },
+        {
+          "type": "stock",
+          "query": "credit card cut in half paid off debt",
+          "dur": 4.966666666666667
+        },
+        {
+          "type": "stock",
+          "query": "confident couple walking outdoors sunshine smiling",
+          "dur": 4.966666666666667
+        },
+        {
+          "type": "stock",
+          "query": "hand writing step by step action plan notepad",
+          "dur": 4.966666666666667
+        },
+        {
+          "type": "stock",
+          "query": "couple looking relieved reading financial budget tablet",
+          "dur": 4.966666666666667
+        },
+        {
+          "type": "stock",
+          "query": "cozy modern apartment interior bright light",
+          "dur": 4.966666666666667
+        },
+        {
+          "type": "stock",
+          "query": "keys handed over selling car deal shaking hands",
+          "dur": 4.966666666666667
+        },
+        {
+          "type": "stock",
+          "query": "credit card cut in half paid off debt",
+          "dur": 4.966666666666667
+        },
+        {
+          "type": "stock",
+          "query": "confident couple walking outdoors sunshine smiling",
+          "dur": 4.966666666666667
+        },
+        {
+          "type": "stock",
+          "query": "hand writing step by step action plan notepad",
+          "dur": 5.233333333333334
+        }
+      ]
+    },
+    {
+      "heading": "Taking Control of Your Money",
+      "narration": "Picture yourself back at that kitchen table at 9:30 on a Tuesday evening. Only this time, you open your banking app and smile. The $580 car payment is gone. The 21.19% credit card balance reads zero. Your monthly savings transfer just cleared, and two thousand dollars moved straight into an account earning 3.88% yield. Outside, the neighborhood looks the exact same. But inside your house, the financial suffocation has completely lifted. You are no longer running on a consumer treadmill. You have breathing room, true liquidity, and control over your time. Remember the three core rules from this blueprint. One: never give up low fixed debt for a 7.21% mortgage without running the full payment math. Two: look past headline zero income tax rates and calculate local property taxes and insurance costs before moving. Three: crush revolving high-interest debt first to create an unshakeable cash margin. Are you considering a defensive downshift, or staying put to build your savings? Let me know your thoughts in the comments below. Make sure to hit subscribe for more clear, data-driven financial breakdowns. Next up, check out our guide on how to protect your portfolio as interest rates shift. This video is for educational purposes only and does not constitute financial advice.",
+      "visuals": [
+        {
+          "type": "title",
+          "text": "Taking Control of Your Money"
+        },
+        {
+          "type": "stock",
+          "query": "person closing banking app on phone smiling table"
+        },
+        {
+          "type": "stock",
+          "query": "person typing comment on laptop video interface"
+        },
+        {
+          "type": "stock",
+          "query": "youtube like and subscribe graphic prompt screen"
+        },
+        {
+          "type": "stock",
+          "query": "retirement portfolio financial planning charts desk"
+        },
+        {
+          "type": "stock",
+          "query": "disclaimer legal text screen educational video"
+        }
+      ],
+      "audio": "/home/runner/work/american-money-crisis/american-money-crisis/work/the-smart-middle-class-has-started-looking-for-the-exit/voice/s07.wav",
+      "start": 644.1016689999999,
+      "duration": 71.571667,
+      "beats": [
+        {
+          "type": "title",
+          "text": "Taking Control of Your Money",
+          "dur": 2.7
+        },
+        {
+          "type": "stock",
+          "query": "person closing banking app on phone smiling table",
+          "dur": 4.933333333333334
+        },
+        {
+          "type": "stock",
+          "query": "person typing comment on laptop video interface",
+          "dur": 4.933333333333334
+        },
+        {
+          "type": "stock",
+          "query": "youtube like and subscribe graphic prompt screen",
+          "dur": 4.933333333333334
+        },
+        {
+          "type": "stock",
+          "query": "retirement portfolio financial planning charts desk",
+          "dur": 4.933333333333334
+        },
+        {
+          "type": "stock",
+          "query": "disclaimer legal text screen educational video",
+          "dur": 4.933333333333334
+        },
+        {
+          "type": "stock",
+          "query": "person closing banking app on phone smiling table",
+          "dur": 4.933333333333334
+        },
+        {
+          "type": "stock",
+          "query": "person typing comment on laptop video interface",
+          "dur": 4.933333333333334
+        },
+        {
+          "type": "stock",
+          "query": "youtube like and subscribe graphic prompt screen",
+          "dur": 4.933333333333334
+        },
+        {
+          "type": "stock",
+          "query": "retirement portfolio financial planning charts desk",
+          "dur": 4.933333333333334
+        },
+        {
+          "type": "stock",
+          "query": "disclaimer legal text screen educational video",
+          "dur": 4.933333333333334
+        },
+        {
+          "type": "stock",
+          "query": "person closing banking app on phone smiling table",
+          "dur": 4.933333333333334
+        },
+        {
+          "type": "stock",
+          "query": "person typing comment on laptop video interface",
+          "dur": 4.933333333333334
+        },
+        {
+          "type": "stock",
+          "query": "youtube like and subscribe graphic prompt screen",
+          "dur": 4.933333333333334
+        },
+        {
+          "type": "stock",
+          "query": "retirement portfolio financial planning charts desk",
+          "dur": 4.73333333333332
+        }
+      ]
+    }
+  ],
+  "topic": "The Smart Middle Class Has Started Looking for the Exit",
+  "grounding_sources": [],
+  "title_candidates": [
+    {
+      "title": "Middle class leaving high cost areas on $87,460 salary",
+      "score": 110
+    },
+    {
+      "title": "Middle class families leaving high cost cities in 2024",
+      "score": 108
+    },
+    {
+      "title": "Middle class leaving high cost cities for $230 margin",
+      "score": 108
+    },
+    {
+      "title": "Middle class moving strategies for an $87k income",
+      "score": 106
+    },
+    {
+      "title": "Middle class budget: How $87,460 salary leaves $230",
+      "score": 104
+    }
+  ],
+  "search_queries": [
+    "middle class leaving high cost living",
+    "why middle class is broke on 87k",
+    "moving to zero tax state mistakes"
+  ]
+}
