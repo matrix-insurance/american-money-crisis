@@ -1,4 +1,4 @@
-Researching: The Smart Middle Class Has Started Looking for the Exit
+Researching: Car Insurers Got Caught Secretly Tracking American Drivers
 Gemini models (in order): ['gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3.1-pro-preview-customtools', 'gemini-3.1-pro-preview']
   [gemini] fallback: gemini-3.8-flash: HTTP 429 {
   "error": {
@@ -39,160 +39,82 @@ Gemini models (in order): ['gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-f
 }
 
   Google Search grounding not available on this key (free tier). Using model knowledge + live FRED data.
-  [gemini] gemini-3.8-flash ok (9600 chars)
-  [gemini] gemini-3.8-flash ok (1123 chars)
-  hook  67 [The Question] Why are you going broke on an $87,460 salary while the smart middle class is looking for the exit; what do they know?
-  hook  57 [The Statistic] Federal Reserve data shows you pay 11.11% toward debt, proving why the smart middle class is exiting; can your household survive staying put?
-  hook  57 [The Statistic] If you earn America's median $87,460, soaring costs are forcing the smart middle class toward the exit; how will your family survive?
+  [gemini] gemini-3.8-flash ok (11085 chars)
+  [gemini] gemini-3.8-flash ok (1120 chars)
+  hook  58 [The Question] Your car insurer is secretly tracking you, but did you know Texas caught GM selling 14 million drivers' trips to raise premiums?
+  hook  52 [The Question] Do not pay your renewal bill before checking if car insurers got caught secretly tracking your driving to hike your rates.
+  hook  48 [Unclassified] You have exactly 30 days to dispute false driving records after insurers get caught secretly tracking you to spike your premium.
 Writing script
-  [gemini] fallback: gemini-3.8-flash: HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  [gemini] fallback: gemini-3.7-flash: HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  [gemini] gemini-3.6-flash ok (24295 chars)
-Review pass 1 (words=1748)
-  [gemini] gemini-3.8-flash ok (22553 chars)
-  [gemini] fallback: gemini-3.8-flash: HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  [gemini] fallback: gemini-3.7-flash: HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  [gemini] gemini-3.6-flash ok (1536 chars)
-  title 110 Middle class leaving high cost areas on $87,460 salary  issues=['mobile']
-  title 108 Middle class families leaving high cost cities in 2024  issues=['mobile']
-  title 108 Middle class leaving high cost cities for $230 margin  issues=['mobile']
-Final words: 1850 sections: 8
+  [gemini] gemini-3.8-flash ok (18370 chars)
+Review pass 1 (words=1350)
+  [gemini] gemini-3.8-flash ok (19646 chars)
+  [gemini] gemini-3.8-flash ok (1376 chars)
+  title  98 LexisNexis auto insurance data: GM sued over 14M drivers  issues=['mobile', 'thumb-length']
+  title  96 LexisNexis auto insurance data caused this $780 rate hike  issues=['mobile', 'thumb-length']
+  title  94 Auto insurance hikes tied to GM and LexisNexis in 2024  issues=['mobile', 'thumb-length']
+Final words: 1637 sections: 8
   voice s0: gemini gemini-3.8-flash-tts (Algenib)
-  voice s0: 81.9s
+  voice s0: 59.9s
   voice s1: gemini gemini-3.8-flash-tts (Algenib)
-  voice s1: 115.2s
+  voice s1: 71.1s
   voice s2: gemini gemini-3.8-flash-tts (Algenib)
-  voice s2: 91.2s
+  voice s2: 87.5s
   voice s3: gemini gemini-3.8-flash-tts (Algenib)
-  voice s3: 88.3s
+  voice s3: 58.7s
   voice s4: gemini gemini-3.8-flash-tts (Algenib)
-  voice s4: 86.0s
+  voice s4: 87.7s
   voice s5: gemini gemini-3.8-flash-tts (Algenib)
-  voice s5: 76.3s
+  voice s5: 80.8s
   voice s6: gemini gemini-3.8-flash-tts (Algenib)
-  voice s6: 105.3s
+  voice s6: 66.6s
   voice s7: gemini gemini-3.8-flash-tts (Algenib)
-  voice s7: 71.6s
+  voice s7: 64.2s
   aligning captions (whisper)
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-[note] WebGL runs on software rendering (ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftSh): 3D/CRT demos will be slow. macOS: LEMO_ANGLE=metal; Linux: needs GPU drivers. See core/README.md.
-  visuals s0: 18 beats
-[note] WebGL runs on software rendering (ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftSh): 3D/CRT demos will be slow. macOS: LEMO_ANGLE=metal; Linux: needs GPU drivers. See core/README.md.
+  visuals s0: 13 beats
 [note] WebGL runs on software rendering (ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftSh): 3D/CRT demos will be slow. macOS: LEMO_ANGLE=metal; Linux: needs GPU drivers. See core/README.md.
 [note] WebGL runs on software rendering (ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftSh): 3D/CRT demos will be slow. macOS: LEMO_ANGLE=metal; Linux: needs GPU drivers. See core/README.md.
 [note] WebGL runs on software rendering (ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftSh): 3D/CRT demos will be slow. macOS: LEMO_ANGLE=metal; Linux: needs GPU drivers. See core/README.md.
 [note] WebGL runs on software rendering (ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftSh): 3D/CRT demos will be slow. macOS: LEMO_ANGLE=metal; Linux: needs GPU drivers. See core/README.md.
 [note] WebGL runs on software rendering (ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftSh): 3D/CRT demos will be slow. macOS: LEMO_ANGLE=metal; Linux: needs GPU drivers. See core/README.md.
 [note] WebGL runs on software rendering (ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftSh): 3D/CRT demos will be slow. macOS: LEMO_ANGLE=metal; Linux: needs GPU drivers. See core/README.md.
-[note] WebGL runs on software rendering (ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftSh): 3D/CRT demos will be slow. macOS: LEMO_ANGLE=metal; Linux: needs GPU drivers. See core/README.md.
-  visuals s1: 25 beats
-[note] WebGL runs on software rendering (ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftSh): 3D/CRT demos will be slow. macOS: LEMO_ANGLE=metal; Linux: needs GPU drivers. See core/README.md.
-[note] WebGL runs on software rendering (ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftSh): 3D/CRT demos will be slow. macOS: LEMO_ANGLE=metal; Linux: needs GPU drivers. See core/README.md.
-[note] WebGL runs on software rendering (ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftSh): 3D/CRT demos will be slow. macOS: LEMO_ANGLE=metal; Linux: needs GPU drivers. See core/README.md.
-[note] WebGL runs on software rendering (ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftSh): 3D/CRT demos will be slow. macOS: LEMO_ANGLE=metal; Linux: needs GPU drivers. See core/README.md.
-[note] WebGL runs on software rendering (ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftSh): 3D/CRT demos will be slow. macOS: LEMO_ANGLE=metal; Linux: needs GPU drivers. See core/README.md.
-[note] WebGL runs on software rendering (ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftSh): 3D/CRT demos will be slow. macOS: LEMO_ANGLE=metal; Linux: needs GPU drivers. See core/README.md.
-[note] WebGL runs on software rendering (ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftSh): 3D/CRT demos will be slow. macOS: LEMO_ANGLE=metal; Linux: needs GPU drivers. See core/README.md.
+  visuals s1: 15 beats
 [note] WebGL runs on software rendering (ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftSh): 3D/CRT demos will be slow. macOS: LEMO_ANGLE=metal; Linux: needs GPU drivers. See core/README.md.
 [note] WebGL runs on software rendering (ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftSh): 3D/CRT demos will be slow. macOS: LEMO_ANGLE=metal; Linux: needs GPU drivers. See core/README.md.
 [note] WebGL runs on software rendering (ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftSh): 3D/CRT demos will be slow. macOS: LEMO_ANGLE=metal; Linux: needs GPU drivers. See core/README.md.
   visuals s2: 19 beats
 [note] WebGL runs on software rendering (ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftSh): 3D/CRT demos will be slow. macOS: LEMO_ANGLE=metal; Linux: needs GPU drivers. See core/README.md.
-  visuals s3: 19 beats
 [note] WebGL runs on software rendering (ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftSh): 3D/CRT demos will be slow. macOS: LEMO_ANGLE=metal; Linux: needs GPU drivers. See core/README.md.
 [note] WebGL runs on software rendering (ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftSh): 3D/CRT demos will be slow. macOS: LEMO_ANGLE=metal; Linux: needs GPU drivers. See core/README.md.
 [note] WebGL runs on software rendering (ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftSh): 3D/CRT demos will be slow. macOS: LEMO_ANGLE=metal; Linux: needs GPU drivers. See core/README.md.
 [note] WebGL runs on software rendering (ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftSh): 3D/CRT demos will be slow. macOS: LEMO_ANGLE=metal; Linux: needs GPU drivers. See core/README.md.
 [note] WebGL runs on software rendering (ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftSh): 3D/CRT demos will be slow. macOS: LEMO_ANGLE=metal; Linux: needs GPU drivers. See core/README.md.
-  visuals s4: 18 beats
-[note] WebGL runs on software rendering (ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftSh): 3D/CRT demos will be slow. macOS: LEMO_ANGLE=metal; Linux: needs GPU drivers. See core/README.md.
-[note] WebGL runs on software rendering (ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftSh): 3D/CRT demos will be slow. macOS: LEMO_ANGLE=metal; Linux: needs GPU drivers. See core/README.md.
-  visuals s5: 16 beats
+  visuals s3: 13 beats
 [note] WebGL runs on software rendering (ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftSh): 3D/CRT demos will be slow. macOS: LEMO_ANGLE=metal; Linux: needs GPU drivers. See core/README.md.
 [note] WebGL runs on software rendering (ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftSh): 3D/CRT demos will be slow. macOS: LEMO_ANGLE=metal; Linux: needs GPU drivers. See core/README.md.
 [note] WebGL runs on software rendering (ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftSh): 3D/CRT demos will be slow. macOS: LEMO_ANGLE=metal; Linux: needs GPU drivers. See core/README.md.
-  visuals s6: 22 beats
+  visuals s4: 19 beats
 [note] WebGL runs on software rendering (ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftSh): 3D/CRT demos will be slow. macOS: LEMO_ANGLE=metal; Linux: needs GPU drivers. See core/README.md.
-  visuals s7: 15 beats
-[0;93m2026-12-08 03:49:26.428287345 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+[note] WebGL runs on software rendering (ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftSh): 3D/CRT demos will be slow. macOS: LEMO_ANGLE=metal; Linux: needs GPU drivers. See core/README.md.
+[note] WebGL runs on software rendering (ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftSh): 3D/CRT demos will be slow. macOS: LEMO_ANGLE=metal; Linux: needs GPU drivers. See core/README.md.
+  visuals s5: 17 beats
+[note] WebGL runs on software rendering (ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftSh): 3D/CRT demos will be slow. macOS: LEMO_ANGLE=metal; Linux: needs GPU drivers. See core/README.md.
+  visuals s6: 14 beats
+  visuals s7: 14 beats
+[0;93m2026-12-10 04:26:08.762825061 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
 Downloading data from 'https://github.com/danielgatis/rembg/releases/download/v0.0.0/isnet-general-use.onnx' to file '/home/runner/.rembg/models/isnet-general-use/isnet-general-use.onnx'.
-  0%|                                               | 0.00/179M [00:00<?, ?B/s]  2%|▊                                     | 3.87M/179M [00:00<00:04, 38.7MB/s]  7%|██▋                                   | 12.6M/179M [00:00<00:02, 67.6MB/s] 12%|████▌                                 | 21.5M/179M [00:00<00:02, 77.2MB/s] 17%|██████▍                               | 30.5M/179M [00:00<00:01, 82.1MB/s] 22%|████████▍                             | 39.4M/179M [00:00<00:01, 84.6MB/s] 27%|██████████▎                           | 48.3M/179M [00:00<00:01, 86.2MB/s] 32%|████████████▏                         | 57.2M/179M [00:00<00:01, 87.1MB/s] 37%|██████████████                        | 66.0M/179M [00:00<00:01, 87.2MB/s] 42%|███████████████▉                      | 74.9M/179M [00:00<00:01, 87.8MB/s] 47%|█████████████████▊                    | 83.8M/179M [00:01<00:01, 88.1MB/s] 52%|███████████████████▋                  | 92.7M/179M [00:01<00:00, 88.6MB/s] 57%|██████████████████████▏                | 102M/179M [00:01<00:00, 88.5MB/s] 62%|████████████████████████               | 110M/179M [00:01<00:00, 88.3MB/s] 67%|██████████████████████████             | 119M/179M [00:01<00:00, 87.7MB/s] 72%|███████████████████████████▉           | 128M/179M [00:01<00:00, 86.0MB/s] 77%|█████████████████████████████▊         | 137M/179M [00:01<00:00, 86.6MB/s] 81%|███████████████████████████████▊       | 146M/179M [00:01<00:00, 86.8MB/s] 86%|█████████████████████████████████▋     | 154M/179M [00:01<00:00, 87.4MB/s] 92%|███████████████████████████████████▋   | 163M/179M [00:01<00:00, 88.3MB/s] 96%|█████████████████████████████████████▋ | 172M/179M [00:02<00:00, 88.5MB/s]  0%|                                               | 0.00/179M [00:00<?, ?B/s]100%|████████████████████████████████████████| 179M/179M [00:00<00:00, 794GB/s]
-  [gemini] fallback: gemini-3.8-flash: HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  [gemini] fallback: gemini-3.7-flash: HTTP 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.8-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 4h6m25.973387065s.",
-    "status": "RESOURCE_EXHAUSTED",
-    "details": [
-      {
-        "@type": "type.googleapis.com/google.rpc.Help",
-        "links": [
-          {
-            "description": "Learn more about Gemini API quotas",
-            "url": "https://aistudio.google.com/docs/rate-limits"
-          }
-        ]
-      },
-      {
-        "@type": "type.googleapis.com/google.rpc.QuotaFailure",
-        "violations": [
-          {
-            "description": "Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.",
-            "quotaMetric": "generativelanguage.googleapis.com/generate_content_free_tier_requests",
-            "quotaId": "GenerateRequestsPerDayPerProjectPerModel-FreeTier",
-            "quotaDimensions": {
-              "location": "global",
-              "model": "gemini-3.8-flash"
-            },
-            "quotaValue": "20"
-          }
-        ]
-  [gemini] gemini-3.6-flash ok (571 chars)
-  short 288-309s hook=44 The Hidden Cost of Zero-Tax States
-  short 462-486s hook=44 Why Moving Abroad Won't Escape US Taxes
-  short0: 26.9s
+  0%|                                               | 0.00/179M [00:00<?, ?B/s]  1%|▌                                     | 2.61M/179M [00:00<00:06, 26.0MB/s]  6%|██▎                                   | 10.8M/179M [00:00<00:02, 59.2MB/s] 11%|████▏                                 | 19.9M/179M [00:00<00:02, 73.6MB/s] 16%|██████▏                               | 28.9M/179M [00:00<00:01, 79.9MB/s] 21%|████████                              | 37.9M/179M [00:00<00:01, 83.6MB/s] 26%|█████████▉                            | 47.0M/179M [00:00<00:01, 86.1MB/s] 31%|███████████▉                          | 56.1M/179M [00:00<00:01, 87.8MB/s] 37%|█████████████▉                        | 65.4M/179M [00:00<00:01, 89.2MB/s] 42%|███████████████▊                      | 74.5M/179M [00:00<00:01, 89.8MB/s] 47%|█████████████████▊                    | 83.5M/179M [00:01<00:01, 89.6MB/s] 52%|███████████████████▋                  | 92.5M/179M [00:01<00:00, 90.0MB/s] 57%|██████████████████████▏                | 102M/179M [00:01<00:00, 87.1MB/s] 62%|████████████████████████               | 110M/179M [00:01<00:00, 87.3MB/s] 67%|██████████████████████████             | 119M/179M [00:01<00:00, 88.2MB/s] 72%|████████████████████████████           | 129M/179M [00:01<00:00, 89.3MB/s] 77%|██████████████████████████████         | 138M/179M [00:01<00:00, 90.0MB/s] 82%|████████████████████████████████       | 147M/179M [00:01<00:00, 90.1MB/s] 87%|██████████████████████████████████     | 156M/179M [00:01<00:00, 90.6MB/s] 92%|████████████████████████████████████   | 165M/179M [00:01<00:00, 91.2MB/s] 98%|██████████████████████████████████████▏| 175M/179M [00:02<00:00, 92.5MB/s]  0%|                                               | 0.00/179M [00:00<?, ?B/s]100%|███████████████████████████████████████| 179M/179M [00:00<00:00, 1.05TB/s]
+  [gemini] gemini-3.8-flash ok (538 chars)
+  short 141-173s hook=42 How Automakers Sell Your Driving Data to Insurers
+  short 286-324s hook=47 Why Defensive Braking Spikes Your Insurance
    gemini-3.8-flash-tts: suspicious pace 28 wpm
-  short1: 30.9s
+  short0: 39.6s
+  short1: 43.2s
 Uploading media to Zernio
-Zernio post: 6b177fa396a4024d51b6ff0a
+Zernio post: 6b1a2af0caf915e6bf4740d6
 Uploading media to Zernio
-Zernio post: 6b1780de15918d95d57e5c55
+Zernio post: 6b1a2c2da752dbafa7a61b50
 Uploading media to Zernio
-Zernio post: 6b1782116c4e29641ffa3b19
-DONE Middle class leaving high cost areas on $87,460 salary None
-result: success | Tue Dec  8 04:10:58 UTC 2026
+Zernio post: 6b1a2d643fa00c47e33df48c
+DONE LexisNexis auto insurance data: GM sued over 14M drivers None
+result: failure | Thu Dec 10 04:46:16 UTC 2026

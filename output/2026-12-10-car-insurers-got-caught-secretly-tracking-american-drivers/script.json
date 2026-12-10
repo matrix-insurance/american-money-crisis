@@ -1,0 +1,1225 @@
+{
+  "title": "LexisNexis auto insurance data: GM sued over 14M drivers",
+  "thumbnail_text": "THEY ARE TRACKING YOU",
+  "thumbnail_query": "angry driver car dashboard night",
+  "thumbnail": {
+    "lines": [
+      {
+        "text": "CAR INSURERS"
+      },
+      {
+        "text": "SECRET TRACKING",
+        "box": "gold"
+      },
+      {
+        "text": "EXPOSED"
+      }
+    ],
+    "badge": "ALERT",
+    "arrow": "up",
+    "accent": "red",
+    "photo": "shocked man looking at smartphone bill"
+  },
+  "description": "If you experienced an unexpected auto insurance rate hike, your vehicle may have sent trip records to LexisNexis and Verisk.\nHere is how automakers sell driving data behind your back, why GM faced an attorney general lawsuit in 2024, and how to check your file.\n\nCar insurers and automakers were caught secretly gathering driving behavior to push up insurance rates. Learn how telematics brokers profile your daily commute and discover the exact federal rights you can use to pull your report and opt out.",
+  "tags": [
+    "lexisnexis auto insurance",
+    "auto insurance rate hike",
+    "how automakers sell driving data",
+    "gm lexisnexis lawsuit",
+    "lexisnexis consumer disclosure report",
+    "onstar selling driving data",
+    "why did car insurance go up",
+    "telematics ondemand",
+    "verisk driving data",
+    "connected vehicle privacy",
+    "opt out lexisnexis telematics",
+    "car insurance rate increase 2024"
+  ],
+  "comment_question": "Have you noticed your auto insurance rates jumping unexpectedly this year even with a clean record?",
+  "sources": [
+    "Federal Reserve Bank of St. Louis - FRED Auto Loan, Gas, and Income Data",
+    "Consumer Financial Protection Bureau - Specialty Consumer Reporting Agencies",
+    "Texas Office of the Attorney General - General Motors Telematics Lawsuit",
+    "Federal Trade Commission - Connected Vehicle Privacy and FCRA Guidance",
+    "LexisNexis Risk Solutions - Telematics OnDemand Product Disclosures"
+  ],
+  "sections": [
+    {
+      "heading": "The Secret in Your Dashboard",
+      "narration": "Picture rain beating against your windshield at 11:42 PM on an empty interstate. You tap your brake pedal for two seconds to avoid a deer crossing the shoulder. Your dashboard screen glows quietly in blue light. Nothing happened. No collision, no speeding ticket, and no damage to your car. But deep behind that plastic dashboard, an embedded cellular modem just transmitted an encrypted file to a corporate server three states away. Hold on to that midnight drive, because we are coming right back to it. Almost nobody talks about this, but your modern automobile has been converted into a silent surveillance hub for insurance middlemen. Automakers market these connected features as high-tech safety upgrades. The hidden truth is very different. Every tap of your pedal and every late shift home can be packaged and sold to quietly inflate your insurance premiums. We will break down how automakers covertly siphon your daily driving habits, why dodging a crash can actually trigger a rate hike, and the exact federal rights you can use to shut down the tracking. Let's get into it.",
+      "visuals": [
+        {
+          "type": "stock",
+          "query": "rain on car windshield night driving"
+        },
+        {
+          "type": "stock",
+          "query": "driver hands steering wheel night"
+        },
+        {
+          "type": "stock",
+          "query": "car dashboard glowing night"
+        },
+        {
+          "type": "stock",
+          "query": "night highway driving headlights"
+        },
+        {
+          "type": "stock",
+          "query": "car infotainment screen digital"
+        },
+        {
+          "type": "stock",
+          "query": "computer circuit board data connection"
+        },
+        {
+          "type": "stock",
+          "query": "car braking brake lights highway"
+        },
+        {
+          "type": "stock",
+          "query": "suburban neighborhood street night"
+        },
+        {
+          "type": "stock",
+          "query": "surveillance camera digital network"
+        },
+        {
+          "type": "stock",
+          "query": "car electronics computer wires"
+        },
+        {
+          "type": "stock",
+          "query": "worried driver looking mirror"
+        },
+        {
+          "type": "stock",
+          "query": "insurance policy paperwork desk"
+        },
+        {
+          "type": "stock",
+          "query": "person looking at smartphone screen"
+        }
+      ],
+      "audio": "/home/runner/work/american-money-crisis/american-money-crisis/work/car-insurers-got-caught-secretly-tracking-american-drivers/voice/s00.wav",
+      "start": 0.0,
+      "duration": 59.911667,
+      "beats": [
+        {
+          "type": "stock",
+          "query": "rain on car windshield night driving",
+          "dur": 4.6
+        },
+        {
+          "type": "stock",
+          "query": "driver hands steering wheel night",
+          "dur": 4.6
+        },
+        {
+          "type": "stock",
+          "query": "car dashboard glowing night",
+          "dur": 4.6
+        },
+        {
+          "type": "stock",
+          "query": "night highway driving headlights",
+          "dur": 4.6
+        },
+        {
+          "type": "stock",
+          "query": "car infotainment screen digital",
+          "dur": 4.6
+        },
+        {
+          "type": "stock",
+          "query": "computer circuit board data connection",
+          "dur": 4.6
+        },
+        {
+          "type": "stock",
+          "query": "car braking brake lights highway",
+          "dur": 4.6
+        },
+        {
+          "type": "stock",
+          "query": "suburban neighborhood street night",
+          "dur": 4.6
+        },
+        {
+          "type": "stock",
+          "query": "surveillance camera digital network",
+          "dur": 4.6
+        },
+        {
+          "type": "stock",
+          "query": "car electronics computer wires",
+          "dur": 4.6
+        },
+        {
+          "type": "stock",
+          "query": "worried driver looking mirror",
+          "dur": 4.6
+        },
+        {
+          "type": "stock",
+          "query": "insurance policy paperwork desk",
+          "dur": 4.6
+        },
+        {
+          "type": "stock",
+          "query": "person looking at smartphone screen",
+          "dur": 4.700000000000003
+        }
+      ]
+    },
+    {
+      "heading": "The $780 Surprise",
+      "narration": "A surprise insurance bill can wreck a working family's monthly budget in an instant. Just look at Elena. She works as a retail shift supervisor making thirty-eight dollars and ten cents an hour, right in line with the national average hourly earnings. She bought a reliable 2022 crossover, taking advantage of a three point three one percent drop in used vehicle prices, and financed it with an auto loan rate of seven point four seven percent. Her baseline car insurance sat at a reasonable one hundred forty-five dollars a month, or one thousand seven hundred forty dollars a year. When she picked up the keys, the dealership salesman had her tap accept on the infotainment screen to enable remote start and routine maintenance alerts. What Elena did not know was that buried deep inside those digital terms was permission to broadcast her driving data to third parties. Six months later, her renewal statement arrived. Her monthly premium leaped from one hundred forty-five dollars to two hundred ten dollars. That is an unannounced spike of sixty-five dollars every month, or seven hundred eighty dollars a year. She had zero accidents and zero citations. To pay off that extra bill, Elena had to work over twenty additional hours on her feet. So how did an insurer she never spoke with know the exact second her vehicle touched the brakes?",
+      "visuals": [
+        {
+          "type": "title",
+          "text": "Elena's Unexplained Rate Hike"
+        },
+        {
+          "type": "stock",
+          "query": "retail worker store shift supervisor"
+        },
+        {
+          "type": "stat",
+          "big": "$38.10/hr",
+          "label": "Average private sector hourly earnings",
+          "source": "Bureau of Labor Statistics, 2026"
+        },
+        {
+          "type": "stock",
+          "query": "used car dealership lot crossover"
+        },
+        {
+          "type": "chart",
+          "series": "CUSR0000SETA02",
+          "years": 5,
+          "title": "Used Car Prices Year over Year"
+        },
+        {
+          "type": "chart",
+          "series": "TERMCBAUTO48NS",
+          "years": 5,
+          "title": "48-Month New Car Loan Rate"
+        },
+        {
+          "type": "stock",
+          "query": "woman checking mail envelope worried"
+        },
+        {
+          "type": "stat",
+          "big": "$1,740",
+          "label": "Elena baseline annual insurance premium",
+          "source": "Case Profile Example, 2026"
+        },
+        {
+          "type": "stock",
+          "query": "finger tapping car screen accept"
+        },
+        {
+          "type": "stock",
+          "query": "shocked woman reading insurance bill"
+        },
+        {
+          "type": "stat",
+          "big": "+$780",
+          "label": "Elena unannounced annual premium increase",
+          "source": "Case Profile Example, 2026"
+        },
+        {
+          "type": "stock",
+          "query": "calculator on budget spreadsheet desk"
+        },
+        {
+          "type": "stock",
+          "query": "tired woman resting head counter"
+        }
+      ],
+      "audio": "/home/runner/work/american-money-crisis/american-money-crisis/work/car-insurers-got-caught-secretly-tracking-american-drivers/voice/s01.wav",
+      "start": 59.911667,
+      "duration": 71.081667,
+      "beats": [
+        {
+          "type": "title",
+          "text": "Elena's Unexplained Rate Hike",
+          "dur": 2.566666666666667
+        },
+        {
+          "type": "stock",
+          "query": "retail worker store shift supervisor",
+          "dur": 4.7
+        },
+        {
+          "type": "stat",
+          "big": "$38.10/hr",
+          "label": "Average private sector hourly earnings",
+          "source": "Bureau of Labor Statistics, 2026",
+          "dur": 3.7666666666666666
+        },
+        {
+          "type": "stock",
+          "query": "used car dealership lot crossover",
+          "dur": 4.7
+        },
+        {
+          "type": "chart",
+          "series": "CUSR0000SETA02",
+          "years": 5,
+          "title": "Used Car Prices Year over Year",
+          "dur": 7.5
+        },
+        {
+          "type": "chart",
+          "series": "TERMCBAUTO48NS",
+          "years": 5,
+          "title": "48-Month New Car Loan Rate",
+          "dur": 7.5
+        },
+        {
+          "type": "stock",
+          "query": "woman checking mail envelope worried",
+          "dur": 4.7
+        },
+        {
+          "type": "stat",
+          "big": "$1,740",
+          "label": "Elena baseline annual insurance premium",
+          "source": "Case Profile Example, 2026",
+          "dur": 3.7666666666666666
+        },
+        {
+          "type": "stock",
+          "query": "finger tapping car screen accept",
+          "dur": 4.7
+        },
+        {
+          "type": "stock",
+          "query": "shocked woman reading insurance bill",
+          "dur": 4.7
+        },
+        {
+          "type": "stat",
+          "big": "+$780",
+          "label": "Elena unannounced annual premium increase",
+          "source": "Case Profile Example, 2026",
+          "dur": 3.7666666666666666
+        },
+        {
+          "type": "stock",
+          "query": "calculator on budget spreadsheet desk",
+          "dur": 4.7
+        },
+        {
+          "type": "stock",
+          "query": "tired woman resting head counter",
+          "dur": 4.7
+        },
+        {
+          "type": "stock",
+          "query": "retail worker store shift supervisor",
+          "dur": 4.7
+        },
+        {
+          "type": "stock",
+          "query": "used car dealership lot crossover",
+          "dur": 4.599999999999994
+        }
+      ]
+    },
+    {
+      "heading": "The Data Brokers in the Shadows",
+      "narration": "Elena did not install an insurance dongle or track herself on a smartphone app. So where did the records come from? The hardware was already sitting inside her vehicle. Millions of modern cars manufactured since 2018 arrive from the factory equipped with cellular modems and software programs like GM OnStar, HondaLink, Kia Connect, and Subaru Starlink. When owners activate remote locks or mobile apps, data pathways open up. Automakers quietly streamed driver metrics directly to specialty data brokers, primarily LexisNexis Risk Solutions and Verisk. These brokers assembled behavioral dossiers through systems like Telematics OnDemand, selling customized driver profiles to major carriers including Nationwide, Liberty Mutual, and Allstate. The dossiers logged trip timestamps, late-night travel, rapid acceleration, and hard braking, which the industry defines as slowing down faster than seven to ten miles per hour in one second. The public backlash was swift. In March 2024, General Motors terminated its data-sharing partnerships with LexisNexis and Verisk following intense public scrutiny. By August 2024, the Texas Attorney General sued GM, alleging the automaker unlawfully gathered and sold driving data from over fourteen million vehicles without meaningful consumer consent. U.S. Senators also petitioned the Federal Trade Commission to investigate deceptive automaker surveillance. Why is this corporate surveillance pipeline hitting American family budgets at the worst possible time?",
+      "visuals": [
+        {
+          "type": "title",
+          "text": "The Middlemen Behind The Files"
+        },
+        {
+          "type": "stock",
+          "query": "car engine computer telematics module"
+        },
+        {
+          "type": "stock",
+          "query": "modern car driving city street"
+        },
+        {
+          "type": "stock",
+          "query": "smartphone screen mobile app tap"
+        },
+        {
+          "type": "stock",
+          "query": "server room flashing blue lights"
+        },
+        {
+          "type": "stock",
+          "query": "corporate data center computer servers"
+        },
+        {
+          "type": "stock",
+          "query": "insurance underwriter desk computer"
+        },
+        {
+          "type": "stock",
+          "query": "car speedometer needle rising fast"
+        },
+        {
+          "type": "stock",
+          "query": "car tire screeching emergency brake"
+        },
+        {
+          "type": "stat",
+          "big": "7-10 MPH/s",
+          "label": "Standard industry definition of hard braking",
+          "source": "LexisNexis Risk Solutions, 2024"
+        },
+        {
+          "type": "stock",
+          "query": "texas state capitol building"
+        },
+        {
+          "type": "stat",
+          "big": "14 Million",
+          "label": "Vehicles cited in Texas GM lawsuit",
+          "source": "Office of Texas AG, 2024"
+        },
+        {
+          "type": "stock",
+          "query": "legal gavel on courtroom bench"
+        }
+      ],
+      "audio": "/home/runner/work/american-money-crisis/american-money-crisis/work/car-insurers-got-caught-secretly-tracking-american-drivers/voice/s02.wav",
+      "start": 130.993334,
+      "duration": 87.521667,
+      "beats": [
+        {
+          "type": "title",
+          "text": "The Middlemen Behind The Files",
+          "dur": 2.6666666666666665
+        },
+        {
+          "type": "stock",
+          "query": "car engine computer telematics module",
+          "dur": 4.833333333333333
+        },
+        {
+          "type": "stock",
+          "query": "modern car driving city street",
+          "dur": 4.833333333333333
+        },
+        {
+          "type": "stock",
+          "query": "smartphone screen mobile app tap",
+          "dur": 4.833333333333333
+        },
+        {
+          "type": "stock",
+          "query": "server room flashing blue lights",
+          "dur": 4.833333333333333
+        },
+        {
+          "type": "stock",
+          "query": "corporate data center computer servers",
+          "dur": 4.833333333333333
+        },
+        {
+          "type": "stock",
+          "query": "insurance underwriter desk computer",
+          "dur": 4.833333333333333
+        },
+        {
+          "type": "stock",
+          "query": "car speedometer needle rising fast",
+          "dur": 4.833333333333333
+        },
+        {
+          "type": "stock",
+          "query": "car tire screeching emergency brake",
+          "dur": 4.833333333333333
+        },
+        {
+          "type": "stat",
+          "big": "7-10 MPH/s",
+          "label": "Standard industry definition of hard braking",
+          "source": "LexisNexis Risk Solutions, 2024",
+          "dur": 3.8666666666666667
+        },
+        {
+          "type": "stock",
+          "query": "texas state capitol building",
+          "dur": 4.833333333333333
+        },
+        {
+          "type": "stat",
+          "big": "14 Million",
+          "label": "Vehicles cited in Texas GM lawsuit",
+          "source": "Office of Texas AG, 2024",
+          "dur": 3.8666666666666667
+        },
+        {
+          "type": "stock",
+          "query": "legal gavel on courtroom bench",
+          "dur": 4.833333333333333
+        },
+        {
+          "type": "stock",
+          "query": "car engine computer telematics module",
+          "dur": 4.833333333333333
+        },
+        {
+          "type": "stock",
+          "query": "modern car driving city street",
+          "dur": 4.833333333333333
+        },
+        {
+          "type": "stock",
+          "query": "smartphone screen mobile app tap",
+          "dur": 4.833333333333333
+        },
+        {
+          "type": "stock",
+          "query": "server room flashing blue lights",
+          "dur": 4.833333333333333
+        },
+        {
+          "type": "stock",
+          "query": "corporate data center computer servers",
+          "dur": 4.833333333333333
+        },
+        {
+          "type": "stock",
+          "query": "insurance underwriter desk computer",
+          "dur": 4.63333333333334
+        }
+      ]
+    },
+    {
+      "heading": "The Squeeze on American Commuters",
+      "narration": "This tracking push hit households at a moment when everyday living expenses were already stretched to the limit. Regular gasoline averaged three dollars and forty-six cents per gallon across the country. Meanwhile, real median household income stood at eighty-seven thousand four hundred sixty dollars. Millions of workers were already committing eleven point one one percent of their disposable income just to pay off existing debt obligations. Credit cards added another layer of strain. Commercial bank interest rates on credit cards averaged twenty-one point one nine percent, with total nationwide revolving debt standing at one thousand three hundred sixty-one billion dollars. When an unexplained sixty-five dollar monthly insurance rate hike hits a working household, there is no cushion left to absorb the blow. If these clear breakdowns help you protect your hard-earned money, tap the subscribe button below. We expose the quiet money leaks draining American paychecks every single week. Understanding the cost squeeze is vital, but what is the twisted mathematical trick inside the tracking software itself?",
+      "visuals": [
+        {
+          "type": "title",
+          "text": "The Real Household Budget Squeeze"
+        },
+        {
+          "type": "stock",
+          "query": "pumping fuel gas station pump"
+        },
+        {
+          "type": "chart",
+          "series": "GASREGW",
+          "years": 5,
+          "title": "Average US Gas Price"
+        },
+        {
+          "type": "chart",
+          "series": "MEHOINUSA672N",
+          "years": 10,
+          "title": "Real Median Household Income"
+        },
+        {
+          "type": "chart",
+          "series": "TDSP",
+          "years": 10,
+          "title": "Household Debt Payments Percent Income"
+        },
+        {
+          "type": "stat",
+          "big": "21.19%",
+          "label": "Average commercial credit card interest rate",
+          "source": "Federal Reserve, 2026"
+        },
+        {
+          "type": "chart",
+          "series": "REVOLSL",
+          "years": 10,
+          "title": "Total US Revolving Credit Debt"
+        },
+        {
+          "type": "stock",
+          "query": "worried couple checking household bills"
+        },
+        {
+          "type": "stock",
+          "query": "credit card payment machine terminal"
+        },
+        {
+          "type": "stock",
+          "query": "hand clicking subscribe button digital"
+        },
+        {
+          "type": "stock",
+          "query": "commuter highway traffic congestion"
+        },
+        {
+          "type": "stock",
+          "query": "car keys lying on kitchen table"
+        }
+      ],
+      "audio": "/home/runner/work/american-money-crisis/american-money-crisis/work/car-insurers-got-caught-secretly-tracking-american-drivers/voice/s03.wav",
+      "start": 218.51500099999998,
+      "duration": 58.691667,
+      "beats": [
+        {
+          "type": "title",
+          "text": "The Real Household Budget Squeeze",
+          "dur": 2.2
+        },
+        {
+          "type": "stock",
+          "query": "pumping fuel gas station pump",
+          "dur": 3.966666666666667
+        },
+        {
+          "type": "chart",
+          "series": "GASREGW",
+          "years": 5,
+          "title": "Average US Gas Price",
+          "dur": 6.366666666666666
+        },
+        {
+          "type": "chart",
+          "series": "MEHOINUSA672N",
+          "years": 10,
+          "title": "Real Median Household Income",
+          "dur": 6.366666666666666
+        },
+        {
+          "type": "chart",
+          "series": "TDSP",
+          "years": 10,
+          "title": "Household Debt Payments Percent Income",
+          "dur": 6.366666666666666
+        },
+        {
+          "type": "stat",
+          "big": "21.19%",
+          "label": "Average commercial credit card interest rate",
+          "source": "Federal Reserve, 2026",
+          "dur": 3.1666666666666665
+        },
+        {
+          "type": "chart",
+          "series": "REVOLSL",
+          "years": 10,
+          "title": "Total US Revolving Credit Debt",
+          "dur": 6.366666666666666
+        },
+        {
+          "type": "stock",
+          "query": "worried couple checking household bills",
+          "dur": 3.966666666666667
+        },
+        {
+          "type": "stock",
+          "query": "credit card payment machine terminal",
+          "dur": 3.966666666666667
+        },
+        {
+          "type": "stock",
+          "query": "hand clicking subscribe button digital",
+          "dur": 3.966666666666667
+        },
+        {
+          "type": "stock",
+          "query": "commuter highway traffic congestion",
+          "dur": 3.966666666666667
+        },
+        {
+          "type": "stock",
+          "query": "car keys lying on kitchen table",
+          "dur": 3.966666666666667
+        },
+        {
+          "type": "stock",
+          "query": "pumping fuel gas station pump",
+          "dur": 4.06666666666667
+        }
+      ]
+    },
+    {
+      "heading": "The Defensive Driving Penalty",
+      "narration": "Most news stories focused on the invasion of driver privacy, but the real crisis lies in the mathematical logic of the algorithms. Telematics systems actively penalize drivers for practicing safe, defensive driving. How? Because vehicle sensors cannot see what is happening outside the car. If an aggressive driver cuts into your lane or a pedestrian steps onto the pavement, slamming on your brakes avoids a disastrous wreck. You prevented an insurance claim. Yet the telematics box registers that split-second stop as an aggressive hard brake event. In Elena's case, her vehicle logged seventy-eight hard braking incidents over six months. Nearly all of them happened while merging onto congested highway bottlenecks. The software penalized active crash prevention while rewarding passive driving. On top of that, Elena's log recorded fourteen late-night trips after eleven-thirty at night when she drove home from retail closing shifts. Many scoring models automatically assign higher risk to trips between midnight and four in the morning, regardless of whether you follow every speed limit. That turns telematics into an algorithmic penalty on blue-collar schedules, nurses, and warehouse workers. Even worse, data brokers store these behavioral marks in centralized consumer profiles that follow you across insurers, loan refinancing, and fleet screenings. When an automated system punishes you for defensive driving, what legal protections actually stand between you and the data brokers?",
+      "visuals": [
+        {
+          "type": "title",
+          "text": "The Flawed Crash Algorithm"
+        },
+        {
+          "type": "stock",
+          "query": "digital code computer matrix lines"
+        },
+        {
+          "type": "stock",
+          "query": "car braking suddenly highway traffic"
+        },
+        {
+          "type": "stock",
+          "query": "pedestrian crossing dark street headlights"
+        },
+        {
+          "type": "stock",
+          "query": "highway congestion red brake lights"
+        },
+        {
+          "type": "stat",
+          "big": "78 Stops",
+          "label": "Elena hard brake events logged over 6 months",
+          "source": "Case Profile Example, 2026"
+        },
+        {
+          "type": "stock",
+          "query": "rush hour freeway traffic interchange"
+        },
+        {
+          "type": "stock",
+          "query": "analog clock ticking past midnight"
+        },
+        {
+          "type": "stat",
+          "big": "14 Trips",
+          "label": "Elena late-night trips logged after 11:30 PM",
+          "source": "Case Profile Example, 2026"
+        },
+        {
+          "type": "stock",
+          "query": "empty highway driving late night"
+        },
+        {
+          "type": "stock",
+          "query": "night shift worker leaving building"
+        },
+        {
+          "type": "stock",
+          "query": "frustrated driver shaking head inside car"
+        }
+      ],
+      "audio": "/home/runner/work/american-money-crisis/american-money-crisis/work/car-insurers-got-caught-secretly-tracking-american-drivers/voice/s04.wav",
+      "start": 277.206668,
+      "duration": 87.731667,
+      "beats": [
+        {
+          "type": "title",
+          "text": "The Flawed Crash Algorithm",
+          "dur": 2.6666666666666665
+        },
+        {
+          "type": "stock",
+          "query": "digital code computer matrix lines",
+          "dur": 4.833333333333333
+        },
+        {
+          "type": "stock",
+          "query": "car braking suddenly highway traffic",
+          "dur": 4.833333333333333
+        },
+        {
+          "type": "stock",
+          "query": "pedestrian crossing dark street headlights",
+          "dur": 4.833333333333333
+        },
+        {
+          "type": "stock",
+          "query": "highway congestion red brake lights",
+          "dur": 4.833333333333333
+        },
+        {
+          "type": "stat",
+          "big": "78 Stops",
+          "label": "Elena hard brake events logged over 6 months",
+          "source": "Case Profile Example, 2026",
+          "dur": 3.8666666666666667
+        },
+        {
+          "type": "stock",
+          "query": "rush hour freeway traffic interchange",
+          "dur": 4.833333333333333
+        },
+        {
+          "type": "stock",
+          "query": "analog clock ticking past midnight",
+          "dur": 4.833333333333333
+        },
+        {
+          "type": "stat",
+          "big": "14 Trips",
+          "label": "Elena late-night trips logged after 11:30 PM",
+          "source": "Case Profile Example, 2026",
+          "dur": 3.8666666666666667
+        },
+        {
+          "type": "stock",
+          "query": "empty highway driving late night",
+          "dur": 4.833333333333333
+        },
+        {
+          "type": "stock",
+          "query": "night shift worker leaving building",
+          "dur": 4.833333333333333
+        },
+        {
+          "type": "stock",
+          "query": "frustrated driver shaking head inside car",
+          "dur": 4.833333333333333
+        },
+        {
+          "type": "stock",
+          "query": "digital code computer matrix lines",
+          "dur": 4.833333333333333
+        },
+        {
+          "type": "stock",
+          "query": "car braking suddenly highway traffic",
+          "dur": 4.833333333333333
+        },
+        {
+          "type": "stock",
+          "query": "pedestrian crossing dark street headlights",
+          "dur": 4.833333333333333
+        },
+        {
+          "type": "stock",
+          "query": "highway congestion red brake lights",
+          "dur": 4.833333333333333
+        },
+        {
+          "type": "stock",
+          "query": "rush hour freeway traffic interchange",
+          "dur": 4.833333333333333
+        },
+        {
+          "type": "stock",
+          "query": "analog clock ticking past midnight",
+          "dur": 4.833333333333333
+        },
+        {
+          "type": "stock",
+          "query": "empty highway driving late night",
+          "dur": 4.833333333333343
+        }
+      ]
+    },
+    {
+      "heading": "Your Federal Rights Under FCRA",
+      "narration": "Do corporate data brokers have the legal right to monitor your trips without oversight? Absolutely not. Under federal law, driving risk dossiers are classified as consumer reports governed by the Fair Credit Reporting Act, codified in Title 15 of the United States Code. The Consumer Financial Protection Bureau designates LexisNexis Risk Solutions and Verisk as Nationwide Specialty Consumer Reporting Agencies. That legal status grants you critical protections. First, federal law requires data brokers to supply you with one free disclosure of your specialty consumer report every twelve months upon request. Second, under Section 615 of the Fair Credit Reporting Act, if an insurance carrier raises your rate, cancels a preferred pricing tier, or refuses coverage based on a telematics profile, they must send you an official Adverse Action Notice. That notice must name the specific data broker used and inform you of your right to get a free copy of the exact file within sixty days. Third, if a broker recorded incorrect events, like tracking your car while it was on a flatbed tow truck or misattributing a family member's driving habits to you, you can file a formal dispute. By law, the agency must investigate and fix confirmed errors within thirty days. Now that you know the law is on your side, what exact steps can you take right now to lock down your car?",
+      "visuals": [
+        {
+          "type": "title",
+          "text": "Your Legal Rights Under FCRA"
+        },
+        {
+          "type": "stock",
+          "query": "law books stacked in legal library"
+        },
+        {
+          "type": "stock",
+          "query": "united states supreme court exterior columns"
+        },
+        {
+          "type": "stock",
+          "query": "consumer protection legal documents desk"
+        },
+        {
+          "type": "stat",
+          "big": "15 U.S.C. \u00a7 1681",
+          "label": "Fair Credit Reporting Act federal statute",
+          "source": "US Federal Code, 2026"
+        },
+        {
+          "type": "stock",
+          "query": "person holding consumer report disclosure letter"
+        },
+        {
+          "type": "stock",
+          "query": "official adverse action letter envelope"
+        },
+        {
+          "type": "stat",
+          "big": "30 Days",
+          "label": "Mandatory federal investigation resolution window",
+          "source": "Fair Credit Reporting Act, 2026"
+        },
+        {
+          "type": "stock",
+          "query": "flatbed tow truck hauling car"
+        },
+        {
+          "type": "stock",
+          "query": "person typing formal dispute letter keyboard"
+        },
+        {
+          "type": "stock",
+          "query": "approved stamp on official legal paperwork"
+        }
+      ],
+      "audio": "/home/runner/work/american-money-crisis/american-money-crisis/work/car-insurers-got-caught-secretly-tracking-american-drivers/voice/s05.wav",
+      "start": 364.938335,
+      "duration": 80.751667,
+      "beats": [
+        {
+          "type": "title",
+          "text": "Your Legal Rights Under FCRA",
+          "dur": 2.7666666666666666
+        },
+        {
+          "type": "stock",
+          "query": "law books stacked in legal library",
+          "dur": 5.0
+        },
+        {
+          "type": "stock",
+          "query": "united states supreme court exterior columns",
+          "dur": 5.0
+        },
+        {
+          "type": "stock",
+          "query": "consumer protection legal documents desk",
+          "dur": 5.0
+        },
+        {
+          "type": "stat",
+          "big": "15 U.S.C. \u00a7 1681",
+          "label": "Fair Credit Reporting Act federal statute",
+          "source": "US Federal Code, 2026",
+          "dur": 4.0
+        },
+        {
+          "type": "stock",
+          "query": "person holding consumer report disclosure letter",
+          "dur": 5.0
+        },
+        {
+          "type": "stock",
+          "query": "official adverse action letter envelope",
+          "dur": 5.0
+        },
+        {
+          "type": "stat",
+          "big": "30 Days",
+          "label": "Mandatory federal investigation resolution window",
+          "source": "Fair Credit Reporting Act, 2026",
+          "dur": 4.0
+        },
+        {
+          "type": "stock",
+          "query": "flatbed tow truck hauling car",
+          "dur": 5.0
+        },
+        {
+          "type": "stock",
+          "query": "person typing formal dispute letter keyboard",
+          "dur": 5.0
+        },
+        {
+          "type": "stock",
+          "query": "approved stamp on official legal paperwork",
+          "dur": 5.0
+        },
+        {
+          "type": "stock",
+          "query": "law books stacked in legal library",
+          "dur": 5.0
+        },
+        {
+          "type": "stock",
+          "query": "united states supreme court exterior columns",
+          "dur": 5.0
+        },
+        {
+          "type": "stock",
+          "query": "consumer protection legal documents desk",
+          "dur": 5.0
+        },
+        {
+          "type": "stock",
+          "query": "person holding consumer report disclosure letter",
+          "dur": 5.0
+        },
+        {
+          "type": "stock",
+          "query": "official adverse action letter envelope",
+          "dur": 5.0
+        },
+        {
+          "type": "stock",
+          "query": "flatbed tow truck hauling car",
+          "dur": 5.0
+        }
+      ]
+    },
+    {
+      "heading": "Three Steps to Shut Down the Tracking",
+      "narration": "You do not have to sit back and let algorithmic tracking hike your monthly bills. You can take control in three specific steps today. First, request your consumer files. Go online to the LexisNexis Risk Solutions consumer portal and the Verisk consumer portal to order your free annual specialty reports. When your file arrives, scrutinize the telematics driving history section for unverified hard braking flags or erroneous trip logs. Second, cut off data access directly in your vehicle. Open your car manufacturer's smartphone application, whether you use MyChevrolet, FordPass, the Toyota app, or Kia Connect. Head to account privacy settings and turn off options labeled Connected Services, Smart Driver, or Third-Party Data Sharing. Check your vehicle's touchscreen infotainment settings as well to disable location and behavior tracking. Third, invoke your rights under the Fair Credit Reporting Act. If an insurer increased your rate and your broker report shows inaccurate events, submit a written dispute with documentation. The agency has thirty days to correct or remove the errors, preventing faulty data from contaminating future insurance applications. Once you cut those hidden feeds, what happens when you get behind the wheel tonight?",
+      "visuals": [
+        {
+          "type": "title",
+          "text": "Three Steps to Protect Yourself"
+        },
+        {
+          "type": "stock",
+          "query": "hands typing on laptop keyboard desk"
+        },
+        {
+          "type": "stock",
+          "query": "computer screen showing consumer credit document"
+        },
+        {
+          "type": "stock",
+          "query": "smartphone screen settings privacy toggle"
+        },
+        {
+          "type": "stock",
+          "query": "finger tapping privacy toggle off smartphone"
+        },
+        {
+          "type": "stock",
+          "query": "car dashboard screen settings menu"
+        },
+        {
+          "type": "stock",
+          "query": "person writing notes on desk document"
+        },
+        {
+          "type": "stock",
+          "query": "formal dispute letter placed into envelope"
+        },
+        {
+          "type": "stock",
+          "query": "confident woman looking out sunny window"
+        },
+        {
+          "type": "stock",
+          "query": "leather wallet with cash on desk"
+        },
+        {
+          "type": "stock",
+          "query": "driver sitting relaxed inside modern car"
+        }
+      ],
+      "audio": "/home/runner/work/american-money-crisis/american-money-crisis/work/car-insurers-got-caught-secretly-tracking-american-drivers/voice/s06.wav",
+      "start": 445.690002,
+      "duration": 66.601667,
+      "beats": [
+        {
+          "type": "title",
+          "text": "Three Steps to Protect Yourself",
+          "dur": 2.7
+        },
+        {
+          "type": "stock",
+          "query": "hands typing on laptop keyboard desk",
+          "dur": 4.9
+        },
+        {
+          "type": "stock",
+          "query": "computer screen showing consumer credit document",
+          "dur": 4.9
+        },
+        {
+          "type": "stock",
+          "query": "smartphone screen settings privacy toggle",
+          "dur": 4.9
+        },
+        {
+          "type": "stock",
+          "query": "finger tapping privacy toggle off smartphone",
+          "dur": 4.9
+        },
+        {
+          "type": "stock",
+          "query": "car dashboard screen settings menu",
+          "dur": 4.9
+        },
+        {
+          "type": "stock",
+          "query": "person writing notes on desk document",
+          "dur": 4.9
+        },
+        {
+          "type": "stock",
+          "query": "formal dispute letter placed into envelope",
+          "dur": 4.9
+        },
+        {
+          "type": "stock",
+          "query": "confident woman looking out sunny window",
+          "dur": 4.9
+        },
+        {
+          "type": "stock",
+          "query": "leather wallet with cash on desk",
+          "dur": 4.9
+        },
+        {
+          "type": "stock",
+          "query": "driver sitting relaxed inside modern car",
+          "dur": 4.9
+        },
+        {
+          "type": "stock",
+          "query": "hands typing on laptop keyboard desk",
+          "dur": 4.9
+        },
+        {
+          "type": "stock",
+          "query": "computer screen showing consumer credit document",
+          "dur": 4.9
+        },
+        {
+          "type": "stock",
+          "query": "smartphone screen settings privacy toggle",
+          "dur": 5.099999999999987
+        }
+      ]
+    },
+    {
+      "heading": "Taking Back Your Commute",
+      "narration": "Think back to that cold stretch of interstate at 11:42 PM with the rain streaking across your windshield. A tap of the brake pedal to avoid an obstacle should keep you safe, not trigger an automated penalty on your insurance bill. Elena ended up paying seven hundred eighty dollars a year in extra premiums because background tracking turned her normal defensive commute against her. But that dashboard screen does not have to be an open surveillance window into your household budget. The tools exist under federal law to inspect your files, dispute bad records, and shut down the data pipeline at the source. Take ten minutes tonight to check your vehicle app settings and request your free specialty reports from LexisNexis and Verisk. Have you seen your auto insurance rates spike unexpectedly this year despite a clean driving record? Tell us your experience in the comments below. Like this video and subscribe to help more drivers take control of their finances. Up next, we are uncovering the hidden fees quietly appearing on household electric and utility statements across the country. Remember, this video is strictly for educational purposes and is not formal legal or financial advice. Drive safe, lock down your vehicle data, and keep your hard-earned money in your pocket.",
+      "visuals": [
+        {
+          "type": "stock",
+          "query": "car dashboard glowing night highway driving"
+        },
+        {
+          "type": "stock",
+          "query": "driver hands steering wheel calm night"
+        },
+        {
+          "type": "stock",
+          "query": "smartphone toggle privacy switch turned off"
+        },
+        {
+          "type": "stock",
+          "query": "person filling out online form laptop"
+        },
+        {
+          "type": "stock",
+          "query": "hands typing comment on computer keyboard"
+        },
+        {
+          "type": "stock",
+          "query": "thumbs up like button animation overlay"
+        },
+        {
+          "type": "stock",
+          "query": "electric utility power lines sunset sky"
+        },
+        {
+          "type": "stock",
+          "query": "legal disclaimer text on document"
+        },
+        {
+          "type": "stock",
+          "query": "car driving toward sunset open highway"
+        }
+      ],
+      "audio": "/home/runner/work/american-money-crisis/american-money-crisis/work/car-insurers-got-caught-secretly-tracking-american-drivers/voice/s07.wav",
+      "start": 512.291669,
+      "duration": 64.211667,
+      "beats": [
+        {
+          "type": "stock",
+          "query": "car dashboard glowing night highway driving",
+          "dur": 4.6
+        },
+        {
+          "type": "stock",
+          "query": "driver hands steering wheel calm night",
+          "dur": 4.6
+        },
+        {
+          "type": "stock",
+          "query": "smartphone toggle privacy switch turned off",
+          "dur": 4.6
+        },
+        {
+          "type": "stock",
+          "query": "person filling out online form laptop",
+          "dur": 4.6
+        },
+        {
+          "type": "stock",
+          "query": "hands typing comment on computer keyboard",
+          "dur": 4.6
+        },
+        {
+          "type": "stock",
+          "query": "thumbs up like button animation overlay",
+          "dur": 4.6
+        },
+        {
+          "type": "stock",
+          "query": "electric utility power lines sunset sky",
+          "dur": 4.6
+        },
+        {
+          "type": "stock",
+          "query": "legal disclaimer text on document",
+          "dur": 4.6
+        },
+        {
+          "type": "stock",
+          "query": "car driving toward sunset open highway",
+          "dur": 4.6
+        },
+        {
+          "type": "stock",
+          "query": "car dashboard glowing night highway driving",
+          "dur": 4.6
+        },
+        {
+          "type": "stock",
+          "query": "driver hands steering wheel calm night",
+          "dur": 4.6
+        },
+        {
+          "type": "stock",
+          "query": "smartphone toggle privacy switch turned off",
+          "dur": 4.6
+        },
+        {
+          "type": "stock",
+          "query": "person filling out online form laptop",
+          "dur": 4.6
+        },
+        {
+          "type": "stock",
+          "query": "hands typing comment on computer keyboard",
+          "dur": 4.400000000000006
+        }
+      ]
+    }
+  ],
+  "topic": "Car Insurers Got Caught Secretly Tracking American Drivers",
+  "grounding_sources": [],
+  "title_candidates": [
+    {
+      "title": "LexisNexis auto insurance data: GM sued over 14M drivers",
+      "score": 98
+    },
+    {
+      "title": "LexisNexis auto insurance data caused this $780 rate hike",
+      "score": 96
+    },
+    {
+      "title": "Auto insurance hikes tied to GM and LexisNexis in 2024",
+      "score": 94
+    },
+    {
+      "title": "LexisNexis auto insurance files triggered 2024 rate hikes",
+      "score": 94
+    },
+    {
+      "title": "Auto insurance rate hikes: The LexisNexis 2024 report",
+      "score": 94
+    }
+  ],
+  "search_queries": [
+    "lexisnexis auto insurance rate hike",
+    "how automakers sell driving data",
+    "gm lexisnexis lawsuit 2024"
+  ]
+}
