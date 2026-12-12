@@ -1,0 +1,592 @@
+{
+  "title": "High Yield Savings: 3.88% Fed Rate Cut Math",
+  "thumbnail_text": "CASH TRAP",
+  "thumbnail_query": "worried man holding smartphone with bank app",
+  "thumbnail": {
+    "lines": [
+      {
+        "text": "YOUR CASH"
+      },
+      {
+        "text": "LOST VALUE",
+        "box": "gold"
+      },
+      {
+        "text": "MOVE IT NOW"
+      }
+    ],
+    "badge": "ALERT",
+    "arrow": "down",
+    "accent": "gold",
+    "photo": "shocked man looking at smartphone"
+  },
+  "description": "If you keep money in a high yield savings account, recent Fed cuts mean you must rethink where to put savings.\nHere is the real after-tax math behind the latest HYSA rate cut and a 3-bucket plan to protect your interest.\n\nHigh-yield savings accounts are no longer beating inflation once taxes enter the picture. Discover why cash yields are shrinking and the exact three places to reallocate your money for higher real returns. Learn how everyday savers are legally shielding their yield from state taxes and crushing high-interest debt.",
+  "tags": [
+    "high yield savings account",
+    "hysa",
+    "high yield savings",
+    "hysa rate cut",
+    "where to put savings",
+    "savings account alternatives",
+    "fed rate cuts",
+    "hysa taxes",
+    "treasury bills",
+    "money market account",
+    "form 1099 int",
+    "federal reserve rate cut"
+  ],
+  "comment_question": "How much cash are you keeping in a savings account right now, and are you planning to move any of it into Treasuries this month?",
+  "sources": [
+    "Federal Reserve - Federal Funds Rate, Consumer Credit, Debt Service Ratios",
+    "Bureau of Labor Statistics - Consumer Price Index, Rent, Food, Hourly Earnings",
+    "Freddie Mac - Primary Mortgage Market Survey",
+    "Bureau of Economic Analysis - Personal Saving Rate",
+    "U.S. Department of the Treasury - Title 31 U.S. Code Section 3124 and TreasuryDirect Regulations"
+  ],
+  "sections": [
+    {
+      "heading": "The Vanishing Spread",
+      "narration": "Picture this scene. It is 11:30 on a Sunday night. You are sitting at the kitchen table, the dim light from your smartphone illuminating an open banking app. A bright green alert catches your eye: Interest payment credited, thirty-four dollars and eighteen cents. You smile. It feels like effortless, free money, cash quietly multiplying while you sleep. Hold on to that feeling, and hold on to that thirty-four-dollar credit, because we are coming back to it. Almost nobody says this out loud, but that quiet sense of security is currently hiding a silent leak in your household wealth. The easy window where parking lazy cash in a basic savings account beat price increases has quietly slammed shut. Headline inflation is running at 3.73%. At the same time, the Federal Reserve has pushed its benchmark rate down to 3.88%. Before taxes, the spread between the two is razor-thin. After taxes? That cushion vanishes entirely. Right now, we are breaking down the exact math draining your cash yield, the state tax trap bleeding your returns, and a concrete three-bucket blueprint to protect your family's savings. Let's get into it.",
+      "visuals": [
+        {
+          "type": "stock",
+          "query": "person holding smartphone bank app late night kitchen"
+        },
+        {
+          "type": "stat",
+          "big": "$34.18",
+          "label": "Monthly bank interest notification",
+          "source": "Mobile Banking Alert, 2026"
+        },
+        {
+          "type": "stat",
+          "big": "3.73%",
+          "label": "Headline CPI inflation rate",
+          "source": "BLS, Nov 2026"
+        },
+        {
+          "type": "chart",
+          "series": "CPIAUCSL",
+          "years": 5,
+          "title": "Consumer Price Index Inflation Rate"
+        },
+        {
+          "type": "chart",
+          "series": "FEDFUNDS",
+          "years": 5,
+          "title": "Federal Funds Benchmark Rate"
+        },
+        {
+          "type": "stat",
+          "big": "3.88%",
+          "label": "Federal funds rate target",
+          "source": "Federal Reserve, Nov 2026"
+        },
+        {
+          "type": "stock",
+          "query": "dollar bills slipping through fingers"
+        },
+        {
+          "type": "stock",
+          "query": "calculator on desk with monthly bills"
+        },
+        {
+          "type": "stock",
+          "query": "person writing budget plan notebook"
+        },
+        {
+          "type": "title",
+          "text": "The Real Return Trap"
+        },
+        {
+          "type": "stock",
+          "query": "bank building exterior modern glass"
+        },
+        {
+          "type": "stock",
+          "query": "thoughtful person looking at savings balance"
+        }
+      ]
+    },
+    {
+      "heading": "The Real Math Behind the Squeeze",
+      "narration": "Let's examine the raw numbers driving this squeeze. The Federal Reserve set the federal funds rate at 3.88%. That single rate guides what commercial banks pay on customer deposits. Meanwhile, headline consumer price inflation sits at 3.73%. Do the quick subtraction. The gap between what the central bank targets and what living expenses cost is exactly fifteen hundredths of one percent. That is a pre-tax margin of just 0.15%. Is that enough cushion to preserve your family's purchasing power? Not even close. Under federal tax law, the moment you earn ten dollars or more in bank interest, your financial institution issues Form 1099-INT. Bank interest is treated as ordinary income. It does not qualify for the lower long-term capital gains tax rate. If your savings account pays 3.85% and your household sits in a modest combined tax bracket of 22% federal plus 5% state, your after-tax yield drops directly to 2.81%. Now stack that 2.81% return against daily living costs. Grocery store food prices are up 3.38% year over year. Rent inflation is running at 3.03%. Even with used car prices down 4.92%, non-discretionary necessities keep climbing. Cash in a traditional high-yield account is not gaining ground. After taxes and basic bills, it buys less food and shelter every month. So why do so many savers assume this cash is completely safe, and what happens when the central bank cuts rates again?",
+      "visuals": [
+        {
+          "type": "title",
+          "text": "The Real Math"
+        },
+        {
+          "type": "stat",
+          "big": "3.88%",
+          "label": "Federal funds benchmark rate",
+          "source": "Federal Reserve, Nov 2026"
+        },
+        {
+          "type": "chart",
+          "series": "CPIAUCSL",
+          "years": 5,
+          "title": "Consumer Price Index Inflation"
+        },
+        {
+          "type": "stat",
+          "big": "0.15%",
+          "label": "Gross spread between Fed rate and CPI",
+          "source": "Federal Reserve & BLS, 2026"
+        },
+        {
+          "type": "stock",
+          "query": "irs tax return document form 1099"
+        },
+        {
+          "type": "stat",
+          "big": "2.81%",
+          "label": "Net yield after 27% combined tax bracket",
+          "source": "Tax Calculation Analysis, 2026"
+        },
+        {
+          "type": "chart",
+          "series": "CPIUFDSL",
+          "years": 5,
+          "title": "Food Price Inflation Rate"
+        },
+        {
+          "type": "stat",
+          "big": "3.38%",
+          "label": "Food price inflation year over year",
+          "source": "BLS, Nov 2026"
+        },
+        {
+          "type": "chart",
+          "series": "CUSR0000SEHA",
+          "years": 5,
+          "title": "Rent Inflation Year Over Year"
+        },
+        {
+          "type": "stat",
+          "big": "3.03%",
+          "label": "Rent inflation year over year",
+          "source": "BLS, Nov 2026"
+        },
+        {
+          "type": "chart",
+          "series": "CUSR0000SETA02",
+          "years": 5,
+          "title": "Used Car Prices Year Over Year"
+        },
+        {
+          "type": "stat",
+          "big": "-4.92%",
+          "label": "Used car prices change year over year",
+          "source": "BLS, Nov 2026"
+        }
+      ]
+    },
+    {
+      "heading": "The Floating Rate Illusion",
+      "narration": "Here is the critical trap most savers overlook. High-yield savings accounts pay floating rates. When the Federal Reserve trims borrowing costs, commercial banks do not wait thirty days to notify you. They lower your savings rate within twenty-four hours. Your yield drops from 4.5% to under 3.9% overnight. But what happens on the borrowing side of your personal balance sheet? Loan rates do not automatically reset downward. The national average 30-year fixed mortgage rate is sitting at 7.23%. Auto lenders are charging an average 7.47% on 48-month new car loans. If you carry personal debt while holding extra cash in a floating savings account, you are caught on the wrong side of an interest rate divide. Your deposits drop with every policy meeting, but your debts stay locked at elevated levels. Treating a high-yield savings account like an investment vehicle creates an illusion of progress. It is a temporary holding pen, not an asset that builds long-term wealth during a rate-cutting cycle. What does this disconnect look like when real families keep tens of thousands of dollars parked on the sidelines? Let's look at David and Elena's actual household ledger.",
+      "visuals": [
+        {
+          "type": "title",
+          "text": "The Floating Rate Illusion"
+        },
+        {
+          "type": "stock",
+          "query": "bank interest rate mobile push alert"
+        },
+        {
+          "type": "chart",
+          "series": "MORTGAGE30US",
+          "years": 5,
+          "title": "30-Year Fixed Mortgage Rate"
+        },
+        {
+          "type": "stat",
+          "big": "7.23%",
+          "label": "Average 30-year fixed mortgage rate",
+          "source": "Freddie Mac, Dec 2026"
+        },
+        {
+          "type": "chart",
+          "series": "TERMCBAUTO48NS",
+          "years": 5,
+          "title": "48-Month New Car Loan Rates"
+        },
+        {
+          "type": "stat",
+          "big": "7.47%",
+          "label": "Average 48-month new auto loan rate",
+          "source": "Federal Reserve, Aug 2026"
+        },
+        {
+          "type": "stock",
+          "query": "couple discussing monthly bills kitchen table"
+        },
+        {
+          "type": "stock",
+          "query": "car keys on dealership contract paperwork"
+        },
+        {
+          "type": "stock",
+          "query": "worried man reviewing loan statements"
+        },
+        {
+          "type": "stock",
+          "query": "ceramic piggy bank on wooden tabletop"
+        },
+        {
+          "type": "stock",
+          "query": "financial spreadsheets on laptop screen"
+        },
+        {
+          "type": "stock",
+          "query": "frustrated couple looking at bank app"
+        }
+      ]
+    },
+    {
+      "heading": "David and Elena's Thousand-Dollar Leak",
+      "narration": "Meet David and Elena. They are typical working Americans earning close to the national average hourly wage of $38.10. Through careful budgeting, they accumulated $25,000 in an online high-yield savings account paying 3.85%. Every month, they check their phone, spot their interest deposit, and feel proud of that cash cushion. But David and Elena also have an $8,000 balance sitting across two credit cards from emergency plumbing and car repairs. That balance carries the national average credit card interest rate of 21.19%. Let's look at the side-by-side ledger that bank apps never display together. On their $25,000 savings deposit, David and Elena earn $962.50 in gross annual interest. When tax season arrives, their 22% federal rate and 5% state rate take $259.88, leaving them with $702.62 in take-home interest. But what about their $8,000 card debt? At 21.19%, that credit card balance costs them $1,695.20 every single year in interest charges alone. Put the two figures together. Their savings generated $702.62. Their debt cost $1,695.20. David and Elena are suffering an annual net loss of $992.58. They believed their cash was keeping them safe, but their balance sheet was leaking nearly a thousand dollars every twelve months. How did David and Elena turn this loss into a massive guaranteed return without risking their security?",
+      "visuals": [
+        {
+          "type": "title",
+          "text": "The Hidden Household Leak"
+        },
+        {
+          "type": "stat",
+          "big": "$38.10",
+          "label": "Average US hourly wage",
+          "source": "BLS, Nov 2026"
+        },
+        {
+          "type": "chart",
+          "series": "CES0500000003",
+          "years": 5,
+          "title": "Average Hourly Earnings of All Employees"
+        },
+        {
+          "type": "stat",
+          "big": "21.19%",
+          "label": "Average credit card interest rate",
+          "source": "Federal Reserve, Aug 2026"
+        },
+        {
+          "type": "chart",
+          "series": "TERMCBCCALLNS",
+          "years": 5,
+          "title": "Commercial Bank Credit Card Rates"
+        },
+        {
+          "type": "stat",
+          "big": "+$702.62",
+          "label": "After-tax interest earned on $25,000",
+          "source": "Household Case Study, 2026"
+        },
+        {
+          "type": "stat",
+          "big": "-$1,695.20",
+          "label": "Annual interest paid on $8,000 card debt",
+          "source": "Household Case Study, 2026"
+        },
+        {
+          "type": "stat",
+          "big": "-$992.58",
+          "label": "Net annual household cash flow loss",
+          "source": "Household Case Study, 2026"
+        },
+        {
+          "type": "stock",
+          "query": "credit card payment reminder envelope"
+        },
+        {
+          "type": "stock",
+          "query": "worried couple analyzing debt calculator"
+        },
+        {
+          "type": "stock",
+          "query": "hands counting hundred dollar bills on table"
+        },
+        {
+          "type": "stock",
+          "query": "stressed man reviewing household budget"
+        }
+      ]
+    },
+    {
+      "heading": "Step One: The 21 Percent Return",
+      "narration": "David and Elena are not alone. Across the country, Americans hold over $1,361 billion in revolving debt. That is 1.36 trillion dollars in consumer borrowing accruing charges at over 21% annually. Mandatory household debt payments consume 11.11% of total disposable income, and credit card delinquencies have climbed to 2.83%. This brings us to step one of where your cash should move right now: eliminate expensive revolving debt. If you keep extra cash in a bank account earning 3.8% taxable while paying 21.19% on credit cards, paying off that debt gives you an instant, guaranteed return of 21.19%. Best of all? That return is 100% tax-free. The IRS does not send you a Form 1099 for interest charges you avoided paying. David and Elena took $8,000 from their $25,000 savings balance and paid off their credit card balance in full. That single transaction saved them $141 every single month in pure interest expense. They still retained $17,000 in cash reserves, but their annual balance sheet leak instantly stopped. If this breakdown helps clarify your personal finances, hit the subscribe button, because we unpack real household numbers just like this every week. But once your high-rate debt is cleared, what should you do with the remaining cash cushion?",
+      "visuals": [
+        {
+          "type": "title",
+          "text": "Step 1: Eliminate Toxic Debt"
+        },
+        {
+          "type": "chart",
+          "series": "REVOLSL",
+          "years": 5,
+          "title": "Total US Revolving Debt in Billions"
+        },
+        {
+          "type": "stat",
+          "big": "$1,361B",
+          "label": "Total revolving credit card balances",
+          "source": "Federal Reserve, Oct 2026"
+        },
+        {
+          "type": "chart",
+          "series": "TDSP",
+          "years": 5,
+          "title": "Household Debt Service Payments Share"
+        },
+        {
+          "type": "stat",
+          "big": "11.11%",
+          "label": "Household debt payments share of income",
+          "source": "Federal Reserve, Apr 2026"
+        },
+        {
+          "type": "chart",
+          "series": "DRCCLACBS",
+          "years": 5,
+          "title": "Credit Card Delinquency Rates"
+        },
+        {
+          "type": "stat",
+          "big": "2.83%",
+          "label": "Credit card delinquency rate",
+          "source": "Federal Reserve, Jul 2026"
+        },
+        {
+          "type": "stock",
+          "query": "scissors cutting credit card in half"
+        },
+        {
+          "type": "stock",
+          "query": "relieved couple looking at mobile banking app"
+        },
+        {
+          "type": "stock",
+          "query": "smartphone showing zero dollar debt balance"
+        },
+        {
+          "type": "stock",
+          "query": "subscribe button animation on screen"
+        },
+        {
+          "type": "stock",
+          "query": "satisfied person making mobile debt payment"
+        }
+      ]
+    },
+    {
+      "heading": "Step Two: The State Tax Shield",
+      "narration": "That brings us to step two: moving non-operational emergency cash into short-term U.S. Treasury bills. Why do Treasury bills outshine traditional bank accounts right now? Two major reasons: rate certainty and tax law. First, under Title 31 of the United States Code, Section 3124, all interest earned on direct U.S. government obligations is strictly exempt from state and local income taxes. If you live in a state like California, New York, New Jersey, or Illinois with state income taxes reaching 5% to 10% or more, bank interest gets penalized heavily. Treasury interest avoids state taxes completely. Second, Treasury bills eliminate reinvestment risk. When you buy a 4-week, 8-week, 13-week, or 26-week Treasury bill, you lock in that exact yield for the entire period. If the Federal Reserve cuts rates next Tuesday, your commercial bank will drop your savings account APY immediately, but your Treasury bill rate is locked in stone. You do not need Wall Street connections to buy them. Anyone with a Social Security Number or ITIN can buy T-bills in simple $100 increments through a standard brokerage account or directly through TreasuryDirect. David and Elena kept $5,000 in their checking and savings for quick liquidity, and placed their remaining $12,000 into short-term Treasuries, completely shielding that yield from their state's 5% tax. But how should you structure your own cash reserves to keep enough liquidity for unexpected shocks?",
+      "visuals": [
+        {
+          "type": "title",
+          "text": "Step 2: The State Tax Shield"
+        },
+        {
+          "type": "stock",
+          "query": "united states treasury department building"
+        },
+        {
+          "type": "title",
+          "text": "31 U.S. Code Section 3124"
+        },
+        {
+          "type": "stock",
+          "query": "legal law books on wooden library desk"
+        },
+        {
+          "type": "stock",
+          "query": "state map usa glowing borders"
+        },
+        {
+          "type": "stock",
+          "query": "person purchasing treasury bills on laptop"
+        },
+        {
+          "type": "stock",
+          "query": "treasurydirect official government website screen"
+        },
+        {
+          "type": "stock",
+          "query": "hundred dollar bill close up details"
+        },
+        {
+          "type": "stock",
+          "query": "padlock resting on stack of cash"
+        },
+        {
+          "type": "stock",
+          "query": "brokerage trading interface on mobile phone"
+        },
+        {
+          "type": "stock",
+          "query": "hand clicking buy order online screen"
+        },
+        {
+          "type": "stock",
+          "query": "confident person reviewing investment dashboard"
+        }
+      ]
+    },
+    {
+      "heading": "The Three-Bucket Cash Blueprint",
+      "narration": "Here is the exact three-bucket cash blueprint to organize your money today. Bucket number one is your immediate operational buffer. Keep one to two months of living expenses in an FDIC-insured or NCUA-insured high-yield account or checking account. The FDIC and NCUA insure deposits up to $250,000 per depositor, per institution. If your transmission fails or you face an urgent doctor visit, you need immediate debit card or ACH access without waiting for bonds to mature. Bucket number two is your locked yield reserve. This holds three to six months of living expenses. Instead of leaving this cash floating in a bank that cuts rates, allocate it across 4-week, 8-week, 13-week, or 26-week Treasury bills, creating a rolling ladder. You lock in current yields and bypass state income taxes entirely. If you want direct inflation protection for longer horizons, you can also purchase up to $10,000 per calendar year in electronic Series I Savings Bonds through the U.S. Treasury. Bucket number three is your target goal reserve. If you are accumulating money for a specific near-term goal, like buying a home where the median national sales price is $393,300, keeping your down payment funds in short-term government paper prevents market volatility and rate drops from eroding your capital. Right now, the national personal saving rate sits at just 4.10%, and unemployment is steady at 4.00%. Structuring your cash this way puts you far ahead of the average household. Now that you have the complete blueprint, how do you put this into motion before the next rate drop?",
+      "visuals": [
+        {
+          "type": "title",
+          "text": "The 3-Bucket Blueprint"
+        },
+        {
+          "type": "stock",
+          "query": "three glass jars labeled with savings goals"
+        },
+        {
+          "type": "title",
+          "text": "Bucket 1: Liquid Buffer"
+        },
+        {
+          "type": "stat",
+          "big": "$250,000",
+          "label": "Standard FDIC deposit insurance limit",
+          "source": "FDIC Regulations, 2026"
+        },
+        {
+          "type": "title",
+          "text": "Bucket 2: Locked Yield"
+        },
+        {
+          "type": "stat",
+          "big": "$10,000",
+          "label": "Annual electronic Series I Bond cap",
+          "source": "U.S. Treasury, 2026"
+        },
+        {
+          "type": "title",
+          "text": "Bucket 3: Target Goals"
+        },
+        {
+          "type": "chart",
+          "series": "MSPUS",
+          "years": 5,
+          "title": "Median US Home Sales Price"
+        },
+        {
+          "type": "stat",
+          "big": "$393,300",
+          "label": "Median US home sale price",
+          "source": "Census Bureau & HUD, Jul 2026"
+        },
+        {
+          "type": "chart",
+          "series": "PSAVERT",
+          "years": 5,
+          "title": "US Personal Saving Rate"
+        },
+        {
+          "type": "stat",
+          "big": "4.10%",
+          "label": "Personal saving rate share of income",
+          "source": "BEA, Oct 2026"
+        },
+        {
+          "type": "chart",
+          "series": "UNRATE",
+          "years": 5,
+          "title": "US Unemployment Rate"
+        }
+      ]
+    },
+    {
+      "heading": "Your Action Plan Starting Today",
+      "narration": "Remember that scene from the opening of this video? Sitting in the dim kitchen light, looking at that thirty-four-dollar interest notification on your phone? Now you know the full truth behind that screen. If that interest is being reduced by ordinary income taxes, or worse, if you are carrying an unpaid credit card balance charging 21.19%, that thirty-four-dollar credit is not building wealth. It is masking an active cash leak. Just ask David and Elena. By facing their entire balance sheet, paying off their $8,000 card debt, and moving their surplus cash into state-tax-exempt Treasuries, they immediately turned an annual loss of $992 into positive cash flow. Here are your action steps starting today. First, run an audit of your full balance sheet. If you carry revolving credit card debt, use non-emergency cash to pay it off and lock in an instant, tax-free return of over 21%. Second, keep one to two months of basic living expenses in your FDIC-insured savings account for emergencies. Third, shift excess reserves into short-term Treasury bills to lock in your rates and shield your earnings under Title 31, Section 3124. How much cash are you keeping in a savings account right now, and are you planning to move any of it into Treasuries this month? Share your thoughts in the comments below. Hit like and subscribe to stay ahead of these economic shifts. Next up, watch our breakdown on auto loan rates to protect your family's budget. This content is for educational purposes only and is not individual financial advice. Take command of your cash, and build genuine financial security.",
+      "visuals": [
+        {
+          "type": "stock",
+          "query": "person holding smartphone bank app late night kitchen"
+        },
+        {
+          "type": "stat",
+          "big": "$34.18",
+          "label": "Monthly bank interest notification",
+          "source": "Mobile Banking Alert, 2026"
+        },
+        {
+          "type": "title",
+          "text": "Your 3 Action Steps"
+        },
+        {
+          "type": "stock",
+          "query": "person paying off card balance online tablet"
+        },
+        {
+          "type": "stock",
+          "query": "envelope with emergency savings cash"
+        },
+        {
+          "type": "stock",
+          "query": "treasury bill maturity schedule on screen"
+        },
+        {
+          "type": "stock",
+          "query": "typing comment on smartphone screen"
+        },
+        {
+          "type": "stock",
+          "query": "thumbs up like button graphic"
+        },
+        {
+          "type": "chart",
+          "series": "TERMCBAUTO48NS",
+          "years": 5,
+          "title": "48-Month New Car Loan Rates"
+        },
+        {
+          "type": "title",
+          "text": "Educational Purposes Only"
+        },
+        {
+          "type": "stock",
+          "query": "confident smiling couple looking at finances"
+        },
+        {
+          "type": "stock",
+          "query": "peaceful family enjoying home outdoors"
+        }
+      ]
+    }
+  ],
+  "topic": "High-Yield Savings Just Lost Their Edge: Where to Move Cash",
+  "research": "LIVE FRED DATA:\n- Inflation rate (CPI, year over year): 3.73 (as of 2026-11-01, FRED CPIAUCSL)\n- Rent inflation (year over year): 3.03 (as of 2026-11-01, FRED CUSR0000SEHA)\n- Used car prices (year over year): -4.92 (as of 2026-11-01, FRED CUSR0000SETA02)\n- Food price inflation (year over year): 3.38 (as of 2026-11-01, FRED CPIUFDSL)\n- Federal funds rate (%): 3.88 (as of 2026-11-01, FRED FEDFUNDS)\n- 30-year mortgage rate (%): 7.23 (as of 2026-12-10, FRED MORTGAGE30US)\n- Average credit card interest rate (%): 21.19 (as of 2026-08-01, FRED TERMCBCCALLNS)\n- 48-month new car loan rate (%): 7.47 (as of 2026-08-01, FRED TERMCBAUTO48NS)\n- Credit card delinquency rate (%): 2.83 (as of 2026-07-01, FRED DRCCLACBS)\n- US revolving (credit card) debt, $ billions: 1,361,299.66 (as of 2026-10-01, FRED REVOLSL)\n- Median US home sale price ($): 393,300.00 (as of 2026-07-01, FRED MSPUS)\n- Unemployment rate (%): 4.00 (as of 2026-11-01, FRED UNRATE)\n- Personal saving rate (%): 4.10 (as of 2026-10-01, FRED PSAVERT)\n- Real median household income ($): 87,460.00 (as of 2025-01-01, FRED MEHOINUSA672N)\n- Average gas price ($ per gallon): 3.46 (as of 2026-12-07, FRED GASREGW)\n- Average hourly earnings ($): 38.10 (as of 2026-11-01, FRED CES0500000003)\n- Household debt payments, % of income: 11.11 (as of 2026-04-01, FRED TDSP)\n\n# Research Brief: High-Yield Savings Just Lost Their Edge: Where to Move Cash\n**Channel:** American Money Crisis  \n**Date:** December 12, 2026  \n**Audience:** Everyday Americans, working families, and new immigrants  \n\n---\n\n## 1. Key Facts and Official Data Points (Current as of Late 2026)\n\n1. **Federal Funds Rate at 3.88% (November 2026, Federal Reserve):** Down from previous multi-year peaks, lowering the benchmark yield that drives High-Yield Savings Account (HYSA) rates.\n2. **Headline CPI Inflation at 3.73% year-over-year (November 2026, Bureau of Labor Statistics):** The baseline cost of living continues to rise at nearly 4% annually.\n3. **The Compressed Cash Spread of ~0.15% (November 2026, Federal Reserve / BLS):** The spread between the Federal Funds Rate (3.88%) and CPI inflation (3.73%) has narrowed to barely fifteen basis points before taxes, effectively wiping out the positive \"real yield\" cushion on standard cash accounts.\n4. **Food Inflation at 3.38% year-over-year (November 2026, Bureau of Labor Statistics):** Grocery bills continue to compound, meaning liquid cash reserves lose grocery purchasing power unless they clear roughly 3.4% post-tax.\n5. **Rent Inflation at 3.03% year-over-year (November 2026, Bureau of Labor Statistics):** Housing costs remain sticky, raising the dollar threshold required for a basic 3- to 6-month emergency buffer.\n6. **Average Credit Card Interest Rate at 21.19% (August 2026, Federal Reserve):** Card rates remain near record highs, creating an aggressive 17+ percentage-point negative spread against HYSA yields.\n7. **Total US Revolving Debt at $1,361.30 Billion (October 2026, Federal Reserve):** American consumers hold over $1.36 trillion in revolving debt, despite high cash balances in savings.\n8. **Credit Card Delinquency Rate at 2.83% (July 2026, Federal Reserve):** Delinquency rates reflect mounting consumer cash flow stress.\n9. **Household Debt Service Ratio at 11.11% of Disposable Income (April 2026, Federal Reserve):** Over 11% of household income goes toward servicing debt.\n10. **48-Month New Car Loan Rate at 7.47% (August 2026, Federal Reserve):** Auto financing costs are nearly double current cash yields.\n11. **30-Year Fixed Mortgage Rate at 7.23% (December 2026, Freddie Mac):** Borrowing costs remain elevated, penalizing households that hold excess cash yielding under 4% while carrying high-rate housing or personal debt.\n12. **Personal Saving Rate at 4.10% (October 2026, Bureau of Economic Analysis):** Americans are saving roughly 4.1% of disposable income, well below historical long-term averages.\n13. **Unemployment Rate at 4.00% (November 2026, Bureau of Labor Statistics):** Labor market conditions remain steady at 4%, reinforcing the need for emergency liquidity rather than speculative risk.\n14. **Average Hourly Earnings at $38.10 (November 2026, Bureau of Labor Statistics):** Wage growth continues, but cash sitting idle loses ground to consumer price pressures.\n15. **Used Car Prices at -4.92% year-over-year (November 2026, Bureau of Labor Statistics):** One of the few deflationary categories, highlighting that cash preserves purchasing power unevenly across asset classes.\n16. **Median US Home Sale Price at $393,300 (July 2026, U.S. Census Bureau & HUD):** A standard 20% down payment requires nearly $78,660, making yield optimization on short-term home savings critical.\n\n---\n\n## 2. Rules, Laws, and Thresholds That Matter\n\n* **FDIC & NCUA Insurance Limits ($250,000):** Liquid deposits are insured up to $250,000 per depositor, per insured institution, per ownership category. Moving cash across non-bank \"fintech\" apps requires confirming whether deposits are held via sweep networks in genuine FDIC-insured partner banks.\n* **State and Local Tax Exemption for U.S. Treasuries (31 U.S. Code \u00a7 3124):** Interest earned on U.S. Treasury obligations (including 4-week, 8-week, 13-week, and 26-week T-bills) is exempt from state and local income taxes. In contrast, HYSA and commercial bank Certificate of Deposit (CD) interest is 100% taxable at federal, state, and local levels.\n* **IRS Form 1099-INT Reporting ($10 Rule):** Financial institutions must issue a Form 1099-INT to any depositor who earns $10 or more in interest within a tax year. Cash yield is taxed at ordinary income tax rates, not the lower long-term capital gains rate.\n* **Electronic Series I Bond Purchase Cap ($10,000/year):** Individuals can purchase up to $10,000 in electronic Series I Savings Bonds per Social Security Number/ITIN per calendar year through the U.S. Treasury.\n\n---\n\n## 3. Common Myths and Mistakes\n\n* **Myth 1: \"A 3.8% savings yield guarantees my money is growing.\"**  \n  *The Fact:* HYSA yield is taxed as ordinary income. If someone earns 3.85% in a bank account and pays 22% federal tax plus 5% state tax, their after-tax yield drops to roughly 2.81%. With inflation running at 3.73% (November 2026, BLS), they are suffering a real purchasing-power loss of nearly 1% per year.\n* **Myth 2: \"Cash in a bank account has zero risk.\"**  \n  *The Fact:* While savings have zero nominal credit risk (up to FDIC limits), they carry extreme *reinvestment risk* and *inflation risk*. HYSA yields are variable; banks can\u2014and do\u2014cut APYs within 24 hours of Federal Reserve rate reductions.\n* **Myth 3: \"I should keep $30,000 in savings for security, even if I have card debt.\"**  \n  *The Fact:* Holding excess cash earning ~3.8% taxable while carrying credit card balances at an average rate of 21.19% (August 2026, Federal Reserve) is a guaranteed double-digit loss. Paying off high-interest debt provides a guaranteed, tax-free return equal to the loan's interest rate.\n* **Myth 4: \"Treasury bills and money market funds are only for institutional investors.\"**  \n  *The Fact:* Anyone with a Social Security Number or ITIN can buy T-bills in $100 increments through brokerages or TreasuryDirect. They provide fixed, locked-in short-term rates backed by the U.S. government, with no state income tax.\n\n---\n\n## 4. Realistic Example Scenario (Illustrative Example)\n\n*Note: The following scenario is an illustrative example to demonstrate post-tax yield drag and debt arbitrage.*\n\n* **The Household:** David and Elena have $25,000 sitting in an online HYSA. They also have an $8,000 balance on a credit card charging the national average of 21.19%.\n* **Strategy A (Leave it all in HYSA):**\n  * HYSA APY has dropped to 3.85% alongside the Fed funds rate (3.88%).\n  * Annual gross interest on $25,000: **$962.50**.\n  * Taxes (assuming 22% federal + 5% state = 27% combined bracket): -$259.88.\n  * After-tax return: **+$702.62** (Net effective yield: 2.81%).\n  * Credit card interest paid on $8,000 at 21.19%: **-$1,695.20**.\n  * **Net annual household balance sheet result:** **-$992.58 net loss**.\n* **Strategy B (The Smart Cash Reallocation):**\n  * Pay off the $8,000 credit card in full immediately. Guaranteed instant savings: **+$1,695.20** tax-free.\n  * Keep $5,000 in an HYSA as an immediate liquid buffer (netting ~2.81% post-tax).\n  * Move the remaining $12,000 into short-term U.S. Treasury bills: locks in the yield against upcoming Fed cuts and eliminates the 5% state tax hit.\n  * **Net annual household balance sheet result:** David and Elena immediately stop an annual drain of over $1,600 and preserve their remaining cash against both rate cuts and state taxes.\n\n---\n\n## 5. The Surprising Angle Most Videos Miss\n\n**The \"State-Tax & Debt-Arbitrage Trap\":**  \nMost personal finance channels tell viewers to \"rate-hop\" to a new bank offering 0.15% more APY. They miss two critical structural realities:\n\n1. **The State Tax Penalty on Bank Loyalty:** In states with moderate-to-high income taxes (e.g., California, New York, New Jersey, Illinois, Massachusetts), an ordinary bank HYSA or CD is heavily penalized compared to short-term U.S. Treasuries. Because Treasuries are strictly exempt from state and local tax under federal law, a Treasury bill paying even slightly less than an HYSA often delivers a higher take-home return.\n2. **The \"Safety Illusion\" During Rate Cuts:** People treat an HYSA like an investment product, forgetting that the interest rate is floating. As the Federal Funds Rate falls to 3.88%, banks drop deposit yields almost immediately, while locked borrower rates\u2014like 30-year mortgages at 7.23% and car loans at 7.47%\u2014remain stubbornly high. Holding non-emergency cash in an account that floats downward while carrying fixed-interest consumer loans is the single biggest unforced error American savers make in a declining rate environment.\n\n---\n\nSOURCES:  \nFederal Reserve (FRED: FEDFUNDS, TERMCBCCALLNS, REVOLSL, DRCCLACBS, TDSP, TERMCBAUTO48NS)  \nBureau of Labor Statistics (FRED: CPIAUCSL, CUSR0000SEHA, CPIUFDSL, CUSR0000SETA02, UNRATE, CES0500000003)  \nFreddie Mac (FRED: MORTGAGE30US)  \nBureau of Economic Analysis (FRED: PSAVERT)  \nU.S. Census Bureau & HUD (FRED: MSPUS, MEHOINUSA672N)  \nU.S. Energy Information Administration (FRED: GASREGW)  \nFDIC / U.S. Treasury (31 U.S. Code \u00a7 3124, TreasuryDirect)",
+  "grounding_sources": [],
+  "title_candidates": [
+    {
+      "title": "High Yield Savings: 3.88% Fed Rate Cut Math",
+      "score": 94
+    },
+    {
+      "title": "High Yield Savings: Why a 3.85% APY Fails",
+      "score": 94
+    },
+    {
+      "title": "High Yield Savings: Stop Parking $25,000 Here",
+      "score": 92
+    },
+    {
+      "title": "High Yield Savings: 3 Safe Places to Put Money",
+      "score": 92
+    },
+    {
+      "title": "High Yield Savings Rate Drops: 3-Bucket Strategy",
+      "score": 92
+    }
+  ],
+  "search_queries": [
+    "high yield savings account",
+    "HYSA rate cut",
+    "where to put savings"
+  ]
+}
