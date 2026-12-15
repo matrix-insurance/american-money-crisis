@@ -1,0 +1,1114 @@
+{
+  "title": "Intuit Free File lawsuit: IRS rules change for 2024",
+  "thumbnail_text": "THEY GOT CAUGHT",
+  "thumbnail_query": "worried man looking at laptop bills",
+  "thumbnail": {
+    "lines": [
+      {
+        "text": "TURBOTAX"
+      },
+      {
+        "text": "EXPOSED",
+        "box": "gold"
+      },
+      {
+        "text": "SCAM TRICK"
+      }
+    ],
+    "badge": "BUSTED",
+    "arrow": "down",
+    "accent": "gold",
+    "photo": "shocked man looking at computer screen"
+  },
+  "description": "Here is what the Intuit Free File lawsuit revealed about why free tax filing is not free for millions of filers.\nWe break down the 2024 FTC ruling, paywall tactics, and how IRS Direct File compares to private tax software.\n\nState attorneys general and the FTC caught TurboTax tricking millions of Americans into paying for returns that should have been free. Here is how their dark patterns worked, how much filers lost, and how you can file your taxes for zero dollars right now.",
+  "tags": [
+    "intuit free file lawsuit",
+    "why is turbotax charging me",
+    "turbotax hidden fees",
+    "ftc intuit ruling 2024",
+    "irs direct file vs turbotax",
+    "free file alliance",
+    "turbotax 141 million settlement",
+    "how to file taxes for free",
+    "irs free file program",
+    "intuit deceptive advertising",
+    "turbotax deluxe upgrade fee",
+    "irs direct file pilot"
+  ],
+  "comment_question": "Have you ever received one of those thirty-dollar restitution checks, or have you been hit by surprise fees at checkout?",
+  "sources": [
+    "Federal Trade Commission (FTC) - Docket No. 9408 Opinion and Final Order on Intuit Inc. (2024)",
+    "New York State Office of the Attorney General - Multistate AG Settlement with Intuit (2022)",
+    "Internal Revenue Service (IRS) - IRS Direct File Pilot Outcomes and Free File Guidelines",
+    "ProPublica - Investigation into TurboTax Free File Search Engine Code Suppression (2019)",
+    "Federal Reserve Bank of St. Louis (FRED) - Consumer Credit, Interest Rates, and Income Data"
+  ],
+  "sections": [
+    {
+      "heading": "The Late Night Paywall Trap",
+      "narration": "It is 11:42 PM on a Sunday in early April. The only light in your kitchen is the glare of your laptop. Crumpled receipts, an empty coffee mug, and a Form W-2 sit scattered next to your keyboard. You just spent sixty-two minutes typing in your wages, checking deduction boxes, and double-checking your Social Security number. The green number on screen shows a seven-hundred-dollar refund waiting. You take a breath, click continue, and get ready to celebrate. But then, a red warning banner slams across the screen. It tells you your simple return is no longer simple. To submit the return you just built, you must hand over eighty-nine dollars right now.\n\nHold on to that kitchen table, because we are coming back to what happened next.\n\nThat late-night paywall was not an accident. It was not a glitch. It was a calculated trap designed to hold your refund hostage at the exact moment you were too tired to walk away. State attorneys general caught TurboTax parent company Intuit, forcing a 141 million dollar restitution settlement for tricking millions of filers. The FTC ruled they violated federal law. But the reality is far worse than misleading ads.\n\nWe are uncovering the hidden search code used to bury free options, the sunk-cost trap draining your energy, the refund deduction fee hitting cash-strapped families, and the official public tool you can use right now for zero dollars. Let's get into it.",
+      "visuals": [
+        {
+          "type": "title",
+          "text": "The TurboTax Trap"
+        },
+        {
+          "type": "stock",
+          "query": "exhausted man typing laptop dark room late night"
+        },
+        {
+          "type": "stock",
+          "query": "tax form W2 paperwork receipts desk"
+        },
+        {
+          "type": "stock",
+          "query": "computer screen error paywall popup"
+        },
+        {
+          "type": "stat",
+          "big": "$141M",
+          "label": "Restitution settlement paid by Intuit in 2022",
+          "source": "State Attorneys General, 2022"
+        },
+        {
+          "type": "stock",
+          "query": "frustrated taxpayer rubbing forehead desk"
+        },
+        {
+          "type": "stock",
+          "query": "computer programming code screen"
+        },
+        {
+          "type": "stock",
+          "query": "hand clicking submit on tax software"
+        }
+      ],
+      "audio": "/home/runner/work/american-money-crisis/american-money-crisis/work/turbotax-got-caught-how-americans-were-tricked-on-taxes/voice/s00.wav",
+      "start": 0.0,
+      "duration": 87.921667,
+      "beats": [
+        {
+          "type": "title",
+          "text": "The TurboTax Trap",
+          "dur": 2.6333333333333333
+        },
+        {
+          "type": "stock",
+          "query": "exhausted man typing laptop dark room late night",
+          "dur": 4.8
+        },
+        {
+          "type": "stock",
+          "query": "tax form W2 paperwork receipts desk",
+          "dur": 4.8
+        },
+        {
+          "type": "stock",
+          "query": "computer screen error paywall popup",
+          "dur": 4.8
+        },
+        {
+          "type": "stat",
+          "big": "$141M",
+          "label": "Restitution settlement paid by Intuit in 2022",
+          "source": "State Attorneys General, 2022",
+          "dur": 3.8333333333333335
+        },
+        {
+          "type": "stock",
+          "query": "frustrated taxpayer rubbing forehead desk",
+          "dur": 4.8
+        },
+        {
+          "type": "stock",
+          "query": "computer programming code screen",
+          "dur": 4.8
+        },
+        {
+          "type": "stock",
+          "query": "hand clicking submit on tax software",
+          "dur": 4.8
+        },
+        {
+          "type": "stock",
+          "query": "exhausted man typing laptop dark room late night",
+          "dur": 4.8
+        },
+        {
+          "type": "stock",
+          "query": "tax form W2 paperwork receipts desk",
+          "dur": 4.8
+        },
+        {
+          "type": "stock",
+          "query": "computer screen error paywall popup",
+          "dur": 4.8
+        },
+        {
+          "type": "stock",
+          "query": "frustrated taxpayer rubbing forehead desk",
+          "dur": 4.8
+        },
+        {
+          "type": "stock",
+          "query": "computer programming code screen",
+          "dur": 4.8
+        },
+        {
+          "type": "stock",
+          "query": "hand clicking submit on tax software",
+          "dur": 4.8
+        },
+        {
+          "type": "stock",
+          "query": "exhausted man typing laptop dark room late night",
+          "dur": 4.8
+        },
+        {
+          "type": "stock",
+          "query": "tax form W2 paperwork receipts desk",
+          "dur": 4.8
+        },
+        {
+          "type": "stock",
+          "query": "computer screen error paywall popup",
+          "dur": 4.8
+        },
+        {
+          "type": "stock",
+          "query": "frustrated taxpayer rubbing forehead desk",
+          "dur": 4.8
+        },
+        {
+          "type": "stock",
+          "query": "computer programming code screen",
+          "dur": 4.666666666666671
+        }
+      ]
+    },
+    {
+      "heading": "The 'Free, Free, Free' Deception",
+      "narration": "For years, television airwaves were flooded with commercials repeating a single word. Free, free, free. The ads promised that regular people could prepare and file their taxes without spending a dime. But was it actually free? Not for most people.\n\nIn January 2024, the Federal Trade Commission issued a unanimous Final Order against Intuit. The FTC found Intuit broke federal law through deceptive advertising. The truth was staggering. Roughly two-thirds of American tax filers were completely ineligible for that commercial free product.\n\nTo see how this hits working families, meet Marcus. Marcus is twenty-four years old and lives in Ohio. He makes thirty-two thousand dollars at a warehouse job, and another forty-two hundred dollars delivering food on weekends. He also paid four hundred and fifty dollars in student loan interest. When Marcus saw the ads, he believed them. He logged on expecting free filing. But TurboTax defined a simple return so narrowly that almost any everyday financial reality triggered a mandatory paid upgrade.\n\nHow did a private corporation pull this off for decades without federal competition? The answer begins with a secret deal made with the government itself.",
+      "visuals": [
+        {
+          "type": "title",
+          "text": "The 'Free' Illusion"
+        },
+        {
+          "type": "stock",
+          "query": "commercial television screen living room"
+        },
+        {
+          "type": "stat",
+          "big": "67%",
+          "label": "Of filers ineligible for TurboTax free ads",
+          "source": "FTC Ruling, Jan 2024"
+        },
+        {
+          "type": "stock",
+          "query": "federal trade commission headquarters washington dc"
+        },
+        {
+          "type": "stock",
+          "query": "young delivery driver car city"
+        },
+        {
+          "type": "stock",
+          "query": "warehouse worker boxes clipboard"
+        },
+        {
+          "type": "stock",
+          "query": "student loan statement bill desk"
+        },
+        {
+          "type": "stock",
+          "query": "laptop screen pricing upgrade plans"
+        }
+      ],
+      "audio": "/home/runner/work/american-money-crisis/american-money-crisis/work/turbotax-got-caught-how-americans-were-tricked-on-taxes/voice/s01.wav",
+      "start": 87.921667,
+      "duration": 73.681667,
+      "beats": [
+        {
+          "type": "title",
+          "text": "The 'Free' Illusion",
+          "dur": 2.6333333333333333
+        },
+        {
+          "type": "stock",
+          "query": "commercial television screen living room",
+          "dur": 4.8
+        },
+        {
+          "type": "stat",
+          "big": "67%",
+          "label": "Of filers ineligible for TurboTax free ads",
+          "source": "FTC Ruling, Jan 2024",
+          "dur": 3.8333333333333335
+        },
+        {
+          "type": "stock",
+          "query": "federal trade commission headquarters washington dc",
+          "dur": 4.8
+        },
+        {
+          "type": "stock",
+          "query": "young delivery driver car city",
+          "dur": 4.8
+        },
+        {
+          "type": "stock",
+          "query": "warehouse worker boxes clipboard",
+          "dur": 4.8
+        },
+        {
+          "type": "stock",
+          "query": "student loan statement bill desk",
+          "dur": 4.8
+        },
+        {
+          "type": "stock",
+          "query": "laptop screen pricing upgrade plans",
+          "dur": 4.8
+        },
+        {
+          "type": "stock",
+          "query": "commercial television screen living room",
+          "dur": 4.8
+        },
+        {
+          "type": "stock",
+          "query": "federal trade commission headquarters washington dc",
+          "dur": 4.8
+        },
+        {
+          "type": "stock",
+          "query": "young delivery driver car city",
+          "dur": 4.8
+        },
+        {
+          "type": "stock",
+          "query": "warehouse worker boxes clipboard",
+          "dur": 4.8
+        },
+        {
+          "type": "stock",
+          "query": "student loan statement bill desk",
+          "dur": 4.8
+        },
+        {
+          "type": "stock",
+          "query": "laptop screen pricing upgrade plans",
+          "dur": 4.8
+        },
+        {
+          "type": "stock",
+          "query": "commercial television screen living room",
+          "dur": 4.8
+        },
+        {
+          "type": "stock",
+          "query": "federal trade commission headquarters washington dc",
+          "dur": 4.800000000000011
+        }
+      ]
+    },
+    {
+      "heading": "The Hidden Code That Buried Free File",
+      "narration": "Why didn't filers just use a free government portal? Because for twenty years, the government agreed not to build one. Back in 2002, commercial software companies formed the Free File Alliance with the IRS. The deal was simple. Private companies agreed to provide free filing to low- and moderate-income taxpayers. In exchange, the federal government agreed not to build a competing public system.\n\nUnder federal rules, anyone earning seventy-nine thousand dollars or less qualified. That covered roughly seventy percent of all taxpayers. Yet historically, less than four percent ever managed to use it.\n\nA major ProPublica investigation in April 2019 revealed why. Intuit deliberately added noindex and nofollow tags into the website code of its true government-partnered site, TurboTax Freedom Edition. That code told Google and search engines to ignore the genuine free page entirely. When people searched for free tax filing, Google was instructed to hide the real portal and steer users toward commercial paid products.\n\nIntuit withdrew from the IRS Free File Alliance in July 2021. But inside their commercial software, a far more aggressive psychological trap was already waiting.",
+      "visuals": [
+        {
+          "type": "title",
+          "text": "Hiding From Google"
+        },
+        {
+          "type": "stock",
+          "query": "internal revenue service headquarters building"
+        },
+        {
+          "type": "stat",
+          "big": "$79,000",
+          "label": "Income limit covering 70% of filers",
+          "source": "IRS Free File Guidelines"
+        },
+        {
+          "type": "stat",
+          "big": "< 4%",
+          "label": "Taxpayers who actually used Free File",
+          "source": "IRS Program Data"
+        },
+        {
+          "type": "stock",
+          "query": "propublica investigative journalism computer"
+        },
+        {
+          "type": "stock",
+          "query": "html meta tags code screen close up"
+        },
+        {
+          "type": "stock",
+          "query": "search engine search bar typing taxes"
+        },
+        {
+          "type": "stock",
+          "query": "corporate glass tower sunny day"
+        }
+      ],
+      "audio": "/home/runner/work/american-money-crisis/american-money-crisis/work/turbotax-got-caught-how-americans-were-tricked-on-taxes/voice/s02.wav",
+      "start": 161.60333400000002,
+      "duration": 71.031667,
+      "beats": [
+        {
+          "type": "title",
+          "text": "Hiding From Google",
+          "dur": 2.7666666666666666
+        },
+        {
+          "type": "stock",
+          "query": "internal revenue service headquarters building",
+          "dur": 5.033333333333333
+        },
+        {
+          "type": "stat",
+          "big": "$79,000",
+          "label": "Income limit covering 70% of filers",
+          "source": "IRS Free File Guidelines",
+          "dur": 4.0
+        },
+        {
+          "type": "stat",
+          "big": "< 4%",
+          "label": "Taxpayers who actually used Free File",
+          "source": "IRS Program Data",
+          "dur": 4.0
+        },
+        {
+          "type": "stock",
+          "query": "propublica investigative journalism computer",
+          "dur": 5.033333333333333
+        },
+        {
+          "type": "stock",
+          "query": "html meta tags code screen close up",
+          "dur": 5.033333333333333
+        },
+        {
+          "type": "stock",
+          "query": "search engine search bar typing taxes",
+          "dur": 5.033333333333333
+        },
+        {
+          "type": "stock",
+          "query": "corporate glass tower sunny day",
+          "dur": 5.033333333333333
+        },
+        {
+          "type": "stock",
+          "query": "internal revenue service headquarters building",
+          "dur": 5.033333333333333
+        },
+        {
+          "type": "stock",
+          "query": "propublica investigative journalism computer",
+          "dur": 5.033333333333333
+        },
+        {
+          "type": "stock",
+          "query": "html meta tags code screen close up",
+          "dur": 5.033333333333333
+        },
+        {
+          "type": "stock",
+          "query": "search engine search bar typing taxes",
+          "dur": 5.033333333333333
+        },
+        {
+          "type": "stock",
+          "query": "corporate glass tower sunny day",
+          "dur": 5.033333333333333
+        },
+        {
+          "type": "stock",
+          "query": "internal revenue service headquarters building",
+          "dur": 5.033333333333333
+        },
+        {
+          "type": "stock",
+          "query": "propublica investigative journalism computer",
+          "dur": 4.900000000000006
+        }
+      ]
+    },
+    {
+      "heading": "The Sunk Cost Hostage Design",
+      "narration": "Once you enter that commercial funnel, the trap snaps shut. Designers call it hostage design. Marcus types in his personal info and his warehouse W-2. Everything looks smooth and free.\n\nThen Marcus enters Form 1098-E to deduct his four hundred and fifty dollars in student loan interest. A pop-up stops him. It demands a sixty-nine dollar upgrade to TurboTax Deluxe. Next, he enters his delivery gig income on Form 1099-NEC. The system demands another forty dollars for business schedules. Then comes his Ohio state return for forty-five dollars.\n\nCould Marcus walk away? In theory, yes. But Marcus just spent fifty minutes digging up paperwork and entering details. Behavioral economists call this the sunk cost fallacy. Intuit knows that after an hour of mental labor, fatigue sets in. You pay the fee not because it is fair, but because starting over feels unbearable.\n\nIf you want to protect your paycheck from traps like this, hit subscribe. Spotting corporate extraction before it hits your wallet is what we do here every week. But for Marcus, the checkout screen had one final surprise.",
+      "visuals": [
+        {
+          "type": "title",
+          "text": "The Sunk Cost Trap"
+        },
+        {
+          "type": "stock",
+          "query": "young man filling out online forms laptop"
+        },
+        {
+          "type": "stock",
+          "query": "pop up upgrade notification screen"
+        },
+        {
+          "type": "stat",
+          "big": "+$69",
+          "label": "Deluxe upgrade fee for student loan deduction",
+          "source": "Pricing Analysis"
+        },
+        {
+          "type": "stat",
+          "big": "+$40",
+          "label": "Schedule upgrade fee for gig delivery income",
+          "source": "Pricing Analysis"
+        },
+        {
+          "type": "stock",
+          "query": "exhausted worker rubbing eyes desk"
+        },
+        {
+          "type": "stock",
+          "query": "wall clock timelapse passing time"
+        },
+        {
+          "type": "stock",
+          "query": "subscribe button animation youtube interface"
+        }
+      ],
+      "audio": "/home/runner/work/american-money-crisis/american-money-crisis/work/turbotax-got-caught-how-americans-were-tricked-on-taxes/voice/s03.wav",
+      "start": 232.63500100000002,
+      "duration": 65.301667,
+      "beats": [
+        {
+          "type": "title",
+          "text": "The Sunk Cost Trap",
+          "dur": 2.7333333333333334
+        },
+        {
+          "type": "stock",
+          "query": "young man filling out online forms laptop",
+          "dur": 4.966666666666667
+        },
+        {
+          "type": "stock",
+          "query": "pop up upgrade notification screen",
+          "dur": 4.966666666666667
+        },
+        {
+          "type": "stat",
+          "big": "+$69",
+          "label": "Deluxe upgrade fee for student loan deduction",
+          "source": "Pricing Analysis",
+          "dur": 3.966666666666667
+        },
+        {
+          "type": "stat",
+          "big": "+$40",
+          "label": "Schedule upgrade fee for gig delivery income",
+          "source": "Pricing Analysis",
+          "dur": 3.966666666666667
+        },
+        {
+          "type": "stock",
+          "query": "exhausted worker rubbing eyes desk",
+          "dur": 4.966666666666667
+        },
+        {
+          "type": "stock",
+          "query": "wall clock timelapse passing time",
+          "dur": 4.966666666666667
+        },
+        {
+          "type": "stock",
+          "query": "subscribe button animation youtube interface",
+          "dur": 4.966666666666667
+        },
+        {
+          "type": "stock",
+          "query": "young man filling out online forms laptop",
+          "dur": 4.966666666666667
+        },
+        {
+          "type": "stock",
+          "query": "pop up upgrade notification screen",
+          "dur": 4.966666666666667
+        },
+        {
+          "type": "stock",
+          "query": "exhausted worker rubbing eyes desk",
+          "dur": 4.966666666666667
+        },
+        {
+          "type": "stock",
+          "query": "wall clock timelapse passing time",
+          "dur": 4.966666666666667
+        },
+        {
+          "type": "stock",
+          "query": "subscribe button animation youtube interface",
+          "dur": 4.966666666666667
+        },
+        {
+          "type": "stock",
+          "query": "young man filling out online forms laptop",
+          "dur": 4.9666666666666615
+        }
+      ]
+    },
+    {
+      "heading": "The Refund Deduction Racket",
+      "narration": "Marcus reaches checkout with a tax prep bill of one hundred and fifty-four dollars. Marcus does not have one hundred and fifty-four dollars sitting idle.\n\nHe is not alone. The US personal saving rate sits at just 4.10 percent. Total revolving credit card debt stands at 1,361.3 billion dollars, with credit card interest rates averaging 21.19 percent and delinquency rates reaching 2.83 percent. Everyday filers are strapped for cash.\n\nSeeing Marcus hesitate, the software offers a suggestion. Pay with your federal refund. It sounds painless. But buried inside is an intermediary partner bank charging a forty-dollar refund processing fee just to deduct the software cost.\n\nMarcus expected a seven hundred and twenty dollar refund. Instead, the software took sixty-nine dollars for Deluxe, forty dollars for freelance schedules, forty-five dollars for state filing, and forty dollars for the refund deduction fee. That totals one hundred and ninety-four dollars in fees. Marcus received five hundred and twenty-six dollars. He lost 26.9 percent of his tax refund to software charges.\n\nWhen law enforcement stepped in, did everyday Americans get their money back?",
+      "visuals": [
+        {
+          "type": "title",
+          "text": "The Refund Racket"
+        },
+        {
+          "type": "chart",
+          "series": "PSAVERT",
+          "years": 10,
+          "title": "U.S. Personal Saving Rate (%)"
+        },
+        {
+          "type": "chart",
+          "series": "REVOLSL",
+          "years": 10,
+          "title": "Total U.S. Revolving Credit Card Debt ($B)"
+        },
+        {
+          "type": "chart",
+          "series": "TERMCBCCALLNS",
+          "years": 10,
+          "title": "Commercial Bank Credit Card Interest Rate (%)"
+        },
+        {
+          "type": "chart",
+          "series": "DRCCLACBS",
+          "years": 10,
+          "title": "Credit Card Delinquency Rate (%)"
+        },
+        {
+          "type": "stat",
+          "big": "$194",
+          "label": "Total fees extracted from Marcus's refund",
+          "source": "Case Study Math"
+        },
+        {
+          "type": "stat",
+          "big": "26.9%",
+          "label": "Share of refund lost to software fees",
+          "source": "Case Study Math"
+        },
+        {
+          "type": "stock",
+          "query": "disappointed man looking at low bank balance on phone"
+        }
+      ],
+      "audio": "/home/runner/work/american-money-crisis/american-money-crisis/work/turbotax-got-caught-how-americans-were-tricked-on-taxes/voice/s04.wav",
+      "start": 297.936668,
+      "duration": 67.551667,
+      "beats": [
+        {
+          "type": "title",
+          "text": "The Refund Racket",
+          "dur": 2.2333333333333334
+        },
+        {
+          "type": "chart",
+          "series": "PSAVERT",
+          "years": 10,
+          "title": "U.S. Personal Saving Rate (%)",
+          "dur": 6.533333333333333
+        },
+        {
+          "type": "chart",
+          "series": "REVOLSL",
+          "years": 10,
+          "title": "Total U.S. Revolving Credit Card Debt ($B)",
+          "dur": 6.533333333333333
+        },
+        {
+          "type": "chart",
+          "series": "TERMCBCCALLNS",
+          "years": 10,
+          "title": "Commercial Bank Credit Card Interest Rate (%)",
+          "dur": 6.533333333333333
+        },
+        {
+          "type": "chart",
+          "series": "DRCCLACBS",
+          "years": 10,
+          "title": "Credit Card Delinquency Rate (%)",
+          "dur": 6.533333333333333
+        },
+        {
+          "type": "stat",
+          "big": "$194",
+          "label": "Total fees extracted from Marcus's refund",
+          "source": "Case Study Math",
+          "dur": 3.2666666666666666
+        },
+        {
+          "type": "stat",
+          "big": "26.9%",
+          "label": "Share of refund lost to software fees",
+          "source": "Case Study Math",
+          "dur": 3.2666666666666666
+        },
+        {
+          "type": "stock",
+          "query": "disappointed man looking at low bank balance on phone",
+          "dur": 4.066666666666666
+        },
+        {
+          "type": "stock",
+          "query": "disappointed man looking at low bank balance on phone",
+          "dur": 4.066666666666666
+        },
+        {
+          "type": "stock",
+          "query": "disappointed man looking at low bank balance on phone",
+          "dur": 4.066666666666666
+        },
+        {
+          "type": "stock",
+          "query": "disappointed man looking at low bank balance on phone",
+          "dur": 4.066666666666666
+        },
+        {
+          "type": "stock",
+          "query": "disappointed man looking at low bank balance on phone",
+          "dur": 4.066666666666666
+        },
+        {
+          "type": "stock",
+          "query": "disappointed man looking at low bank balance on phone",
+          "dur": 4.066666666666666
+        },
+        {
+          "type": "stock",
+          "query": "disappointed man looking at low bank balance on phone",
+          "dur": 4.066666666666666
+        },
+        {
+          "type": "stock",
+          "query": "disappointed man looking at low bank balance on phone",
+          "dur": 4.199999999999996
+        }
+      ]
+    },
+    {
+      "heading": "The $141 Million Penalty vs Reality",
+      "narration": "In May 2022, attorneys general from all fifty states and Washington, D.C., finalized a 141 million dollar restitution settlement with Intuit. By May 2023, approximately 4.4 million consumers received direct restitution checks.\n\nA 141 million dollar settlement sounds huge. But look at the math. Those checks averaged roughly thirty dollars for each year a person was tricked into paying between 2016 and 2018. Thirty dollars back, after losing nearly two hundred dollars in fees. For a corporation making billions, that penalty is just a manageable cost of doing business.\n\nConsider the economic reality facing households today. Real median household income is eighty-seven thousand four hundred and sixty dollars. Average hourly earnings sit at thirty-eight dollars and ten cents, while inflation measures 3.73 percent. Taking two hundred dollars out of a working family's tax refund stings when everyday bills keep rising. A thirty-dollar check years later does not make them whole.\n\nCommercial tax companies claimed private software was the only answer. But in 2024, the public option they feared finally launched.",
+      "visuals": [
+        {
+          "type": "title",
+          "text": "The Settlement Math"
+        },
+        {
+          "type": "stock",
+          "query": "courtroom judge gavel legal decision"
+        },
+        {
+          "type": "stat",
+          "big": "4.4M",
+          "label": "Low-income Americans paid restitution",
+          "source": "Settlement Administrator, 2023"
+        },
+        {
+          "type": "stat",
+          "big": "~$30",
+          "label": "Average check per tricked tax year",
+          "source": "State AG Agreement, 2023"
+        },
+        {
+          "type": "chart",
+          "series": "MEHOINUSA672N",
+          "years": 10,
+          "title": "Real Median Household Income ($)"
+        },
+        {
+          "type": "chart",
+          "series": "CPIAUCSL",
+          "years": 10,
+          "title": "Consumer Price Index Inflation (YoY %)"
+        },
+        {
+          "type": "stock",
+          "query": "grocery store cart prices checkout register"
+        }
+      ],
+      "audio": "/home/runner/work/american-money-crisis/american-money-crisis/work/turbotax-got-caught-how-americans-were-tricked-on-taxes/voice/s05.wav",
+      "start": 365.488335,
+      "duration": 73.091667,
+      "beats": [
+        {
+          "type": "title",
+          "text": "The Settlement Math",
+          "dur": 2.466666666666667
+        },
+        {
+          "type": "stock",
+          "query": "courtroom judge gavel legal decision",
+          "dur": 4.466666666666667
+        },
+        {
+          "type": "stat",
+          "big": "4.4M",
+          "label": "Low-income Americans paid restitution",
+          "source": "Settlement Administrator, 2023",
+          "dur": 3.566666666666667
+        },
+        {
+          "type": "stat",
+          "big": "~$30",
+          "label": "Average check per tricked tax year",
+          "source": "State AG Agreement, 2023",
+          "dur": 3.566666666666667
+        },
+        {
+          "type": "chart",
+          "series": "MEHOINUSA672N",
+          "years": 10,
+          "title": "Real Median Household Income ($)",
+          "dur": 7.166666666666667
+        },
+        {
+          "type": "chart",
+          "series": "CPIAUCSL",
+          "years": 10,
+          "title": "Consumer Price Index Inflation (YoY %)",
+          "dur": 7.166666666666667
+        },
+        {
+          "type": "stock",
+          "query": "grocery store cart prices checkout register",
+          "dur": 4.466666666666667
+        },
+        {
+          "type": "stock",
+          "query": "courtroom judge gavel legal decision",
+          "dur": 4.466666666666667
+        },
+        {
+          "type": "stock",
+          "query": "grocery store cart prices checkout register",
+          "dur": 4.466666666666667
+        },
+        {
+          "type": "stock",
+          "query": "courtroom judge gavel legal decision",
+          "dur": 4.466666666666667
+        },
+        {
+          "type": "stock",
+          "query": "grocery store cart prices checkout register",
+          "dur": 4.466666666666667
+        },
+        {
+          "type": "stock",
+          "query": "courtroom judge gavel legal decision",
+          "dur": 4.466666666666667
+        },
+        {
+          "type": "stock",
+          "query": "grocery store cart prices checkout register",
+          "dur": 4.466666666666667
+        },
+        {
+          "type": "stock",
+          "query": "courtroom judge gavel legal decision",
+          "dur": 4.466666666666667
+        },
+        {
+          "type": "stock",
+          "query": "grocery store cart prices checkout register",
+          "dur": 4.466666666666667
+        },
+        {
+          "type": "stock",
+          "query": "courtroom judge gavel legal decision",
+          "dur": 4.499999999999986
+        }
+      ]
+    },
+    {
+      "heading": "The Public Option That Changes Everything",
+      "narration": "Under Section 10301 of the Inflation Reduction Act, Congress directed the IRS to build a direct, completely free electronic filing option. In early 2024, the government launched the official IRS Direct File pilot.\n\nIt covered more than one hundred and forty thousand taxpayers across twelve states. Filers found it fast, simple, and transparent. In that first season alone, Direct File saved taxpayers an estimated 5.6 million dollars in preparation fees. The Department of the Treasury has since made Direct File permanent, expanding it across the country. Meanwhile, the official Free File Alliance portal remains active on IRS.gov for anyone making seventy-nine thousand dollars or less.\n\nWhat if Marcus had used these tools? His warehouse W-2 would be free. His student loan deduction, free. His gig delivery income, free. His Ohio return, free. His prep bill would have been zero dollars, and his bank processing fee zero dollars. The entire seven hundred and twenty dollar refund would have stayed in his pocket.\n\nHow can you ensure you keep every dollar of your refund this season?",
+      "visuals": [
+        {
+          "type": "title",
+          "text": "IRS Direct File"
+        },
+        {
+          "type": "stock",
+          "query": "irs direct file portal interface laptop"
+        },
+        {
+          "type": "stat",
+          "big": "140,000+",
+          "label": "Filers in successful Direct File pilot",
+          "source": "U.S. Dept of Treasury, 2024"
+        },
+        {
+          "type": "stat",
+          "big": "$5.6M",
+          "label": "Tax prep fees saved in pilot season",
+          "source": "IRS Pilot Outcomes, 2024"
+        },
+        {
+          "type": "stat",
+          "big": "$0.00",
+          "label": "Total filing fee with Direct File",
+          "source": "IRS Official Guidelines"
+        },
+        {
+          "type": "stock",
+          "query": "relieved young man smiling at laptop"
+        },
+        {
+          "type": "stock",
+          "query": "bank deposit notification on smartphone screen"
+        }
+      ],
+      "audio": "/home/runner/work/american-money-crisis/american-money-crisis/work/turbotax-got-caught-how-americans-were-tricked-on-taxes/voice/s06.wav",
+      "start": 438.58000200000004,
+      "duration": 67.581667,
+      "beats": [
+        {
+          "type": "title",
+          "text": "IRS Direct File",
+          "dur": 2.6666666666666665
+        },
+        {
+          "type": "stock",
+          "query": "irs direct file portal interface laptop",
+          "dur": 4.833333333333333
+        },
+        {
+          "type": "stat",
+          "big": "140,000+",
+          "label": "Filers in successful Direct File pilot",
+          "source": "U.S. Dept of Treasury, 2024",
+          "dur": 3.8666666666666667
+        },
+        {
+          "type": "stat",
+          "big": "$5.6M",
+          "label": "Tax prep fees saved in pilot season",
+          "source": "IRS Pilot Outcomes, 2024",
+          "dur": 3.8666666666666667
+        },
+        {
+          "type": "stat",
+          "big": "$0.00",
+          "label": "Total filing fee with Direct File",
+          "source": "IRS Official Guidelines",
+          "dur": 3.8666666666666667
+        },
+        {
+          "type": "stock",
+          "query": "relieved young man smiling at laptop",
+          "dur": 4.833333333333333
+        },
+        {
+          "type": "stock",
+          "query": "bank deposit notification on smartphone screen",
+          "dur": 4.833333333333333
+        },
+        {
+          "type": "stock",
+          "query": "irs direct file portal interface laptop",
+          "dur": 4.833333333333333
+        },
+        {
+          "type": "stock",
+          "query": "relieved young man smiling at laptop",
+          "dur": 4.833333333333333
+        },
+        {
+          "type": "stock",
+          "query": "bank deposit notification on smartphone screen",
+          "dur": 4.833333333333333
+        },
+        {
+          "type": "stock",
+          "query": "irs direct file portal interface laptop",
+          "dur": 4.833333333333333
+        },
+        {
+          "type": "stock",
+          "query": "relieved young man smiling at laptop",
+          "dur": 4.833333333333333
+        },
+        {
+          "type": "stock",
+          "query": "bank deposit notification on smartphone screen",
+          "dur": 4.833333333333333
+        },
+        {
+          "type": "stock",
+          "query": "irs direct file portal interface laptop",
+          "dur": 4.833333333333333
+        },
+        {
+          "type": "stock",
+          "query": "relieved young man smiling at laptop",
+          "dur": 4.966666666666669
+        }
+      ]
+    },
+    {
+      "heading": "Taking Your Money Back",
+      "narration": "Think back to that kitchen table from our opening scene. It is 11:42 PM on Sunday night. Your coffee is cold and your eyes are tired. But this time, when you finish your return, no red banner blocks your screen. No paywall demands eighty-nine dollars to file forms you already completed. Your full refund lands straight in your account.\n\nHere is your tax season action checklist. First, never begin by clicking a commercial search engine ad. Start directly at IRS.gov. If your income is seventy-nine thousand dollars or less, use the IRS Free File tool for zero-fee filing. Second, check if your state is enrolled in IRS Direct File to file federal and state returns directly with the government for free. Third, never agree to pay filing fees out of your refund and avoid that forty-dollar bank charge entirely.\n\nThis video is for educational purposes, not tax or financial advice. Did you ever receive one of those thirty-dollar restitution checks, or have you been hit by surprise fees at checkout? Tell us your story in the comments. Hit like and subscribe so you never lose hard-earned cash to corporate tricks. Next, we are breaking down the hidden fees car dealerships tack onto your financing contract. See you there.",
+      "visuals": [
+        {
+          "type": "title",
+          "text": "Your Action Plan"
+        },
+        {
+          "type": "stock",
+          "query": "kitchen table laptop glowing night calm"
+        },
+        {
+          "type": "stock",
+          "query": "irs official website on computer screen"
+        },
+        {
+          "type": "stock",
+          "query": "checklist notepad pen checking off boxes"
+        },
+        {
+          "type": "stock",
+          "query": "united states map highlighting participating states"
+        },
+        {
+          "type": "stock",
+          "query": "person declining extra fee on payment terminal"
+        },
+        {
+          "type": "stock",
+          "query": "typing comment on smartphone screen"
+        },
+        {
+          "type": "stock",
+          "query": "car dealership financing contract paperwork"
+        }
+      ],
+      "audio": "/home/runner/work/american-money-crisis/american-money-crisis/work/turbotax-got-caught-how-americans-were-tricked-on-taxes/voice/s07.wav",
+      "start": 506.161669,
+      "duration": 69.311667,
+      "beats": [
+        {
+          "type": "title",
+          "text": "Your Action Plan",
+          "dur": 2.6333333333333333
+        },
+        {
+          "type": "stock",
+          "query": "kitchen table laptop glowing night calm",
+          "dur": 4.766666666666667
+        },
+        {
+          "type": "stock",
+          "query": "irs official website on computer screen",
+          "dur": 4.766666666666667
+        },
+        {
+          "type": "stock",
+          "query": "checklist notepad pen checking off boxes",
+          "dur": 4.766666666666667
+        },
+        {
+          "type": "stock",
+          "query": "united states map highlighting participating states",
+          "dur": 4.766666666666667
+        },
+        {
+          "type": "stock",
+          "query": "person declining extra fee on payment terminal",
+          "dur": 4.766666666666667
+        },
+        {
+          "type": "stock",
+          "query": "typing comment on smartphone screen",
+          "dur": 4.766666666666667
+        },
+        {
+          "type": "stock",
+          "query": "car dealership financing contract paperwork",
+          "dur": 4.766666666666667
+        },
+        {
+          "type": "stock",
+          "query": "kitchen table laptop glowing night calm",
+          "dur": 4.766666666666667
+        },
+        {
+          "type": "stock",
+          "query": "irs official website on computer screen",
+          "dur": 4.766666666666667
+        },
+        {
+          "type": "stock",
+          "query": "checklist notepad pen checking off boxes",
+          "dur": 4.766666666666667
+        },
+        {
+          "type": "stock",
+          "query": "united states map highlighting participating states",
+          "dur": 4.766666666666667
+        },
+        {
+          "type": "stock",
+          "query": "person declining extra fee on payment terminal",
+          "dur": 4.766666666666667
+        },
+        {
+          "type": "stock",
+          "query": "typing comment on smartphone screen",
+          "dur": 4.766666666666667
+        },
+        {
+          "type": "stock",
+          "query": "car dealership financing contract paperwork",
+          "dur": 4.700000000000003
+        }
+      ]
+    }
+  ],
+  "topic": "TurboTax Got Caught: How Americans Were Tricked on Taxes",
+  "grounding_sources": [],
+  "title_candidates": [
+    {
+      "title": "Intuit Free File lawsuit: IRS rules change for 2024",
+      "score": 110
+    },
+    {
+      "title": "Intuit Free File lawsuit: FTC order in 2024",
+      "score": 108
+    },
+    {
+      "title": "Intuit Free File lawsuit: the $141M FTC order",
+      "score": 108
+    },
+    {
+      "title": "Intuit Free File lawsuit: why $141M was paid",
+      "score": 108
+    },
+    {
+      "title": "Intuit Free File lawsuit and the 2024 FTC ruling",
+      "score": 108
+    }
+  ],
+  "search_queries": [
+    "intuit free file lawsuit",
+    "why is free tax filing not free",
+    "irs direct file vs tax software"
+  ]
+}

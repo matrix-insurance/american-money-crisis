@@ -1,6 +1,140 @@
-  viral: @CasuallyFinance -> 15 videos
-  viral: @economylivesmatter -> 15 videos
+Researching: TurboTax Got Caught: How Americans Were Tricked on Taxes
 Gemini models (in order): ['gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3.1-pro-preview-customtools', 'gemini-3.1-pro-preview']
-  [gemini] gemini-3.8-flash ok (402 chars)
-  viral: added ['TurboTax Got Caught: How Americans Were Tricked on Taxes', "They're Sacrificing Their Retirement for a $1,000 Car Note", 'First-Time Buyers Just Lost the Last Affordable US Cities', 'Your 401(k) Was Never Designed to Replace Your Pension', 'Free Checking Is Dying Across America: Your Bank Is Next', "Private Equity's Quiet Takeover of Your Family Doctor"]
-result: success | Mon Dec 14 01:41:59 UTC 2026
+  [gemini] fallback: gemini-3.8-flash: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. ",
+    "status": "RESOURCE_EXHAUSTED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.Help",
+        "links": [
+          {
+            "description": "Learn more about Gemini API quotas",
+            "url": "https://aistudio.google.com/docs/rate-limits"
+          }
+        ]
+      }
+    ]
+  }
+}
+
+  [gemini] fallback: gemini-3.7-flash: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. ",
+    "status": "RESOURCE_EXHAUSTED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.Help",
+        "links": [
+          {
+            "description": "Learn more about Gemini API quotas",
+            "url": "https://aistudio.google.com/docs/rate-limits"
+          }
+        ]
+      }
+    ]
+  }
+}
+
+  Google Search grounding not available on this key (free tier). Using model knowledge + live FRED data.
+  [gemini] fallback: gemini-3.8-flash: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  [gemini] gemini-3.7-flash ok (9914 chars)
+  [gemini] gemini-3.8-flash ok (1079 chars)
+  hook  57 [The Question] Did TurboTax trick you into paying? State attorneys general caught them, forcing a $141 million payout, but how much did they keep?
+  hook  55 [The Statistic] If you earned under $79,000, TurboTax got caught tricking everyday Americans into paying for free filing—how much did they take?
+  hook  47 [The Question] You probably paid TurboTax last year, but they just got caught tricking eligible Americans out of free filing—did you overpay too?
+Writing script
+  [gemini] fallback: gemini-3.8-flash: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  [gemini] gemini-3.7-flash ok (18612 chars)
+Review pass 1 (words=1507)
+  [gemini] gemini-3.8-flash ok (19955 chars)
+  [gemini] gemini-3.8-flash ok (1358 chars)
+  title 110 Intuit Free File lawsuit: IRS rules change for 2024  issues=['mobile']
+  title 108 Intuit Free File lawsuit: FTC order in 2024  issues=['mobile']
+  title 108 Intuit Free File lawsuit: the $141M FTC order  issues=['mobile']
+Final words: 1520 sections: 8
+  voice s0: gemini gemini-3.8-flash-tts (Algenib)
+  voice s0: 87.9s
+  voice s1: gemini gemini-3.8-flash-tts (Algenib)
+  voice s1: 73.7s
+  voice s2: gemini gemini-3.8-flash-tts (Algenib)
+  voice s2: 71.0s
+  voice s3: gemini gemini-3.8-flash-tts (Algenib)
+  voice s3: 65.3s
+  voice s4: gemini gemini-3.8-flash-tts (Algenib)
+  voice s4: 67.6s
+  voice s5: gemini gemini-3.8-flash-tts (Algenib)
+  voice s5: 73.1s
+  voice s6: gemini gemini-3.8-flash-tts (Algenib)
+  voice s6: 67.6s
+  voice s7: gemini gemini-3.8-flash-tts (Algenib)
+  voice s7: 69.3s
+  aligning captions (whisper)
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[note] WebGL runs on software rendering (ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftSh): 3D/CRT demos will be slow. macOS: LEMO_ANGLE=metal; Linux: needs GPU drivers. See core/README.md.
+[note] WebGL runs on software rendering (ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftSh): 3D/CRT demos will be slow. macOS: LEMO_ANGLE=metal; Linux: needs GPU drivers. See core/README.md.
+  visuals s0: 19 beats
+[note] WebGL runs on software rendering (ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftSh): 3D/CRT demos will be slow. macOS: LEMO_ANGLE=metal; Linux: needs GPU drivers. See core/README.md.
+[note] WebGL runs on software rendering (ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftSh): 3D/CRT demos will be slow. macOS: LEMO_ANGLE=metal; Linux: needs GPU drivers. See core/README.md.
+  visuals s1: 16 beats
+[note] WebGL runs on software rendering (ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftSh): 3D/CRT demos will be slow. macOS: LEMO_ANGLE=metal; Linux: needs GPU drivers. See core/README.md.
+[note] WebGL runs on software rendering (ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftSh): 3D/CRT demos will be slow. macOS: LEMO_ANGLE=metal; Linux: needs GPU drivers. See core/README.md.
+[note] WebGL runs on software rendering (ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftSh): 3D/CRT demos will be slow. macOS: LEMO_ANGLE=metal; Linux: needs GPU drivers. See core/README.md.
+  visuals s2: 15 beats
+[note] WebGL runs on software rendering (ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftSh): 3D/CRT demos will be slow. macOS: LEMO_ANGLE=metal; Linux: needs GPU drivers. See core/README.md.
+[note] WebGL runs on software rendering (ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftSh): 3D/CRT demos will be slow. macOS: LEMO_ANGLE=metal; Linux: needs GPU drivers. See core/README.md.
+[note] WebGL runs on software rendering (ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftSh): 3D/CRT demos will be slow. macOS: LEMO_ANGLE=metal; Linux: needs GPU drivers. See core/README.md.
+  visuals s3: 14 beats
+[note] WebGL runs on software rendering (ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftSh): 3D/CRT demos will be slow. macOS: LEMO_ANGLE=metal; Linux: needs GPU drivers. See core/README.md.
+[note] WebGL runs on software rendering (ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftSh): 3D/CRT demos will be slow. macOS: LEMO_ANGLE=metal; Linux: needs GPU drivers. See core/README.md.
+[note] WebGL runs on software rendering (ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftSh): 3D/CRT demos will be slow. macOS: LEMO_ANGLE=metal; Linux: needs GPU drivers. See core/README.md.
+[note] WebGL runs on software rendering (ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftSh): 3D/CRT demos will be slow. macOS: LEMO_ANGLE=metal; Linux: needs GPU drivers. See core/README.md.
+[note] WebGL runs on software rendering (ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftSh): 3D/CRT demos will be slow. macOS: LEMO_ANGLE=metal; Linux: needs GPU drivers. See core/README.md.
+[note] WebGL runs on software rendering (ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftSh): 3D/CRT demos will be slow. macOS: LEMO_ANGLE=metal; Linux: needs GPU drivers. See core/README.md.
+[note] WebGL runs on software rendering (ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftSh): 3D/CRT demos will be slow. macOS: LEMO_ANGLE=metal; Linux: needs GPU drivers. See core/README.md.
+  visuals s4: 15 beats
+[note] WebGL runs on software rendering (ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftSh): 3D/CRT demos will be slow. macOS: LEMO_ANGLE=metal; Linux: needs GPU drivers. See core/README.md.
+[note] WebGL runs on software rendering (ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftSh): 3D/CRT demos will be slow. macOS: LEMO_ANGLE=metal; Linux: needs GPU drivers. See core/README.md.
+[note] WebGL runs on software rendering (ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftSh): 3D/CRT demos will be slow. macOS: LEMO_ANGLE=metal; Linux: needs GPU drivers. See core/README.md.
+[note] WebGL runs on software rendering (ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftSh): 3D/CRT demos will be slow. macOS: LEMO_ANGLE=metal; Linux: needs GPU drivers. See core/README.md.
+[note] WebGL runs on software rendering (ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftSh): 3D/CRT demos will be slow. macOS: LEMO_ANGLE=metal; Linux: needs GPU drivers. See core/README.md.
+  visuals s5: 16 beats
+[note] WebGL runs on software rendering (ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftSh): 3D/CRT demos will be slow. macOS: LEMO_ANGLE=metal; Linux: needs GPU drivers. See core/README.md.
+[note] WebGL runs on software rendering (ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftSh): 3D/CRT demos will be slow. macOS: LEMO_ANGLE=metal; Linux: needs GPU drivers. See core/README.md.
+[note] WebGL runs on software rendering (ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftSh): 3D/CRT demos will be slow. macOS: LEMO_ANGLE=metal; Linux: needs GPU drivers. See core/README.md.
+[note] WebGL runs on software rendering (ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftSh): 3D/CRT demos will be slow. macOS: LEMO_ANGLE=metal; Linux: needs GPU drivers. See core/README.md.
+  visuals s6: 15 beats
+[note] WebGL runs on software rendering (ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftSh): 3D/CRT demos will be slow. macOS: LEMO_ANGLE=metal; Linux: needs GPU drivers. See core/README.md.
+  visuals s7: 15 beats
+[0;93m2026-12-15 11:32:17.884390374 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+Downloading data from 'https://github.com/danielgatis/rembg/releases/download/v0.0.0/isnet-general-use.onnx' to file '/home/runner/.rembg/models/isnet-general-use/isnet-general-use.onnx'.
+  0%|                                               | 0.00/179M [00:00<?, ?B/s]  4%|█▋                                    | 7.82M/179M [00:00<00:02, 78.2MB/s] 11%|████▎                                  | 19.6M/179M [00:00<00:01, 102MB/s] 18%|██████▊                                | 31.4M/179M [00:00<00:01, 109MB/s] 24%|█████████▍                             | 43.2M/179M [00:00<00:01, 112MB/s] 31%|███████████▉                           | 54.8M/179M [00:00<00:01, 114MB/s] 37%|██████████████▍                        | 66.4M/179M [00:00<00:00, 114MB/s] 44%|█████████████████                      | 78.0M/179M [00:00<00:00, 115MB/s] 50%|███████████████████▌                   | 89.7M/179M [00:00<00:00, 116MB/s] 57%|██████████████████████▋                 | 101M/179M [00:00<00:00, 116MB/s] 63%|█████████████████████████▎              | 113M/179M [00:01<00:00, 116MB/s] 70%|███████████████████████████▉            | 125M/179M [00:01<00:00, 114MB/s] 76%|██████████████████████████████▍         | 136M/179M [00:01<00:00, 113MB/s] 83%|█████████████████████████████████       | 148M/179M [00:01<00:00, 114MB/s] 89%|███████████████████████████████████▊    | 160M/179M [00:01<00:00, 116MB/s] 96%|██████████████████████████████████████▍ | 172M/179M [00:01<00:00, 117MB/s]  0%|                                               | 0.00/179M [00:00<?, ?B/s]100%|████████████████████████████████████████| 179M/179M [00:00<00:00, 861GB/s]
+  [gemini] gemini-3.8-flash ok (471 chars)
+  short 88-123s hook=54 The FTC Busted TurboTax's Fake Free Ads
+  short 365-404s hook=64 Why Tax Restitution Checks Were an Insult
+  short0: 42.2s
+  short1: 45.2s
+Uploading media to Zernio
+Zernio post: 6b21272073388e86386e1bcb
+Uploading media to Zernio
+Zernio post: 6b21285d3da9ef470dd34103
+Uploading media to Zernio
+Zernio post: 6b212993f3f2d0ac0b8b9e61
+DONE Intuit Free File lawsuit: IRS rules change for 2024 None
+result: failure | Tue Dec 15 11:55:51 UTC 2026
