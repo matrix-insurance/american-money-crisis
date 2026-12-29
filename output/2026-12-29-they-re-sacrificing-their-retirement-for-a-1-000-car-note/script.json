@@ -1,0 +1,1495 @@
+{
+  "title": "Car payments destroying retirement: A $565K cost",
+  "thumbnail_text": "RETIREMENT OR TRUCK?",
+  "thumbnail_query": "worried driver looking at car payment bill",
+  "thumbnail": {
+    "lines": [
+      {
+        "text": "$1,000 NOTE"
+      },
+      {
+        "text": "LOST WEALTH",
+        "box": "gold"
+      },
+      {
+        "text": "FIX IT NOW"
+      }
+    ],
+    "badge": "ALERT",
+    "arrow": "down",
+    "accent": "gold",
+    "photo": "worried man inside car looking at phone"
+  },
+  "description": "Discover how car payments destroying retirement can quietly strip away more than $565,000 from your future nest egg.\nWe break down how car loans ruin your retirement and reveal the math behind an average monthly car payment.\n\nA $1,000 monthly car note has become common across America, but the real cost is what it drains from your future retirement. Discover the hidden math behind auto loans, the negative equity trap, and the exact steps to build genuine wealth.",
+  "tags": [
+    "car payments destroying retirement",
+    "how car loans ruin your retirement",
+    "average monthly car payment",
+    "car payment vs retirement",
+    "car loan compound interest",
+    "cost of car payments",
+    "how much car can i afford",
+    "car debt retirement",
+    "roth ira vs car payment",
+    "car loan interest rates 2024",
+    "auto loan debt trap",
+    "true cost of car ownership"
+  ],
+  "comment_question": "What is your monthly car payment right now, and what would your net worth look like in 20 years if you invested that note instead?",
+  "sources": [
+    "Federal Reserve Bank of St. Louis (FRED) - Auto loan rates, debt service, revolving credit, savings rate",
+    "U.S. Bureau of Labor Statistics - Consumer Price Index and used vehicle depreciation data",
+    "Consumer Financial Protection Bureau - Truth in Lending Act and auto financing disclosures"
+  ],
+  "sections": [
+    {
+      "heading": "The Golden Handcuffs on Wheels",
+      "narration": "You pull into your driveway on a cold Friday evening. Your brand-new SUV purrs silently. The heated seats wrap you in warm leather, and that fresh car scent fills the air. Then your phone buzzes on the dashboard. An automated bank text confirms your monthly auto payment just cleared: one thousand eighteen dollars. Right next to that notification, another text pops up from your retirement app showing zero dollars contributed again this month. Hold on to that picture, because we will return to it later. Here is the hidden truth nobody at the dealership will tell you. A four-figure car payment is not a sign of financial success. It is a wealth-destroying trap that is quietly gutting your retirement. How did we get here? How did middle-class families get lured into sacrificing half a million dollars of future wealth for a depreciating metal box? We are breaking down the macro trap driving four-figure notes, the exact compound interest math behind the loss, the hidden phantom trade-in scam dealers use, and the four-step blueprint to rescue your budget. Let's get into it.",
+      "visuals": [
+        {
+          "type": "stat",
+          "big": "7.47%",
+          "label": "48-month new auto loan rate",
+          "source": "Federal Reserve, 2026"
+        },
+        {
+          "type": "stock",
+          "query": "modern car driveway dusk"
+        },
+        {
+          "type": "stock",
+          "query": "luxury leather car interior"
+        },
+        {
+          "type": "stock",
+          "query": "smartphone bank notification"
+        },
+        {
+          "type": "stock",
+          "query": "stressed driver steering wheel"
+        },
+        {
+          "type": "stock",
+          "query": "empty retirement piggy bank"
+        },
+        {
+          "type": "title",
+          "text": "The Real Car Crisis"
+        },
+        {
+          "type": "stock",
+          "query": "suburban street houses cars"
+        },
+        {
+          "type": "stock",
+          "query": "car dealership showroom"
+        },
+        {
+          "type": "chart",
+          "series": "TERMCBAUTO48NS",
+          "years": 10,
+          "title": "48-Month Auto Loan Rates"
+        },
+        {
+          "type": "stock",
+          "query": "calculating budget spreadsheet"
+        },
+        {
+          "type": "stock",
+          "query": "person smiling confident finances"
+        }
+      ],
+      "audio": "/home/runner/work/american-money-crisis/american-money-crisis/work/they-re-sacrificing-their-retirement-for-a-1-000-car-note/voice/s00.wav",
+      "start": 0.0,
+      "duration": 72.532313,
+      "beats": [
+        {
+          "type": "stat",
+          "big": "7.47%",
+          "label": "48-month new auto loan rate",
+          "source": "Federal Reserve, 2026",
+          "dur": 3.6333333333333333
+        },
+        {
+          "type": "stock",
+          "query": "modern car driveway dusk",
+          "dur": 4.533333333333333
+        },
+        {
+          "type": "stock",
+          "query": "luxury leather car interior",
+          "dur": 4.533333333333333
+        },
+        {
+          "type": "stock",
+          "query": "smartphone bank notification",
+          "dur": 4.533333333333333
+        },
+        {
+          "type": "stock",
+          "query": "stressed driver steering wheel",
+          "dur": 4.533333333333333
+        },
+        {
+          "type": "stock",
+          "query": "empty retirement piggy bank",
+          "dur": 4.533333333333333
+        },
+        {
+          "type": "title",
+          "text": "The Real Car Crisis",
+          "dur": 2.5
+        },
+        {
+          "type": "stock",
+          "query": "suburban street houses cars",
+          "dur": 4.533333333333333
+        },
+        {
+          "type": "stock",
+          "query": "car dealership showroom",
+          "dur": 4.533333333333333
+        },
+        {
+          "type": "chart",
+          "series": "TERMCBAUTO48NS",
+          "years": 10,
+          "title": "48-Month Auto Loan Rates",
+          "dur": 7.266666666666667
+        },
+        {
+          "type": "stock",
+          "query": "calculating budget spreadsheet",
+          "dur": 4.533333333333333
+        },
+        {
+          "type": "stock",
+          "query": "person smiling confident finances",
+          "dur": 4.533333333333333
+        },
+        {
+          "type": "stock",
+          "query": "modern car driveway dusk",
+          "dur": 4.533333333333333
+        },
+        {
+          "type": "stock",
+          "query": "luxury leather car interior",
+          "dur": 4.533333333333333
+        },
+        {
+          "type": "stock",
+          "query": "smartphone bank notification",
+          "dur": 4.533333333333333
+        },
+        {
+          "type": "stock",
+          "query": "stressed driver steering wheel",
+          "dur": 4.733333333333334
+        }
+      ]
+    },
+    {
+      "heading": "The Perfect Storm Behind Four-Figure Notes",
+      "narration": "How did basic family cars end up with luxury price tags? Simple. Cheap credit disguised real costs for over a decade. But that era is officially over. The Federal Reserve has held the benchmark federal funds rate at 3.88%. That pushed the average 48-month new auto loan rate at commercial banks to 7.47%. Borrowing money is expensive again. Meanwhile, inflation keeps chewing away at household budgets. Overall inflation sits at 3.73%. Food price inflation is running at 3.38%. Rent inflation is up 3.03%. Every time you fill your gas tank, you pay an average of $3.32 per gallon. Paychecks simply cannot keep up. Real median household income in America stands at $87,460. Even with average hourly earnings at $38.10, working families are suffocating under debt obligations. Household debt service payments now swallow 11.07% of national disposable income. The unemployment rate holds at 4.00%, but cash reserves are completely drained. The personal saving rate has collapsed to just 4.20% of disposable income. Think about that. Less than half of historical saving levels. When living costs explode, families do not stop paying the car bill. They pause their retirement savings instead. But what does pausing your retirement actually cost a real household?",
+      "visuals": [
+        {
+          "type": "title",
+          "text": "The Four-Figure Note"
+        },
+        {
+          "type": "chart",
+          "series": "FEDFUNDS",
+          "years": 10,
+          "title": "Federal Funds Benchmark Rate"
+        },
+        {
+          "type": "stat",
+          "big": "3.88%",
+          "label": "Federal funds benchmark rate",
+          "source": "Federal Reserve, 2026"
+        },
+        {
+          "type": "stat",
+          "big": "7.47%",
+          "label": "Commercial bank new auto rate",
+          "source": "Federal Reserve, 2026"
+        },
+        {
+          "type": "chart",
+          "series": "CPIAUCSL",
+          "years": 10,
+          "title": "Consumer Price Index Inflation"
+        },
+        {
+          "type": "stat",
+          "big": "3.73%",
+          "label": "CPI Inflation rate YoY",
+          "source": "BLS, 2026"
+        },
+        {
+          "type": "chart",
+          "series": "CPIUFDSL",
+          "years": 10,
+          "title": "Food Price Inflation"
+        },
+        {
+          "type": "stat",
+          "big": "3.38%",
+          "label": "Food price inflation YoY",
+          "source": "BLS, 2026"
+        },
+        {
+          "type": "chart",
+          "series": "CUSR0000SEHA",
+          "years": 10,
+          "title": "Rent Inflation Rate"
+        },
+        {
+          "type": "stat",
+          "big": "3.03%",
+          "label": "Rent inflation YoY",
+          "source": "BLS, 2026"
+        },
+        {
+          "type": "chart",
+          "series": "GASREGW",
+          "years": 5,
+          "title": "Average Gas Price"
+        },
+        {
+          "type": "stat",
+          "big": "$3.32",
+          "label": "Average regular gas price per gallon",
+          "source": "EIA, 2026"
+        },
+        {
+          "type": "chart",
+          "series": "MEHOINUSA672N",
+          "years": 10,
+          "title": "Real Median Household Income"
+        },
+        {
+          "type": "stat",
+          "big": "$87,460",
+          "label": "Real median household income",
+          "source": "U.S. Census Bureau, 2025"
+        },
+        {
+          "type": "chart",
+          "series": "CES0500000003",
+          "years": 5,
+          "title": "Average Hourly Earnings"
+        },
+        {
+          "type": "stat",
+          "big": "$38.10",
+          "label": "Average hourly earnings",
+          "source": "BLS, 2026"
+        },
+        {
+          "type": "chart",
+          "series": "TDSP",
+          "years": 10,
+          "title": "Household Debt Service Payments"
+        },
+        {
+          "type": "stat",
+          "big": "11.07%",
+          "label": "Household debt service ratio",
+          "source": "Federal Reserve, 2026"
+        },
+        {
+          "type": "chart",
+          "series": "UNRATE",
+          "years": 10,
+          "title": "Unemployment Rate"
+        },
+        {
+          "type": "stat",
+          "big": "4.00%",
+          "label": "Unemployment rate",
+          "source": "BLS, 2026"
+        },
+        {
+          "type": "chart",
+          "series": "PSAVERT",
+          "years": 10,
+          "title": "Personal Saving Rate"
+        },
+        {
+          "type": "stat",
+          "big": "4.20%",
+          "label": "Personal saving rate of income",
+          "source": "BEA, 2026"
+        }
+      ],
+      "audio": "/home/runner/work/american-money-crisis/american-money-crisis/work/they-re-sacrificing-their-retirement-for-a-1-000-car-note/voice/s01.wav",
+      "start": 72.532313,
+      "duration": 89.669458,
+      "beats": [
+        {
+          "type": "title",
+          "text": "The Four-Figure Note",
+          "dur": 1.9333333333333333
+        },
+        {
+          "type": "chart",
+          "series": "FEDFUNDS",
+          "years": 10,
+          "title": "Federal Funds Benchmark Rate",
+          "dur": 5.666666666666667
+        },
+        {
+          "type": "stat",
+          "big": "3.88%",
+          "label": "Federal funds benchmark rate",
+          "source": "Federal Reserve, 2026",
+          "dur": 2.8333333333333335
+        },
+        {
+          "type": "stat",
+          "big": "7.47%",
+          "label": "Commercial bank new auto rate",
+          "source": "Federal Reserve, 2026",
+          "dur": 2.8333333333333335
+        },
+        {
+          "type": "chart",
+          "series": "CPIAUCSL",
+          "years": 10,
+          "title": "Consumer Price Index Inflation",
+          "dur": 5.666666666666667
+        },
+        {
+          "type": "stat",
+          "big": "3.73%",
+          "label": "CPI Inflation rate YoY",
+          "source": "BLS, 2026",
+          "dur": 2.8333333333333335
+        },
+        {
+          "type": "chart",
+          "series": "CPIUFDSL",
+          "years": 10,
+          "title": "Food Price Inflation",
+          "dur": 5.666666666666667
+        },
+        {
+          "type": "stat",
+          "big": "3.38%",
+          "label": "Food price inflation YoY",
+          "source": "BLS, 2026",
+          "dur": 2.8333333333333335
+        },
+        {
+          "type": "chart",
+          "series": "CUSR0000SEHA",
+          "years": 10,
+          "title": "Rent Inflation Rate",
+          "dur": 5.666666666666667
+        },
+        {
+          "type": "stat",
+          "big": "3.03%",
+          "label": "Rent inflation YoY",
+          "source": "BLS, 2026",
+          "dur": 2.8333333333333335
+        },
+        {
+          "type": "chart",
+          "series": "GASREGW",
+          "years": 5,
+          "title": "Average Gas Price",
+          "dur": 5.666666666666667
+        },
+        {
+          "type": "stat",
+          "big": "$3.32",
+          "label": "Average regular gas price per gallon",
+          "source": "EIA, 2026",
+          "dur": 2.8333333333333335
+        },
+        {
+          "type": "chart",
+          "series": "MEHOINUSA672N",
+          "years": 10,
+          "title": "Real Median Household Income",
+          "dur": 5.666666666666667
+        },
+        {
+          "type": "stat",
+          "big": "$87,460",
+          "label": "Real median household income",
+          "source": "U.S. Census Bureau, 2025",
+          "dur": 2.8333333333333335
+        },
+        {
+          "type": "chart",
+          "series": "CES0500000003",
+          "years": 5,
+          "title": "Average Hourly Earnings",
+          "dur": 5.666666666666667
+        },
+        {
+          "type": "stat",
+          "big": "$38.10",
+          "label": "Average hourly earnings",
+          "source": "BLS, 2026",
+          "dur": 2.8333333333333335
+        },
+        {
+          "type": "chart",
+          "series": "TDSP",
+          "years": 10,
+          "title": "Household Debt Service Payments",
+          "dur": 5.666666666666667
+        },
+        {
+          "type": "stat",
+          "big": "11.07%",
+          "label": "Household debt service ratio",
+          "source": "Federal Reserve, 2026",
+          "dur": 2.8333333333333335
+        },
+        {
+          "type": "chart",
+          "series": "UNRATE",
+          "years": 10,
+          "title": "Unemployment Rate",
+          "dur": 5.666666666666667
+        },
+        {
+          "type": "stat",
+          "big": "4.00%",
+          "label": "Unemployment rate",
+          "source": "BLS, 2026",
+          "dur": 2.8333333333333335
+        },
+        {
+          "type": "chart",
+          "series": "PSAVERT",
+          "years": 10,
+          "title": "Personal Saving Rate",
+          "dur": 5.666666666666667
+        },
+        {
+          "type": "stat",
+          "big": "4.20%",
+          "label": "Personal saving rate of income",
+          "source": "BEA, 2026",
+          "dur": 2.7333333333333343
+        }
+      ]
+    },
+    {
+      "heading": "Sarah and David: The Real Math Behind the Payment",
+      "narration": "Let us look at Sarah and David. They earn exactly the median household income of $87,460 a year. That comes out to a gross monthly income of $7,288. After taxes and health insurance deductions, their actual net take-home pay is roughly $5,400 a month. Last spring, their old commuter car began rattling. They went to a dealership looking for something safe and dependable for their family. They fell in love with a popular mid-size crossover costing $58,000 out-the-door. They put down $3,000 in cash and financed $55,000 over 66 months at 7.47% APR. Their monthly car payment? Exactly $1,018. But the loan note is only part of the story. Full-coverage insurance costs them $200 a month. Gas at $3.32 a gallon adds another $180. That brings their total monthly vehicle outlay to $1,398. That single vehicle consumes over 25% of their entire net monthly income. With rent climbing and groceries getting pricier, their budget hit a wall. To make the numbers work, Sarah and David made a quiet choice. They paused David's $500 monthly Roth IRA contribution. Just for a couple of years until the car is paid off, right? What harm could a temporary pause really do?",
+      "visuals": [
+        {
+          "type": "title",
+          "text": "Meet Sarah and David"
+        },
+        {
+          "type": "stock",
+          "query": "suburban couple kitchen talking"
+        },
+        {
+          "type": "stat",
+          "big": "$5,400",
+          "label": "Estimated monthly net take-home pay",
+          "source": "Household Model, 2026"
+        },
+        {
+          "type": "stock",
+          "query": "car sales lot flags"
+        },
+        {
+          "type": "stock",
+          "query": "new black family suv"
+        },
+        {
+          "type": "stock",
+          "query": "signing car loan contract"
+        },
+        {
+          "type": "stat",
+          "big": "$1,018",
+          "label": "Monthly payment on $55k loan",
+          "source": "Auto Finance Model, 2026"
+        },
+        {
+          "type": "stock",
+          "query": "insurance policy paperwork desk"
+        },
+        {
+          "type": "stock",
+          "query": "gas pump meter numbers"
+        },
+        {
+          "type": "stat",
+          "big": "$1,398",
+          "label": "Total monthly vehicle outlay",
+          "source": "Household Model, 2026"
+        },
+        {
+          "type": "stat",
+          "big": "25%+",
+          "label": "Share of take-home pay on car",
+          "source": "Household Model, 2026"
+        },
+        {
+          "type": "stock",
+          "query": "man looking at phone balance"
+        },
+        {
+          "type": "stock",
+          "query": "hand putting money piggy bank"
+        }
+      ],
+      "audio": "/home/runner/work/american-money-crisis/american-money-crisis/work/they-re-sacrificing-their-retirement-for-a-1-000-car-note/voice/s02.wav",
+      "start": 162.201771,
+      "duration": 90.319458,
+      "beats": [
+        {
+          "type": "title",
+          "text": "Meet Sarah and David",
+          "dur": 2.8
+        },
+        {
+          "type": "stock",
+          "query": "suburban couple kitchen talking",
+          "dur": 5.1
+        },
+        {
+          "type": "stat",
+          "big": "$5,400",
+          "label": "Estimated monthly net take-home pay",
+          "source": "Household Model, 2026",
+          "dur": 4.066666666666666
+        },
+        {
+          "type": "stock",
+          "query": "car sales lot flags",
+          "dur": 5.1
+        },
+        {
+          "type": "stock",
+          "query": "new black family suv",
+          "dur": 5.1
+        },
+        {
+          "type": "stock",
+          "query": "signing car loan contract",
+          "dur": 5.1
+        },
+        {
+          "type": "stat",
+          "big": "$1,018",
+          "label": "Monthly payment on $55k loan",
+          "source": "Auto Finance Model, 2026",
+          "dur": 4.066666666666666
+        },
+        {
+          "type": "stock",
+          "query": "insurance policy paperwork desk",
+          "dur": 5.1
+        },
+        {
+          "type": "stock",
+          "query": "gas pump meter numbers",
+          "dur": 5.1
+        },
+        {
+          "type": "stat",
+          "big": "$1,398",
+          "label": "Total monthly vehicle outlay",
+          "source": "Household Model, 2026",
+          "dur": 4.066666666666666
+        },
+        {
+          "type": "stat",
+          "big": "25%+",
+          "label": "Share of take-home pay on car",
+          "source": "Household Model, 2026",
+          "dur": 4.066666666666666
+        },
+        {
+          "type": "stock",
+          "query": "man looking at phone balance",
+          "dur": 5.1
+        },
+        {
+          "type": "stock",
+          "query": "hand putting money piggy bank",
+          "dur": 5.1
+        },
+        {
+          "type": "stock",
+          "query": "suburban couple kitchen talking",
+          "dur": 5.1
+        },
+        {
+          "type": "stock",
+          "query": "car sales lot flags",
+          "dur": 5.1
+        },
+        {
+          "type": "stock",
+          "query": "new black family suv",
+          "dur": 5.1
+        },
+        {
+          "type": "stock",
+          "query": "signing car loan contract",
+          "dur": 5.1
+        },
+        {
+          "type": "stock",
+          "query": "insurance policy paperwork desk",
+          "dur": 5.1
+        },
+        {
+          "type": "stock",
+          "query": "gas pump meter numbers",
+          "dur": 4.966666666666669
+        }
+      ]
+    },
+    {
+      "heading": "The Half-Million Dollar Trade-Off",
+      "narration": "Most people assume pausing retirement for five years only costs the cash you skipped. Five years of $500 a month equals $30,000. You think you can catch up later. But compound interest never forgets lost time. If Sarah and David had invested that $500 every month into a standard market index fund earning a historical 7% return, that account would hold about $39,500 by the time their 66-month car loan ends. Now, what happens if they never add another penny to that pot and let it compound for another 25 years? At 7% annually, that single $39,500 grows into $214,000. And what if they kept that $500 monthly investment going for the full 30 years? It compounds into over $565,000. Over half a million dollars surrendered for one vehicle. What do Sarah and David have to show for it in year six? A worn-out crossover worth roughly $15,000 to $18,000. They traded over half a million dollars of future financial freedom for a machine that lost over 70% of its value. But why did the bank approve this massive loan in the first place?",
+      "visuals": [
+        {
+          "type": "title",
+          "text": "The True Opportunity Cost"
+        },
+        {
+          "type": "stock",
+          "query": "compound growth financial chart"
+        },
+        {
+          "type": "stat",
+          "big": "$39,500",
+          "label": "Value of $500 monthly after 5.5 yrs",
+          "source": "7% Annual Return Model"
+        },
+        {
+          "type": "stock",
+          "query": "hands typing on calculator"
+        },
+        {
+          "type": "stat",
+          "big": "$214,000",
+          "label": "Growth of initial pot over 25 yrs",
+          "source": "7% Compound Model"
+        },
+        {
+          "type": "stock",
+          "query": "senior couple walking beach"
+        },
+        {
+          "type": "stat",
+          "big": "$565,000",
+          "label": "Full 30-year balance at $500/mo",
+          "source": "7% Compound Model"
+        },
+        {
+          "type": "stock",
+          "query": "older dented car parking lot"
+        },
+        {
+          "type": "stat",
+          "big": "$16,000",
+          "label": "Estimated vehicle value at year six",
+          "source": "Depreciation Model, 2026"
+        },
+        {
+          "type": "stock",
+          "query": "frustrated man looking out window"
+        },
+        {
+          "type": "stock",
+          "query": "youtube subscribe button animation"
+        }
+      ],
+      "audio": "/home/runner/work/american-money-crisis/american-money-crisis/work/they-re-sacrificing-their-retirement-for-a-1-000-car-note/voice/s03.wav",
+      "start": 252.521229,
+      "duration": 81.308271,
+      "beats": [
+        {
+          "type": "title",
+          "text": "The True Opportunity Cost",
+          "dur": 2.8333333333333335
+        },
+        {
+          "type": "stock",
+          "query": "compound growth financial chart",
+          "dur": 5.166666666666667
+        },
+        {
+          "type": "stat",
+          "big": "$39,500",
+          "label": "Value of $500 monthly after 5.5 yrs",
+          "source": "7% Annual Return Model",
+          "dur": 4.133333333333334
+        },
+        {
+          "type": "stock",
+          "query": "hands typing on calculator",
+          "dur": 5.166666666666667
+        },
+        {
+          "type": "stat",
+          "big": "$214,000",
+          "label": "Growth of initial pot over 25 yrs",
+          "source": "7% Compound Model",
+          "dur": 4.133333333333334
+        },
+        {
+          "type": "stock",
+          "query": "senior couple walking beach",
+          "dur": 5.166666666666667
+        },
+        {
+          "type": "stat",
+          "big": "$565,000",
+          "label": "Full 30-year balance at $500/mo",
+          "source": "7% Compound Model",
+          "dur": 4.133333333333334
+        },
+        {
+          "type": "stock",
+          "query": "older dented car parking lot",
+          "dur": 5.166666666666667
+        },
+        {
+          "type": "stat",
+          "big": "$16,000",
+          "label": "Estimated vehicle value at year six",
+          "source": "Depreciation Model, 2026",
+          "dur": 4.133333333333334
+        },
+        {
+          "type": "stock",
+          "query": "frustrated man looking out window",
+          "dur": 5.166666666666667
+        },
+        {
+          "type": "stock",
+          "query": "youtube subscribe button animation",
+          "dur": 5.166666666666667
+        },
+        {
+          "type": "stock",
+          "query": "compound growth financial chart",
+          "dur": 5.166666666666667
+        },
+        {
+          "type": "stock",
+          "query": "hands typing on calculator",
+          "dur": 5.166666666666667
+        },
+        {
+          "type": "stock",
+          "query": "senior couple walking beach",
+          "dur": 5.166666666666667
+        },
+        {
+          "type": "stock",
+          "query": "older dented car parking lot",
+          "dur": 5.166666666666667
+        },
+        {
+          "type": "stock",
+          "query": "frustrated man looking out window",
+          "dur": 5.166666666666667
+        },
+        {
+          "type": "stock",
+          "query": "youtube subscribe button animation",
+          "dur": 5.099999999999994
+        }
+      ]
+    },
+    {
+      "heading": "The Bank Approval Trap vs Real Affordability",
+      "narration": "Here is the core trap. If the bank approved the $1,000 payment, you assume you can afford it. But banks do not care about your retirement account. Under the Truth in Lending Act and Regulation Z, lenders must give you written disclosures detailing your APR, finance charges, total payments, and amount financed. But bank underwriting only looks at your front-end and back-end debt-to-income ratios based on gross income. Lenders look at Sarah and David's $7,288 gross monthly income and decide their risk of default fits bank guidelines. The bank does not factor in health care emergencies, kids' college funds, rising housing costs, or retirement contributions. With median home prices at $393,300 and 30-year mortgage rates at 7.21%, housing takes a massive cut. When budget pressure builds, families lean on credit cards for essentials. Total US revolving consumer debt has exploded to $1,361.30 billion. Average credit card interest rates sit at 21.19%. Credit card delinquency rates have already climbed to 2.83%. The high auto payment forces families onto high-interest credit cards, starting a debt death spiral. But there is another hidden mechanism driving these monstrous notes.",
+      "visuals": [
+        {
+          "type": "title",
+          "text": "The Bank Approval Myth"
+        },
+        {
+          "type": "stock",
+          "query": "bank manager signing papers"
+        },
+        {
+          "type": "chart",
+          "series": "MSPUS",
+          "years": 10,
+          "title": "Median US Home Sale Price"
+        },
+        {
+          "type": "stat",
+          "big": "$393,300",
+          "label": "Median US home sale price",
+          "source": "Census Bureau & HUD, 2026"
+        },
+        {
+          "type": "chart",
+          "series": "MORTGAGE30US",
+          "years": 10,
+          "title": "30-Year Fixed Mortgage Rate"
+        },
+        {
+          "type": "stat",
+          "big": "7.21%",
+          "label": "30-year mortgage rate",
+          "source": "Freddie Mac, 2026"
+        },
+        {
+          "type": "chart",
+          "series": "REVOLSL",
+          "years": 10,
+          "title": "US Total Revolving Credit"
+        },
+        {
+          "type": "stat",
+          "big": "$1,361.3B",
+          "label": "Total US revolving credit debt",
+          "source": "Federal Reserve, 2026"
+        },
+        {
+          "type": "chart",
+          "series": "TERMCBCCALLNS",
+          "years": 10,
+          "title": "Commercial Credit Card Rates"
+        },
+        {
+          "type": "stat",
+          "big": "21.19%",
+          "label": "Average credit card interest rate",
+          "source": "Federal Reserve, 2026"
+        },
+        {
+          "type": "chart",
+          "series": "DRCCLACBS",
+          "years": 10,
+          "title": "Credit Card Delinquency Rate"
+        },
+        {
+          "type": "stat",
+          "big": "2.83%",
+          "label": "Credit card delinquency rate",
+          "source": "Federal Reserve, 2026"
+        }
+      ],
+      "audio": "/home/runner/work/american-money-crisis/american-money-crisis/work/they-re-sacrificing-their-retirement-for-a-1-000-car-note/voice/s04.wav",
+      "start": 333.8295,
+      "duration": 85.578625,
+      "beats": [
+        {
+          "type": "title",
+          "text": "The Bank Approval Myth",
+          "dur": 2.4
+        },
+        {
+          "type": "stock",
+          "query": "bank manager signing papers",
+          "dur": 4.366666666666666
+        },
+        {
+          "type": "chart",
+          "series": "MSPUS",
+          "years": 10,
+          "title": "Median US Home Sale Price",
+          "dur": 7.0
+        },
+        {
+          "type": "stat",
+          "big": "$393,300",
+          "label": "Median US home sale price",
+          "source": "Census Bureau & HUD, 2026",
+          "dur": 3.5
+        },
+        {
+          "type": "chart",
+          "series": "MORTGAGE30US",
+          "years": 10,
+          "title": "30-Year Fixed Mortgage Rate",
+          "dur": 7.0
+        },
+        {
+          "type": "stat",
+          "big": "7.21%",
+          "label": "30-year mortgage rate",
+          "source": "Freddie Mac, 2026",
+          "dur": 3.5
+        },
+        {
+          "type": "chart",
+          "series": "REVOLSL",
+          "years": 10,
+          "title": "US Total Revolving Credit",
+          "dur": 7.0
+        },
+        {
+          "type": "stat",
+          "big": "$1,361.3B",
+          "label": "Total US revolving credit debt",
+          "source": "Federal Reserve, 2026",
+          "dur": 3.5
+        },
+        {
+          "type": "chart",
+          "series": "TERMCBCCALLNS",
+          "years": 10,
+          "title": "Commercial Credit Card Rates",
+          "dur": 7.0
+        },
+        {
+          "type": "stat",
+          "big": "21.19%",
+          "label": "Average credit card interest rate",
+          "source": "Federal Reserve, 2026",
+          "dur": 3.5
+        },
+        {
+          "type": "chart",
+          "series": "DRCCLACBS",
+          "years": 10,
+          "title": "Credit Card Delinquency Rate",
+          "dur": 7.0
+        },
+        {
+          "type": "stat",
+          "big": "2.83%",
+          "label": "Credit card delinquency rate",
+          "source": "Federal Reserve, 2026",
+          "dur": 3.5
+        },
+        {
+          "type": "stock",
+          "query": "bank manager signing papers",
+          "dur": 4.366666666666666
+        },
+        {
+          "type": "stock",
+          "query": "bank manager signing papers",
+          "dur": 4.366666666666666
+        },
+        {
+          "type": "stock",
+          "query": "bank manager signing papers",
+          "dur": 4.366666666666666
+        },
+        {
+          "type": "stock",
+          "query": "bank manager signing papers",
+          "dur": 4.366666666666666
+        },
+        {
+          "type": "stock",
+          "query": "bank manager signing papers",
+          "dur": 4.366666666666666
+        },
+        {
+          "type": "stock",
+          "query": "bank manager signing papers",
+          "dur": 4.466666666666669
+        }
+      ]
+    },
+    {
+      "heading": "The Phantom Trade-In: The Secret Driver of $1,000 Notes",
+      "narration": "Most finance creators think $1,000 car payments come from buying $80,000 luxury sports cars. They are missing the biggest secret in auto retail: the phantom trade-in. Everyday Americans in standard family vehicles are paying $1,000 a month because of rolled-over negative equity. Used car prices dropped -4.92% year-over-year. Used cars are depreciating fast. Imagine you bought a car three years ago on an 84-month loan. You still owe $28,000 on the note. But when you trade it in, the dealer offers only $20,000 fair market value. You are $8,000 underwater. That $8,000 shortfall does not disappear. The dealer rolls that negative equity straight into your new auto loan. You walk out driving a $38,000 crossover, but you are financing $46,000 plus taxes and fees at 7.47% interest. You are paying high interest on the ghost of a vehicle you do not even own anymore. Worse yet, under standard insurance rules, primary insurance only pays actual cash value if your car is totaled. If you lack GAP insurance, you pay thousands out of pocket for a wrecked car. How do you escape this trap and protect your wealth?",
+      "visuals": [
+        {
+          "type": "title",
+          "text": "The Phantom Trade-In"
+        },
+        {
+          "type": "stock",
+          "query": "car salesman shaking hands"
+        },
+        {
+          "type": "chart",
+          "series": "CUSR0000SETA02",
+          "years": 5,
+          "title": "Used Vehicle Price Changes"
+        },
+        {
+          "type": "stat",
+          "big": "-4.92%",
+          "label": "Used car prices year-over-year",
+          "source": "BLS, 2026"
+        },
+        {
+          "type": "stock",
+          "query": "used car row dealership"
+        },
+        {
+          "type": "stock",
+          "query": "stressed driver highway traffic"
+        },
+        {
+          "type": "stat",
+          "big": "$8,000",
+          "label": "Rolled-over negative equity shortfall",
+          "source": "Trade-in Example"
+        },
+        {
+          "type": "stock",
+          "query": "calculator financial contract paperwork"
+        },
+        {
+          "type": "stat",
+          "big": "$46,000+",
+          "label": "Total financed on standard crossover",
+          "source": "Trade-in Example"
+        },
+        {
+          "type": "stock",
+          "query": "tow truck damaged vehicle"
+        },
+        {
+          "type": "stock",
+          "query": "worried woman looking papers"
+        },
+        {
+          "type": "stock",
+          "query": "hamster running wheel cage"
+        }
+      ],
+      "audio": "/home/runner/work/american-money-crisis/american-money-crisis/work/they-re-sacrificing-their-retirement-for-a-1-000-car-note/voice/s05.wav",
+      "start": 419.408125,
+      "duration": 82.782604,
+      "beats": [
+        {
+          "type": "title",
+          "text": "The Phantom Trade-In",
+          "dur": 2.6
+        },
+        {
+          "type": "stock",
+          "query": "car salesman shaking hands",
+          "dur": 4.733333333333333
+        },
+        {
+          "type": "chart",
+          "series": "CUSR0000SETA02",
+          "years": 5,
+          "title": "Used Vehicle Price Changes",
+          "dur": 7.533333333333333
+        },
+        {
+          "type": "stat",
+          "big": "-4.92%",
+          "label": "Used car prices year-over-year",
+          "source": "BLS, 2026",
+          "dur": 3.7666666666666666
+        },
+        {
+          "type": "stock",
+          "query": "used car row dealership",
+          "dur": 4.733333333333333
+        },
+        {
+          "type": "stock",
+          "query": "stressed driver highway traffic",
+          "dur": 4.733333333333333
+        },
+        {
+          "type": "stat",
+          "big": "$8,000",
+          "label": "Rolled-over negative equity shortfall",
+          "source": "Trade-in Example",
+          "dur": 3.7666666666666666
+        },
+        {
+          "type": "stock",
+          "query": "calculator financial contract paperwork",
+          "dur": 4.733333333333333
+        },
+        {
+          "type": "stat",
+          "big": "$46,000+",
+          "label": "Total financed on standard crossover",
+          "source": "Trade-in Example",
+          "dur": 3.7666666666666666
+        },
+        {
+          "type": "stock",
+          "query": "tow truck damaged vehicle",
+          "dur": 4.733333333333333
+        },
+        {
+          "type": "stock",
+          "query": "worried woman looking papers",
+          "dur": 4.733333333333333
+        },
+        {
+          "type": "stock",
+          "query": "hamster running wheel cage",
+          "dur": 4.733333333333333
+        },
+        {
+          "type": "stock",
+          "query": "car salesman shaking hands",
+          "dur": 4.733333333333333
+        },
+        {
+          "type": "stock",
+          "query": "used car row dealership",
+          "dur": 4.733333333333333
+        },
+        {
+          "type": "stock",
+          "query": "stressed driver highway traffic",
+          "dur": 4.733333333333333
+        },
+        {
+          "type": "stock",
+          "query": "calculator financial contract paperwork",
+          "dur": 4.733333333333333
+        },
+        {
+          "type": "stock",
+          "query": "tow truck damaged vehicle",
+          "dur": 4.733333333333333
+        },
+        {
+          "type": "stock",
+          "query": "worried woman looking papers",
+          "dur": 4.533333333333331
+        }
+      ]
+    },
+    {
+      "heading": "The 20/4/10 Blueprint: Taking Your Wealth Back",
+      "narration": "You do not need to walk to work to fix your financial future. You need the 20/4/10 rule. First, put down at least 20% in cash. A 20% down payment protects you against sudden depreciation and prevents negative equity from ever getting rolled over. Second, limit financing to no more than 48 months. If you need a 72-month or 84-month term to handle the monthly cost, you cannot afford that vehicle. Period. Third, keep total vehicle expenses under 10% of your gross monthly income. That 10% includes your loan payment, comprehensive insurance, and gas combined. Let us apply this rule to Sarah and David. With a gross monthly income of $7,288, their strict cap for all car expenses combined is $728 a month. Not $1,398. Slashing their vehicle outlay to $728 instantly frees up $670 every single month. That freed cash goes straight back into David's Roth IRA or workplace 401(k), capturing full annual contribution limits and tax-advantaged compound growth. When you stop overpaying for steel and rubber, your money finally starts working for you instead of the bank. But how do you execute this starting right now?",
+      "visuals": [
+        {
+          "type": "title",
+          "text": "The 20/4/10 Rule"
+        },
+        {
+          "type": "stock",
+          "query": "man writing savings budget"
+        },
+        {
+          "type": "stat",
+          "big": "20%",
+          "label": "Minimum cash down payment",
+          "source": "20/4/10 Rule"
+        },
+        {
+          "type": "stat",
+          "big": "48 Mos",
+          "label": "Maximum loan repayment term",
+          "source": "20/4/10 Rule"
+        },
+        {
+          "type": "stat",
+          "big": "10%",
+          "label": "Max vehicle costs of gross income",
+          "source": "20/4/10 Rule"
+        },
+        {
+          "type": "stock",
+          "query": "reliable modest sedan road"
+        },
+        {
+          "type": "stat",
+          "big": "$728/mo",
+          "label": "Max total car expense for median income",
+          "source": "20/4/10 Benchmark"
+        },
+        {
+          "type": "stat",
+          "big": "+$670/mo",
+          "label": "Freed monthly cash flow for investing",
+          "source": "Budget Rebalance"
+        },
+        {
+          "type": "stock",
+          "query": "investing stocks app mobile"
+        },
+        {
+          "type": "stock",
+          "query": "happy family outside home"
+        }
+      ],
+      "audio": "/home/runner/work/american-money-crisis/american-money-crisis/work/they-re-sacrificing-their-retirement-for-a-1-000-car-note/voice/s06.wav",
+      "start": 502.190729,
+      "duration": 83.642021,
+      "beats": [
+        {
+          "type": "title",
+          "text": "The 20/4/10 Rule",
+          "dur": 2.7666666666666666
+        },
+        {
+          "type": "stock",
+          "query": "man writing savings budget",
+          "dur": 5.066666666666666
+        },
+        {
+          "type": "stat",
+          "big": "20%",
+          "label": "Minimum cash down payment",
+          "source": "20/4/10 Rule",
+          "dur": 4.033333333333333
+        },
+        {
+          "type": "stat",
+          "big": "48 Mos",
+          "label": "Maximum loan repayment term",
+          "source": "20/4/10 Rule",
+          "dur": 4.033333333333333
+        },
+        {
+          "type": "stat",
+          "big": "10%",
+          "label": "Max vehicle costs of gross income",
+          "source": "20/4/10 Rule",
+          "dur": 4.033333333333333
+        },
+        {
+          "type": "stock",
+          "query": "reliable modest sedan road",
+          "dur": 5.066666666666666
+        },
+        {
+          "type": "stat",
+          "big": "$728/mo",
+          "label": "Max total car expense for median income",
+          "source": "20/4/10 Benchmark",
+          "dur": 4.033333333333333
+        },
+        {
+          "type": "stat",
+          "big": "+$670/mo",
+          "label": "Freed monthly cash flow for investing",
+          "source": "Budget Rebalance",
+          "dur": 4.033333333333333
+        },
+        {
+          "type": "stock",
+          "query": "investing stocks app mobile",
+          "dur": 5.066666666666666
+        },
+        {
+          "type": "stock",
+          "query": "happy family outside home",
+          "dur": 5.066666666666666
+        },
+        {
+          "type": "stock",
+          "query": "man writing savings budget",
+          "dur": 5.066666666666666
+        },
+        {
+          "type": "stock",
+          "query": "reliable modest sedan road",
+          "dur": 5.066666666666666
+        },
+        {
+          "type": "stock",
+          "query": "investing stocks app mobile",
+          "dur": 5.066666666666666
+        },
+        {
+          "type": "stock",
+          "query": "happy family outside home",
+          "dur": 5.066666666666666
+        },
+        {
+          "type": "stock",
+          "query": "man writing savings budget",
+          "dur": 5.066666666666666
+        },
+        {
+          "type": "stock",
+          "query": "reliable modest sedan road",
+          "dur": 5.066666666666666
+        },
+        {
+          "type": "stock",
+          "query": "investing stocks app mobile",
+          "dur": 5.066666666666666
+        },
+        {
+          "type": "stock",
+          "query": "happy family outside home",
+          "dur": 4.966666666666683
+        }
+      ]
+    },
+    {
+      "heading": "Your Action Plan Starting Today",
+      "narration": "Remember that picture from the cold Friday evening? Sitting in your driveway, staring at the $1,018 bank alert while your retirement account sits empty? You do not have to accept that future. You can break the cycle today. Step one: check your loan documents. Find your payoff balance and look up your vehicle's current market value. Step two: run your household budget through the 20/4/10 rule. If your car note exceeds 10% of gross earnings, build a plan to refinance, make extra principal payments, or sell the vehicle for a reliable lower-cost model. Step three: restart your automatic retirement investments immediately. Even $100 a month automated today puts compound growth back on your side. What is your monthly car payment right now? What would your net worth look like in 20 years if you invested that note instead? Let us know in the comments below. If this video gave you clarity, hit the like button and subscribe for weekly finance breakdowns. Remember, this video is for educational purposes, not personalized financial advice. Take back your cash flow, protect your future, and stop sacrificing your retirement for a car payment.",
+      "visuals": [
+        {
+          "type": "title",
+          "text": "Your Action Plan"
+        },
+        {
+          "type": "stock",
+          "query": "car parked in driveway dusk"
+        },
+        {
+          "type": "stock",
+          "query": "banking mobile app checking balance"
+        },
+        {
+          "type": "stock",
+          "query": "person reviewing car title loan"
+        },
+        {
+          "type": "stock",
+          "query": "checklist notepad pen checking off"
+        },
+        {
+          "type": "stock",
+          "query": "reliable used car driving safely"
+        },
+        {
+          "type": "stock",
+          "query": "hand setting up automatic deposit"
+        },
+        {
+          "type": "stock",
+          "query": "confident person smiling desk"
+        },
+        {
+          "type": "stock",
+          "query": "typing comment on smartphone"
+        },
+        {
+          "type": "stock",
+          "query": "youtube like subscribe screen"
+        },
+        {
+          "type": "stock",
+          "query": "open road sunrise freedom"
+        }
+      ],
+      "audio": "/home/runner/work/american-money-crisis/american-money-crisis/work/they-re-sacrificing-their-retirement-for-a-1-000-car-note/voice/s07.wav",
+      "start": 585.83275,
+      "duration": 75.258417,
+      "beats": [
+        {
+          "type": "title",
+          "text": "Your Action Plan",
+          "dur": 2.6666666666666665
+        },
+        {
+          "type": "stock",
+          "query": "car parked in driveway dusk",
+          "dur": 4.833333333333333
+        },
+        {
+          "type": "stock",
+          "query": "banking mobile app checking balance",
+          "dur": 4.833333333333333
+        },
+        {
+          "type": "stock",
+          "query": "person reviewing car title loan",
+          "dur": 4.833333333333333
+        },
+        {
+          "type": "stock",
+          "query": "checklist notepad pen checking off",
+          "dur": 4.833333333333333
+        },
+        {
+          "type": "stock",
+          "query": "reliable used car driving safely",
+          "dur": 4.833333333333333
+        },
+        {
+          "type": "stock",
+          "query": "hand setting up automatic deposit",
+          "dur": 4.833333333333333
+        },
+        {
+          "type": "stock",
+          "query": "confident person smiling desk",
+          "dur": 4.833333333333333
+        },
+        {
+          "type": "stock",
+          "query": "typing comment on smartphone",
+          "dur": 4.833333333333333
+        },
+        {
+          "type": "stock",
+          "query": "youtube like subscribe screen",
+          "dur": 4.833333333333333
+        },
+        {
+          "type": "stock",
+          "query": "open road sunrise freedom",
+          "dur": 4.833333333333333
+        },
+        {
+          "type": "stock",
+          "query": "car parked in driveway dusk",
+          "dur": 4.833333333333333
+        },
+        {
+          "type": "stock",
+          "query": "banking mobile app checking balance",
+          "dur": 4.833333333333333
+        },
+        {
+          "type": "stock",
+          "query": "person reviewing car title loan",
+          "dur": 4.833333333333333
+        },
+        {
+          "type": "stock",
+          "query": "checklist notepad pen checking off",
+          "dur": 4.833333333333333
+        },
+        {
+          "type": "stock",
+          "query": "reliable used car driving safely",
+          "dur": 4.933333333333337
+        }
+      ]
+    }
+  ],
+  "topic": "They're Sacrificing Their Retirement for a $1,000 Car Note",
+  "grounding_sources": [],
+  "title_candidates": [
+    {
+      "title": "Car payments destroying retirement: A $565K cost",
+      "score": 96
+    },
+    {
+      "title": "Car payments destroying your retirement by $565K",
+      "score": 96
+    },
+    {
+      "title": "Car payments destroying retirement: Sarah's $565K gap",
+      "score": 96
+    },
+    {
+      "title": "High car payments destroying retirement by $565K",
+      "score": 96
+    },
+    {
+      "title": "Car payments destroying retirement through 7% loans",
+      "score": 94
+    }
+  ],
+  "search_queries": [
+    "car payments destroying retirement",
+    "how car loans ruin your retirement",
+    "average monthly car payment"
+  ]
+}
