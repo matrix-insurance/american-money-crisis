@@ -1,0 +1,1447 @@
+{
+  "title": "Starter home affordability requires a $108K salary",
+  "thumbnail_text": "CITIES LOST",
+  "thumbnail_query": "worried couple looking at bills and laptop house search",
+  "thumbnail": {
+    "lines": [
+      {
+        "text": "CHEAP CITIES"
+      },
+      {
+        "text": "GONE AT $393K",
+        "box": "gold"
+      },
+      {
+        "text": "NEW PLAN"
+      }
+    ],
+    "badge": "HOUSING",
+    "arrow": "up",
+    "accent": "gold",
+    "photo": "worried couple looking at real estate computer"
+  },
+  "description": "We break down the starter home affordability crisis impacting the housing market for first time buyers across middle America.\nLearn the true first time home buyer income requirements and lender underwriting rules needed to purchase a starter home today.\n\nThe national median home price sits at $393,300 with mortgage rates at 7.21%, wiping out traditional starter markets. We break down the real numbers, explain the hidden wage trap, and reveal a practical playbook for first-time buyers.",
+  "tags": [
+    "starter home affordability",
+    "housing market for first time buyers",
+    "first time home buyer income requirements",
+    "first time home buyer 2024",
+    "buying a starter home",
+    "starter home",
+    "housing affordability crisis",
+    "28 36 rule mortgage",
+    "how much income to buy a house",
+    "can i afford a house",
+    "midwest housing market",
+    "debt to income ratio mortgage"
+  ],
+  "comment_question": "What is the average home price in your city right now, and do you feel priced out?",
+  "sources": [
+    "Federal Reserve Bank of St. Louis (FRED) - Housing, Interest Rates, and Inflation Data",
+    "US Census Bureau and HUD - Median Sales Price of Houses Sold in the United States",
+    "Freddie Mac - Primary Mortgage Market Survey (30-Year Fixed Mortgage Rate)",
+    "US Bureau of Labor Statistics - Consumer Price Index and Average Hourly Earnings",
+    "Federal Reserve Board of Governors - Consumer Credit and Household Debt Service Ratios"
+  ],
+  "sections": [
+    {
+      "heading": "The New Housing Reality",
+      "narration": "Picture a modest three-bedroom brick ranch on a quiet street in Dayton, Ohio. Ten years ago, a faded wooden sign in the front yard displayed an asking price of one hundred and forty-nine thousand dollars. Today, a sleek metal sign in that same lawn reads three hundred and ninety-five thousand dollars. You pull over to the curb. You pull out your phone, tap open your bank app, check your balance, and feel an empty knot form right in your stomach. Hold on to that quiet street and that empty knot, because we will return to that curb before we are done. Here is the hidden truth almost no real estate creator will tell you: simply packing up and moving to a historically cheap interior city will not solve your housing problem anymore. The ground has shifted underneath everyday buyers. Across the country, the median home sale price stands at three hundred and ninety-three thousand three hundred dollars. In this breakdown, we examine the brutal monthly math crushing starter markets, the geographic wage trap catching families off guard, the strict lender rules you must master to qualify, and the clear steps to rebuild your purchasing power. Let's get into it.",
+      "visuals": [
+        {
+          "type": "stock",
+          "query": "suburban street driving"
+        },
+        {
+          "type": "stock",
+          "query": "brick house lawn"
+        },
+        {
+          "type": "stock",
+          "query": "for sale sign lawn"
+        },
+        {
+          "type": "chart",
+          "series": "MSPUS",
+          "years": 10,
+          "title": "Median US Home Sale Price"
+        },
+        {
+          "type": "stat",
+          "big": "$393,300",
+          "label": "Median US Home Sale Price",
+          "source": "US Census Bureau / HUD, 2026"
+        },
+        {
+          "type": "stock",
+          "query": "person looking at phone worried"
+        },
+        {
+          "type": "stock",
+          "query": "checking account app screen"
+        },
+        {
+          "type": "title",
+          "text": "The Real Housing Trap"
+        },
+        {
+          "type": "stock",
+          "query": "calculator on paperwork"
+        },
+        {
+          "type": "stock",
+          "query": "couple discussing bills"
+        },
+        {
+          "type": "stock",
+          "query": "house keys in hand"
+        }
+      ],
+      "audio": "/home/runner/work/american-money-crisis/american-money-crisis/work/first-time-buyers-just-lost-the-last-affordable-us-cities/voice/s00.wav",
+      "start": 0.0,
+      "duration": 73.518083,
+      "beats": [
+        {
+          "type": "stock",
+          "query": "suburban street driving",
+          "dur": 4.6
+        },
+        {
+          "type": "stock",
+          "query": "brick house lawn",
+          "dur": 4.6
+        },
+        {
+          "type": "stock",
+          "query": "for sale sign lawn",
+          "dur": 4.6
+        },
+        {
+          "type": "chart",
+          "series": "MSPUS",
+          "years": 10,
+          "title": "Median US Home Sale Price",
+          "dur": 7.366666666666666
+        },
+        {
+          "type": "stat",
+          "big": "$393,300",
+          "label": "Median US Home Sale Price",
+          "source": "US Census Bureau / HUD, 2026",
+          "dur": 3.7
+        },
+        {
+          "type": "stock",
+          "query": "person looking at phone worried",
+          "dur": 4.6
+        },
+        {
+          "type": "stock",
+          "query": "checking account app screen",
+          "dur": 4.6
+        },
+        {
+          "type": "title",
+          "text": "The Real Housing Trap",
+          "dur": 2.533333333333333
+        },
+        {
+          "type": "stock",
+          "query": "calculator on paperwork",
+          "dur": 4.6
+        },
+        {
+          "type": "stock",
+          "query": "couple discussing bills",
+          "dur": 4.6
+        },
+        {
+          "type": "stock",
+          "query": "house keys in hand",
+          "dur": 4.6
+        },
+        {
+          "type": "stock",
+          "query": "suburban street driving",
+          "dur": 4.6
+        },
+        {
+          "type": "stock",
+          "query": "brick house lawn",
+          "dur": 4.6
+        },
+        {
+          "type": "stock",
+          "query": "for sale sign lawn",
+          "dur": 4.6
+        },
+        {
+          "type": "stock",
+          "query": "person looking at phone worried",
+          "dur": 4.6
+        },
+        {
+          "type": "stock",
+          "query": "checking account app screen",
+          "dur": 4.733333333333334
+        }
+      ]
+    },
+    {
+      "heading": "The Math Crushing Starter Budgets",
+      "narration": "Let's put real faces to this challenge. Marcus and Elena work full-time in the Midwest. They pull in eighty-seven thousand four hundred and sixty dollars a year, which matches the national real median household income. That gives them about seven thousand two hundred and eighty-eight dollars each month before taxes. For two solid years, they cut back on dining out, skipped vacations, and stacked up fifteen thousand dollars in cash. They spot a sensible starter home priced at three hundred thousand dollars. That is nearly one hundred thousand dollars below the national median sale price. Should be an easy win, right? Not anymore. The 30-year fixed mortgage rate sits at 7.21 percent. Marcus and Elena put down five percent, leaving a base loan balance of two hundred and eighty-five thousand dollars. Their monthly principal and interest payment alone comes out to one thousand nine hundred and thirty-nine dollars. Then reality piles on. Property taxes add roughly three hundred and fifty dollars a month. Homeowners insurance takes another one hundred and twenty-five dollars. Private mortgage insurance tacks on one hundred and nineteen dollars. Their monthly housing nut hits two thousand five hundred and thirty-three dollars. But wait until you see what happens when the loan officer runs their numbers against underwriting guidelines.",
+      "visuals": [
+        {
+          "type": "title",
+          "text": "The Starter Home Test"
+        },
+        {
+          "type": "stock",
+          "query": "young couple kitchen table"
+        },
+        {
+          "type": "stat",
+          "big": "$87,460",
+          "label": "Real Median Household Income",
+          "source": "US Census Bureau, 2025"
+        },
+        {
+          "type": "stock",
+          "query": "person budgeting laptop"
+        },
+        {
+          "type": "chart",
+          "series": "MORTGAGE30US",
+          "years": 10,
+          "title": "30-Year Fixed Mortgage Rate"
+        },
+        {
+          "type": "stat",
+          "big": "7.21%",
+          "label": "30-Year Fixed Mortgage Rate",
+          "source": "Freddie Mac, Dec 2026"
+        },
+        {
+          "type": "stock",
+          "query": "signing mortgage paperwork"
+        },
+        {
+          "type": "stat",
+          "big": "$1,939",
+          "label": "Monthly Principal and Interest",
+          "source": "Conventional 5% Down Math"
+        },
+        {
+          "type": "stock",
+          "query": "county tax office building"
+        },
+        {
+          "type": "stat",
+          "big": "$2,533",
+          "label": "Total Estimated Monthly Payment",
+          "source": "PITI plus PMI Calculation"
+        }
+      ],
+      "audio": "/home/runner/work/american-money-crisis/american-money-crisis/work/first-time-buyers-just-lost-the-last-affordable-us-cities/voice/s01.wav",
+      "start": 73.518083,
+      "duration": 82.221458,
+      "beats": [
+        {
+          "type": "title",
+          "text": "The Starter Home Test",
+          "dur": 2.6
+        },
+        {
+          "type": "stock",
+          "query": "young couple kitchen table",
+          "dur": 4.733333333333333
+        },
+        {
+          "type": "stat",
+          "big": "$87,460",
+          "label": "Real Median Household Income",
+          "source": "US Census Bureau, 2025",
+          "dur": 3.8
+        },
+        {
+          "type": "stock",
+          "query": "person budgeting laptop",
+          "dur": 4.733333333333333
+        },
+        {
+          "type": "chart",
+          "series": "MORTGAGE30US",
+          "years": 10,
+          "title": "30-Year Fixed Mortgage Rate",
+          "dur": 7.566666666666666
+        },
+        {
+          "type": "stat",
+          "big": "7.21%",
+          "label": "30-Year Fixed Mortgage Rate",
+          "source": "Freddie Mac, Dec 2026",
+          "dur": 3.8
+        },
+        {
+          "type": "stock",
+          "query": "signing mortgage paperwork",
+          "dur": 4.733333333333333
+        },
+        {
+          "type": "stat",
+          "big": "$1,939",
+          "label": "Monthly Principal and Interest",
+          "source": "Conventional 5% Down Math",
+          "dur": 3.8
+        },
+        {
+          "type": "stock",
+          "query": "county tax office building",
+          "dur": 4.733333333333333
+        },
+        {
+          "type": "stat",
+          "big": "$2,533",
+          "label": "Total Estimated Monthly Payment",
+          "source": "PITI plus PMI Calculation",
+          "dur": 3.8
+        },
+        {
+          "type": "stock",
+          "query": "young couple kitchen table",
+          "dur": 4.733333333333333
+        },
+        {
+          "type": "stock",
+          "query": "person budgeting laptop",
+          "dur": 4.733333333333333
+        },
+        {
+          "type": "stock",
+          "query": "signing mortgage paperwork",
+          "dur": 4.733333333333333
+        },
+        {
+          "type": "stock",
+          "query": "county tax office building",
+          "dur": 4.733333333333333
+        },
+        {
+          "type": "stock",
+          "query": "young couple kitchen table",
+          "dur": 4.733333333333333
+        },
+        {
+          "type": "stock",
+          "query": "person budgeting laptop",
+          "dur": 4.733333333333333
+        },
+        {
+          "type": "stock",
+          "query": "signing mortgage paperwork",
+          "dur": 4.733333333333333
+        },
+        {
+          "type": "stock",
+          "query": "county tax office building",
+          "dur": 4.799999999999997
+        }
+      ]
+    },
+    {
+      "heading": "The Twenty-Eight Percent Squeeze",
+      "narration": "Why does a monthly payment of two thousand five hundred and thirty-three dollars trigger alarm bells at the bank? Lenders run every file through the standard 28/36 debt-to-income rule. The front-end ratio says your principal, interest, taxes, and insurance should not exceed twenty-eight percent of your gross monthly pay. For Marcus and Elena, twenty-eight percent of their monthly income equals exactly two thousand and forty dollars. That leaves them four hundred and ninety-three dollars short every single month on a basic entry-level home. What does it actually take to clear the front-end ratio on that three hundred thousand dollar property at 7.21 percent? You need a gross monthly income of nine thousand and forty-six dollars. That is over one hundred and eight thousand five hundred dollars a year. Let that sink in. A starter home in a modest interior market now demands a six-figure salary. Meanwhile, the actual national median home price sits even higher at three hundred and ninety-three thousand three hundred dollars. How did traditionally affordable cities get pushed this far out of reach for the people who actually live there?",
+      "visuals": [
+        {
+          "type": "title",
+          "text": "The 28/36 Rule Barrier"
+        },
+        {
+          "type": "stock",
+          "query": "bank loan officer reviewing papers"
+        },
+        {
+          "type": "stat",
+          "big": "28%",
+          "label": "Standard Front-End DTI Cap",
+          "source": "Underwriting Guidelines"
+        },
+        {
+          "type": "stock",
+          "query": "stressed man looking at budget"
+        },
+        {
+          "type": "stat",
+          "big": "$2,040",
+          "label": "Max Payment at Median Income",
+          "source": "28% of $7,288 Monthly Pay"
+        },
+        {
+          "type": "stat",
+          "big": "$108,552",
+          "label": "Income Needed for $300k Home",
+          "source": "At 7.21% Interest Rate"
+        },
+        {
+          "type": "chart",
+          "series": "MSPUS",
+          "years": 5,
+          "title": "Median Home Price Climb"
+        },
+        {
+          "type": "stock",
+          "query": "young family walking sidewalk"
+        },
+        {
+          "type": "stock",
+          "query": "closed front door house"
+        }
+      ],
+      "audio": "/home/runner/work/american-money-crisis/american-money-crisis/work/first-time-buyers-just-lost-the-last-affordable-us-cities/voice/s02.wav",
+      "start": 155.739541,
+      "duration": 72.202,
+      "beats": [
+        {
+          "type": "title",
+          "text": "The 28/36 Rule Barrier",
+          "dur": 2.566666666666667
+        },
+        {
+          "type": "stock",
+          "query": "bank loan officer reviewing papers",
+          "dur": 4.633333333333334
+        },
+        {
+          "type": "stat",
+          "big": "28%",
+          "label": "Standard Front-End DTI Cap",
+          "source": "Underwriting Guidelines",
+          "dur": 3.7
+        },
+        {
+          "type": "stock",
+          "query": "stressed man looking at budget",
+          "dur": 4.633333333333334
+        },
+        {
+          "type": "stat",
+          "big": "$2,040",
+          "label": "Max Payment at Median Income",
+          "source": "28% of $7,288 Monthly Pay",
+          "dur": 3.7
+        },
+        {
+          "type": "stat",
+          "big": "$108,552",
+          "label": "Income Needed for $300k Home",
+          "source": "At 7.21% Interest Rate",
+          "dur": 3.7
+        },
+        {
+          "type": "chart",
+          "series": "MSPUS",
+          "years": 5,
+          "title": "Median Home Price Climb",
+          "dur": 7.433333333333334
+        },
+        {
+          "type": "stock",
+          "query": "young family walking sidewalk",
+          "dur": 4.633333333333334
+        },
+        {
+          "type": "stock",
+          "query": "closed front door house",
+          "dur": 4.633333333333334
+        },
+        {
+          "type": "stock",
+          "query": "bank loan officer reviewing papers",
+          "dur": 4.633333333333334
+        },
+        {
+          "type": "stock",
+          "query": "stressed man looking at budget",
+          "dur": 4.633333333333334
+        },
+        {
+          "type": "stock",
+          "query": "young family walking sidewalk",
+          "dur": 4.633333333333334
+        },
+        {
+          "type": "stock",
+          "query": "closed front door house",
+          "dur": 4.633333333333334
+        },
+        {
+          "type": "stock",
+          "query": "bank loan officer reviewing papers",
+          "dur": 4.633333333333334
+        },
+        {
+          "type": "stock",
+          "query": "stressed man looking at budget",
+          "dur": 4.633333333333334
+        },
+        {
+          "type": "stock",
+          "query": "young family walking sidewalk",
+          "dur": 4.766666666666666
+        }
+      ]
+    },
+    {
+      "heading": "The Local Wage Mismatch",
+      "narration": "Most headlines blame national hedge funds or giant corporate landlords. But the deeper force choking local starter markets is a severe geographic wage mismatch. Over recent years, thousands of families sold homes in high-cost coastal cities and relocated into the Midwest and Sunbelt. They arrived carrying hundreds of thousands of dollars in equity. They bid up standard neighborhood houses, resetting local price expectations permanently higher. The trouble is, local job markets do not run on coastal pay scales. Across all private industries, average hourly earnings sit at thirty-eight dollars and ten cents. That hourly rate works fine when a starter home costs one hundred and fifty thousand dollars. It breaks down completely when that same house costs three hundred and fifty thousand dollars at a 7.21 percent borrowing cost. To make matters worse, existing homeowners who bought years ago locked in mortgage rates between two point five and four percent. Selling today would mean trading an ultra-low payment for today's financing rates. They refuse to move, freezing listings in place. But housing costs are only one side of the trap. What happens when everyday consumer debt enters the equation?",
+      "visuals": [
+        {
+          "type": "title",
+          "text": "The Coastal Equity Gap"
+        },
+        {
+          "type": "stock",
+          "query": "moving truck highway"
+        },
+        {
+          "type": "stock",
+          "query": "city skyline sunset"
+        },
+        {
+          "type": "stat",
+          "big": "$38.10",
+          "label": "Average Hourly Earnings",
+          "source": "Bureau of Labor Statistics, Nov 2026"
+        },
+        {
+          "type": "chart",
+          "series": "CES0500000003",
+          "years": 8,
+          "title": "Average Hourly Earnings Trend"
+        },
+        {
+          "type": "stock",
+          "query": "factory worker checking watch"
+        },
+        {
+          "type": "stock",
+          "query": "locked front gate padlock"
+        },
+        {
+          "type": "stock",
+          "query": "suburban house no for sale sign"
+        },
+        {
+          "type": "stock",
+          "query": "empty real estate office"
+        }
+      ],
+      "audio": "/home/runner/work/american-money-crisis/american-money-crisis/work/first-time-buyers-just-lost-the-last-affordable-us-cities/voice/s03.wav",
+      "start": 227.941541,
+      "duration": 73.243458,
+      "beats": [
+        {
+          "type": "title",
+          "text": "The Coastal Equity Gap",
+          "dur": 2.533333333333333
+        },
+        {
+          "type": "stock",
+          "query": "moving truck highway",
+          "dur": 4.6
+        },
+        {
+          "type": "stock",
+          "query": "city skyline sunset",
+          "dur": 4.6
+        },
+        {
+          "type": "stat",
+          "big": "$38.10",
+          "label": "Average Hourly Earnings",
+          "source": "Bureau of Labor Statistics, Nov 2026",
+          "dur": 3.6666666666666665
+        },
+        {
+          "type": "chart",
+          "series": "CES0500000003",
+          "years": 8,
+          "title": "Average Hourly Earnings Trend",
+          "dur": 7.333333333333333
+        },
+        {
+          "type": "stock",
+          "query": "factory worker checking watch",
+          "dur": 4.6
+        },
+        {
+          "type": "stock",
+          "query": "locked front gate padlock",
+          "dur": 4.6
+        },
+        {
+          "type": "stock",
+          "query": "suburban house no for sale sign",
+          "dur": 4.6
+        },
+        {
+          "type": "stock",
+          "query": "empty real estate office",
+          "dur": 4.6
+        },
+        {
+          "type": "stock",
+          "query": "moving truck highway",
+          "dur": 4.6
+        },
+        {
+          "type": "stock",
+          "query": "city skyline sunset",
+          "dur": 4.6
+        },
+        {
+          "type": "stock",
+          "query": "factory worker checking watch",
+          "dur": 4.6
+        },
+        {
+          "type": "stock",
+          "query": "locked front gate padlock",
+          "dur": 4.6
+        },
+        {
+          "type": "stock",
+          "query": "suburban house no for sale sign",
+          "dur": 4.6
+        },
+        {
+          "type": "stock",
+          "query": "empty real estate office",
+          "dur": 4.6
+        },
+        {
+          "type": "stock",
+          "query": "moving truck highway",
+          "dur": 4.5
+        }
+      ]
+    },
+    {
+      "heading": "Consumer Debt and Your Debt Ratio",
+      "narration": "Remember the second half of that lender benchmark? It is the back-end ratio. While the front-end caps your mortgage payment, the back-end combines your proposed housing payment with every other recurring debt you carry. Qualified mortgage standards target thirty-six percent, stretching to forty-three percent for certain automated loan files. Right now, consumer debt is wrecking those ratios before buyers even finish an application. Total revolving consumer debt across the country has surged to one thousand three hundred and sixty-one billion dollars. The average credit card interest rate stands at twenty-one point one nine percent. Credit card delinquency has risen to two point eight three percent as households struggle under high borrowing costs. Financing a vehicle provides no relief either. Forty-eight month new car loans average seven point four seven percent. Nationally, household debt service payments consume eleven point zero seven percent of disposable income. If this clear breakdown is helping you understand the real numbers, tap subscribe right now. We track the official economic data every week so you can protect your wallet. Suppose Marcus and Elena carry a four hundred dollar car note and a two hundred dollar monthly credit card minimum. That six hundred dollar recurring burden knocks forty to fifty thousand dollars clean off their approved home price. But does that mean you should wait until you have saved twenty percent down?",
+      "visuals": [
+        {
+          "type": "title",
+          "text": "The Debt Ratio Trap"
+        },
+        {
+          "type": "stat",
+          "big": "36% - 43%",
+          "label": "Back-End DTI Target Range",
+          "source": "Qualified Mortgage Standards"
+        },
+        {
+          "type": "chart",
+          "series": "REVOLSL",
+          "years": 10,
+          "title": "US Revolving Consumer Debt"
+        },
+        {
+          "type": "stat",
+          "big": "$1,361B",
+          "label": "Total US Revolving Debt",
+          "source": "Federal Reserve, Oct 2026"
+        },
+        {
+          "type": "chart",
+          "series": "TERMCBCCALLNS",
+          "years": 10,
+          "title": "Credit Card Interest Rate"
+        },
+        {
+          "type": "stat",
+          "big": "21.19%",
+          "label": "Average Credit Card Interest",
+          "source": "Federal Reserve, Aug 2026"
+        },
+        {
+          "type": "stat",
+          "big": "2.83%",
+          "label": "Credit Card Delinquency Rate",
+          "source": "Federal Reserve, Jul 2026"
+        },
+        {
+          "type": "stat",
+          "big": "7.47%",
+          "label": "48-Month Car Loan Rate",
+          "source": "Federal Reserve, Aug 2026"
+        },
+        {
+          "type": "chart",
+          "series": "TDSP",
+          "years": 10,
+          "title": "Household Debt Service Payments"
+        },
+        {
+          "type": "stock",
+          "query": "car dealership showroom"
+        },
+        {
+          "type": "stock",
+          "query": "stressed person cutting credit card"
+        }
+      ],
+      "audio": "/home/runner/work/american-money-crisis/american-money-crisis/work/first-time-buyers-just-lost-the-last-affordable-us-cities/voice/s04.wav",
+      "start": 301.184999,
+      "duration": 87.592667,
+      "beats": [
+        {
+          "type": "title",
+          "text": "The Debt Ratio Trap",
+          "dur": 2.5
+        },
+        {
+          "type": "stat",
+          "big": "36% - 43%",
+          "label": "Back-End DTI Target Range",
+          "source": "Qualified Mortgage Standards",
+          "dur": 3.6333333333333333
+        },
+        {
+          "type": "chart",
+          "series": "REVOLSL",
+          "years": 10,
+          "title": "US Revolving Consumer Debt",
+          "dur": 7.233333333333333
+        },
+        {
+          "type": "stat",
+          "big": "$1,361B",
+          "label": "Total US Revolving Debt",
+          "source": "Federal Reserve, Oct 2026",
+          "dur": 3.6333333333333333
+        },
+        {
+          "type": "chart",
+          "series": "TERMCBCCALLNS",
+          "years": 10,
+          "title": "Credit Card Interest Rate",
+          "dur": 7.233333333333333
+        },
+        {
+          "type": "stat",
+          "big": "21.19%",
+          "label": "Average Credit Card Interest",
+          "source": "Federal Reserve, Aug 2026",
+          "dur": 3.6333333333333333
+        },
+        {
+          "type": "stat",
+          "big": "2.83%",
+          "label": "Credit Card Delinquency Rate",
+          "source": "Federal Reserve, Jul 2026",
+          "dur": 3.6333333333333333
+        },
+        {
+          "type": "stat",
+          "big": "7.47%",
+          "label": "48-Month Car Loan Rate",
+          "source": "Federal Reserve, Aug 2026",
+          "dur": 3.6333333333333333
+        },
+        {
+          "type": "chart",
+          "series": "TDSP",
+          "years": 10,
+          "title": "Household Debt Service Payments",
+          "dur": 7.233333333333333
+        },
+        {
+          "type": "stock",
+          "query": "car dealership showroom",
+          "dur": 4.533333333333333
+        },
+        {
+          "type": "stock",
+          "query": "stressed person cutting credit card",
+          "dur": 4.533333333333333
+        },
+        {
+          "type": "stock",
+          "query": "car dealership showroom",
+          "dur": 4.533333333333333
+        },
+        {
+          "type": "stock",
+          "query": "stressed person cutting credit card",
+          "dur": 4.533333333333333
+        },
+        {
+          "type": "stock",
+          "query": "car dealership showroom",
+          "dur": 4.533333333333333
+        },
+        {
+          "type": "stock",
+          "query": "stressed person cutting credit card",
+          "dur": 4.533333333333333
+        },
+        {
+          "type": "stock",
+          "query": "car dealership showroom",
+          "dur": 4.533333333333333
+        },
+        {
+          "type": "stock",
+          "query": "stressed person cutting credit card",
+          "dur": 4.533333333333333
+        },
+        {
+          "type": "stock",
+          "query": "car dealership showroom",
+          "dur": 4.533333333333333
+        },
+        {
+          "type": "stock",
+          "query": "stressed person cutting credit card",
+          "dur": 4.433333333333323
+        }
+      ]
+    },
+    {
+      "heading": "Busting the Down Payment Myths",
+      "narration": "One of the most persistent myths in real estate is that you must save twenty percent down before buying a home. On a median priced home of three hundred and ninety-three thousand three hundred dollars, twenty percent equals nearly seventy-nine thousand dollars in cash. With the personal saving rate at just 4.20 percent, how long will it take an average household to stack that kind of money? Years. In reality, waiting for twenty percent often costs you more than jumping in with low-down-payment programs. Conventional loan guidelines through Fannie Mae and Freddie Mac let qualified first-time buyers put down as little as three percent. Standard conventional loans require five percent. Federal Housing Administration loans require three point five percent down for borrowers with a credit score of 580 or higher. If you qualify for a VA loan or purchase in an eligible rural zone with a USDA loan, the down payment drops to zero percent. You must understand the insurance trade-offs. On conventional loans, private mortgage insurance automatically cancels under federal law once your principal balance drops to seventy-eight percent of the original home value. On FHA loans, you pay an upfront fee of one point seven five percent, and the annual premium stays for the entire thirty-year term if you put down less than ten percent. Still, is buying immediately always better than renting?",
+      "visuals": [
+        {
+          "type": "title",
+          "text": "Down Payment Options"
+        },
+        {
+          "type": "chart",
+          "series": "PSAVERT",
+          "years": 8,
+          "title": "Personal Saving Rate"
+        },
+        {
+          "type": "stat",
+          "big": "4.20%",
+          "label": "Personal Saving Rate",
+          "source": "Bureau of Economic Analysis, Nov 2026"
+        },
+        {
+          "type": "stat",
+          "big": "3%",
+          "label": "First-Time Buyer Conventional Minimum",
+          "source": "Fannie Mae / Freddie Mac"
+        },
+        {
+          "type": "stat",
+          "big": "3.5%",
+          "label": "FHA Minimum Down Payment",
+          "source": "HUD Policy Handbook"
+        },
+        {
+          "type": "stat",
+          "big": "0%",
+          "label": "VA and USDA Loan Minimum",
+          "source": "Federal Housing Guidelines"
+        },
+        {
+          "type": "stat",
+          "big": "78%",
+          "label": "Automatic PMI Cancellation Level",
+          "source": "Homeowners Protection Act"
+        },
+        {
+          "type": "stock",
+          "query": "reading fine print contract"
+        },
+        {
+          "type": "stat",
+          "big": "1.75%",
+          "label": "Upfront FHA Mortgage Insurance",
+          "source": "HUD Guidelines, 2026"
+        },
+        {
+          "type": "stock",
+          "query": "person smiling with house keys"
+        }
+      ],
+      "audio": "/home/runner/work/american-money-crisis/american-money-crisis/work/first-time-buyers-just-lost-the-last-affordable-us-cities/voice/s05.wav",
+      "start": 388.777666,
+      "duration": 73.545896,
+      "beats": [
+        {
+          "type": "title",
+          "text": "Down Payment Options",
+          "dur": 2.7
+        },
+        {
+          "type": "chart",
+          "series": "PSAVERT",
+          "years": 8,
+          "title": "Personal Saving Rate",
+          "dur": 7.866666666666666
+        },
+        {
+          "type": "stat",
+          "big": "4.20%",
+          "label": "Personal Saving Rate",
+          "source": "Bureau of Economic Analysis, Nov 2026",
+          "dur": 3.933333333333333
+        },
+        {
+          "type": "stat",
+          "big": "3%",
+          "label": "First-Time Buyer Conventional Minimum",
+          "source": "Fannie Mae / Freddie Mac",
+          "dur": 3.933333333333333
+        },
+        {
+          "type": "stat",
+          "big": "3.5%",
+          "label": "FHA Minimum Down Payment",
+          "source": "HUD Policy Handbook",
+          "dur": 3.933333333333333
+        },
+        {
+          "type": "stat",
+          "big": "0%",
+          "label": "VA and USDA Loan Minimum",
+          "source": "Federal Housing Guidelines",
+          "dur": 3.933333333333333
+        },
+        {
+          "type": "stat",
+          "big": "78%",
+          "label": "Automatic PMI Cancellation Level",
+          "source": "Homeowners Protection Act",
+          "dur": 3.933333333333333
+        },
+        {
+          "type": "stock",
+          "query": "reading fine print contract",
+          "dur": 4.933333333333334
+        },
+        {
+          "type": "stat",
+          "big": "1.75%",
+          "label": "Upfront FHA Mortgage Insurance",
+          "source": "HUD Guidelines, 2026",
+          "dur": 3.933333333333333
+        },
+        {
+          "type": "stock",
+          "query": "person smiling with house keys",
+          "dur": 4.933333333333334
+        },
+        {
+          "type": "stock",
+          "query": "reading fine print contract",
+          "dur": 4.933333333333334
+        },
+        {
+          "type": "stock",
+          "query": "person smiling with house keys",
+          "dur": 4.933333333333334
+        },
+        {
+          "type": "stock",
+          "query": "reading fine print contract",
+          "dur": 4.933333333333334
+        },
+        {
+          "type": "stock",
+          "query": "person smiling with house keys",
+          "dur": 4.933333333333334
+        },
+        {
+          "type": "stock",
+          "query": "reading fine print contract",
+          "dur": 4.933333333333334
+        },
+        {
+          "type": "stock",
+          "query": "person smiling with house keys",
+          "dur": 4.833333333333329
+        }
+      ]
+    },
+    {
+      "heading": "How Rent and Living Costs Create Leverage",
+      "narration": "People love to claim that renting is throwing money away. Is it really? Consider the math on an early mortgage. In the first five to seven years of a 30-year loan at 7.21 percent, eighty to eighty-five percent of your monthly payment goes toward interest, property taxes, and insurance. It does not build equity. At the same time, rent inflation has cooled to 3.03 percent year over year. Broader consumer price inflation sits at 3.73 percent, with grocery inflation running at 3.38 percent. Regular gasoline averages three dollars and thirty-two cents per gallon. Used car prices have actually dropped 4.92 percent over the past twelve months. Meanwhile, the national unemployment rate stands at 4.00 percent, and the federal funds rate rests at 3.88 percent. When rental inflation cools and used vehicle costs decline, renting can give you breathing room. You avoid surprise plumbing repairs, property tax re-assessments, and high-interest financing charges. Renting allows you to aggressively wipe out high-interest consumer debt while building cash reserves. You are not losing by renting today. You are buying time to build financial leverage. So how do you turn that leverage into a winning plan?",
+      "visuals": [
+        {
+          "type": "title",
+          "text": "Strategic Flexibility"
+        },
+        {
+          "type": "chart",
+          "series": "CUSR0000SEHA",
+          "years": 6,
+          "title": "Rent Inflation Year Over Year"
+        },
+        {
+          "type": "stat",
+          "big": "3.03%",
+          "label": "Rent Inflation Rate",
+          "source": "Bureau of Labor Statistics, Nov 2026"
+        },
+        {
+          "type": "chart",
+          "series": "CPIAUCSL",
+          "years": 6,
+          "title": "Consumer Price Index Inflation"
+        },
+        {
+          "type": "stat",
+          "big": "3.73%",
+          "label": "Overall Consumer Price Inflation",
+          "source": "Bureau of Labor Statistics, Nov 2026"
+        },
+        {
+          "type": "chart",
+          "series": "CPIUFDSL",
+          "years": 6,
+          "title": "Food Price Inflation"
+        },
+        {
+          "type": "stat",
+          "big": "3.38%",
+          "label": "Food Price Inflation",
+          "source": "Bureau of Labor Statistics, Nov 2026"
+        },
+        {
+          "type": "stat",
+          "big": "$3.32",
+          "label": "Regular Gas Price Per Gallon",
+          "source": "Energy Information Admin, Dec 2026"
+        },
+        {
+          "type": "chart",
+          "series": "CUSR0000SETA02",
+          "years": 6,
+          "title": "Used Car Prices Year Over Year"
+        },
+        {
+          "type": "stat",
+          "big": "-4.92%",
+          "label": "Used Car Price Trend",
+          "source": "Bureau of Labor Statistics, Nov 2026"
+        },
+        {
+          "type": "chart",
+          "series": "FEDFUNDS",
+          "years": 8,
+          "title": "Federal Funds Benchmark Rate"
+        },
+        {
+          "type": "stat",
+          "big": "3.88%",
+          "label": "Federal Funds Benchmark Rate",
+          "source": "Federal Reserve, Nov 2026"
+        },
+        {
+          "type": "chart",
+          "series": "UNRATE",
+          "years": 8,
+          "title": "Unemployment Rate"
+        },
+        {
+          "type": "stat",
+          "big": "4.00%",
+          "label": "National Unemployment Rate",
+          "source": "Bureau of Labor Statistics, Nov 2026"
+        }
+      ],
+      "audio": "/home/runner/work/american-money-crisis/american-money-crisis/work/first-time-buyers-just-lost-the-last-affordable-us-cities/voice/s06.wav",
+      "start": 462.32356200000004,
+      "duration": 71.879333,
+      "beats": [
+        {
+          "type": "title",
+          "text": "Strategic Flexibility",
+          "dur": 2.3666666666666667
+        },
+        {
+          "type": "chart",
+          "series": "CUSR0000SEHA",
+          "years": 6,
+          "title": "Rent Inflation Year Over Year",
+          "dur": 6.866666666666666
+        },
+        {
+          "type": "stat",
+          "big": "3.03%",
+          "label": "Rent Inflation Rate",
+          "source": "Bureau of Labor Statistics, Nov 2026",
+          "dur": 3.433333333333333
+        },
+        {
+          "type": "chart",
+          "series": "CPIAUCSL",
+          "years": 6,
+          "title": "Consumer Price Index Inflation",
+          "dur": 6.866666666666666
+        },
+        {
+          "type": "stat",
+          "big": "3.73%",
+          "label": "Overall Consumer Price Inflation",
+          "source": "Bureau of Labor Statistics, Nov 2026",
+          "dur": 3.433333333333333
+        },
+        {
+          "type": "chart",
+          "series": "CPIUFDSL",
+          "years": 6,
+          "title": "Food Price Inflation",
+          "dur": 6.866666666666666
+        },
+        {
+          "type": "stat",
+          "big": "3.38%",
+          "label": "Food Price Inflation",
+          "source": "Bureau of Labor Statistics, Nov 2026",
+          "dur": 3.433333333333333
+        },
+        {
+          "type": "stat",
+          "big": "$3.32",
+          "label": "Regular Gas Price Per Gallon",
+          "source": "Energy Information Admin, Dec 2026",
+          "dur": 3.433333333333333
+        },
+        {
+          "type": "chart",
+          "series": "CUSR0000SETA02",
+          "years": 6,
+          "title": "Used Car Prices Year Over Year",
+          "dur": 6.866666666666666
+        },
+        {
+          "type": "stat",
+          "big": "-4.92%",
+          "label": "Used Car Price Trend",
+          "source": "Bureau of Labor Statistics, Nov 2026",
+          "dur": 3.433333333333333
+        },
+        {
+          "type": "chart",
+          "series": "FEDFUNDS",
+          "years": 8,
+          "title": "Federal Funds Benchmark Rate",
+          "dur": 6.866666666666666
+        },
+        {
+          "type": "stat",
+          "big": "3.88%",
+          "label": "Federal Funds Benchmark Rate",
+          "source": "Federal Reserve, Nov 2026",
+          "dur": 3.433333333333333
+        },
+        {
+          "type": "chart",
+          "series": "UNRATE",
+          "years": 8,
+          "title": "Unemployment Rate",
+          "dur": 6.866666666666666
+        },
+        {
+          "type": "stat",
+          "big": "4.00%",
+          "label": "National Unemployment Rate",
+          "source": "Bureau of Labor Statistics, Nov 2026",
+          "dur": 3.433333333333333
+        },
+        {
+          "type": "stock",
+          "query": "How Rent and Living Costs Create Leverage",
+          "dur": 4.266666666666666
+        }
+      ]
+    },
+    {
+      "heading": "The Practical Playbook for First-Time Buyers",
+      "narration": "How do Marcus and Elena actually purchase a home without putting themselves in financial danger? They run a targeted three-part plan. First, they focus on their revolving debt. Carrying card balances at 21.19 percent is a financial emergency. By paying off their credit cards and shedding three hundred dollars in monthly debt payments, they instantly free up roughly forty thousand dollars in borrowing capacity on their mortgage approval. Second, they compare loan programs carefully. Marcus and Elena opt for a conventional three percent down program rather than FHA. That decision allows their private mortgage insurance to automatically drop off once they build twenty-two percent equity, saving them hundreds of dollars each month in the long run. Third, they expand their search fifteen miles outside high-tax municipal borders. Dropping their local property tax rate by even zero point six percent cuts their monthly escrow payment by nearly one hundred and fifty dollars. Combining that tax reduction with lower car payments brings their monthly obligation right back inside the 28 percent front-end guideline for their eighty-seven thousand four hundred and sixty dollar income. You do not have to wait for prices to collapse. You just need to align your debt structure with lending math. But what should you do starting this week?",
+      "visuals": [
+        {
+          "type": "title",
+          "text": "The Action Playbook"
+        },
+        {
+          "type": "stock",
+          "query": "couple making financial plan"
+        },
+        {
+          "type": "stock",
+          "query": "paying off credit card online"
+        },
+        {
+          "type": "stat",
+          "big": "$40,000",
+          "label": "Added Borrowing Capacity",
+          "source": "Eliminating $300 Monthly Debt"
+        },
+        {
+          "type": "stock",
+          "query": "grant application paperwork"
+        },
+        {
+          "type": "stock",
+          "query": "conventional loan approval form"
+        },
+        {
+          "type": "stock",
+          "query": "map highlighting suburban counties"
+        },
+        {
+          "type": "stock",
+          "query": "calculating lower property taxes"
+        },
+        {
+          "type": "stock",
+          "query": "excited couple walking into new home"
+        },
+        {
+          "type": "stock",
+          "query": "family unpacking moving boxes"
+        }
+      ],
+      "audio": "/home/runner/work/american-money-crisis/american-money-crisis/work/first-time-buyers-just-lost-the-last-affordable-us-cities/voice/s07.wav",
+      "start": 534.202895,
+      "duration": 71.174688,
+      "beats": [
+        {
+          "type": "title",
+          "text": "The Action Playbook",
+          "dur": 2.7333333333333334
+        },
+        {
+          "type": "stock",
+          "query": "couple making financial plan",
+          "dur": 4.966666666666667
+        },
+        {
+          "type": "stock",
+          "query": "paying off credit card online",
+          "dur": 4.966666666666667
+        },
+        {
+          "type": "stat",
+          "big": "$40,000",
+          "label": "Added Borrowing Capacity",
+          "source": "Eliminating $300 Monthly Debt",
+          "dur": 3.966666666666667
+        },
+        {
+          "type": "stock",
+          "query": "grant application paperwork",
+          "dur": 4.966666666666667
+        },
+        {
+          "type": "stock",
+          "query": "conventional loan approval form",
+          "dur": 4.966666666666667
+        },
+        {
+          "type": "stock",
+          "query": "map highlighting suburban counties",
+          "dur": 4.966666666666667
+        },
+        {
+          "type": "stock",
+          "query": "calculating lower property taxes",
+          "dur": 4.966666666666667
+        },
+        {
+          "type": "stock",
+          "query": "excited couple walking into new home",
+          "dur": 4.966666666666667
+        },
+        {
+          "type": "stock",
+          "query": "family unpacking moving boxes",
+          "dur": 4.966666666666667
+        },
+        {
+          "type": "stock",
+          "query": "couple making financial plan",
+          "dur": 4.966666666666667
+        },
+        {
+          "type": "stock",
+          "query": "paying off credit card online",
+          "dur": 4.966666666666667
+        },
+        {
+          "type": "stock",
+          "query": "grant application paperwork",
+          "dur": 4.966666666666667
+        },
+        {
+          "type": "stock",
+          "query": "conventional loan approval form",
+          "dur": 4.966666666666667
+        },
+        {
+          "type": "stock",
+          "query": "map highlighting suburban counties",
+          "dur": 4.866666666666674
+        }
+      ]
+    },
+    {
+      "heading": "Your Next Move",
+      "narration": "Let's return to that quiet street in Dayton, Ohio. When you look at that three-bedroom brick ranch today, that empty knot in your stomach disappears. Why? Because you understand the exact mechanics behind that price tag. You know that mortgage rates at 7.21 percent demand strict debt control. You know that relying on the 28/36 rule protects your household from becoming house poor. And you know that moving across state lines without analyzing local property taxes and wages will never produce real affordability. Here are your three next steps. One: eliminate any consumer debt carrying rates over seven percent before applying for pre-approval. Two: compare conventional low-down-payment options against FHA loans so you do not get stuck paying permanent mortgage insurance. Three: factor in local property tax and insurance rates rather than focusing solely on the home's asking price. Which housing market do you think still offers realistic value for first-time buyers today? Tell us your thoughts in the comments. Make sure to hit like and subscribe so you do not miss our upcoming breakdown on auto loan rates. This content is for educational purposes only and is not individual financial advice. Master the math, protect your cash, and keep moving forward.",
+      "visuals": [
+        {
+          "type": "title",
+          "text": "Take Action Today"
+        },
+        {
+          "type": "stock",
+          "query": "suburban street sunrise"
+        },
+        {
+          "type": "stock",
+          "query": "notepad with three bullet points"
+        },
+        {
+          "type": "stock",
+          "query": "person typing comment on laptop"
+        },
+        {
+          "type": "stock",
+          "query": "thumbs up button click"
+        },
+        {
+          "type": "stock",
+          "query": "car dealership lot sunset"
+        },
+        {
+          "type": "stock",
+          "query": "legal disclaimer text on screen"
+        },
+        {
+          "type": "stock",
+          "query": "confident person walking outdoors"
+        }
+      ],
+      "audio": "/home/runner/work/american-money-crisis/american-money-crisis/work/first-time-buyers-just-lost-the-last-affordable-us-cities/voice/s08.wav",
+      "start": 605.377583,
+      "duration": 72.886688,
+      "beats": [
+        {
+          "type": "title",
+          "text": "Take Action Today",
+          "dur": 2.566666666666667
+        },
+        {
+          "type": "stock",
+          "query": "suburban street sunrise",
+          "dur": 4.7
+        },
+        {
+          "type": "stock",
+          "query": "notepad with three bullet points",
+          "dur": 4.7
+        },
+        {
+          "type": "stock",
+          "query": "person typing comment on laptop",
+          "dur": 4.7
+        },
+        {
+          "type": "stock",
+          "query": "thumbs up button click",
+          "dur": 4.7
+        },
+        {
+          "type": "stock",
+          "query": "car dealership lot sunset",
+          "dur": 4.7
+        },
+        {
+          "type": "stock",
+          "query": "legal disclaimer text on screen",
+          "dur": 4.7
+        },
+        {
+          "type": "stock",
+          "query": "confident person walking outdoors",
+          "dur": 4.7
+        },
+        {
+          "type": "stock",
+          "query": "suburban street sunrise",
+          "dur": 4.7
+        },
+        {
+          "type": "stock",
+          "query": "notepad with three bullet points",
+          "dur": 4.7
+        },
+        {
+          "type": "stock",
+          "query": "person typing comment on laptop",
+          "dur": 4.7
+        },
+        {
+          "type": "stock",
+          "query": "thumbs up button click",
+          "dur": 4.7
+        },
+        {
+          "type": "stock",
+          "query": "car dealership lot sunset",
+          "dur": 4.7
+        },
+        {
+          "type": "stock",
+          "query": "legal disclaimer text on screen",
+          "dur": 4.7
+        },
+        {
+          "type": "stock",
+          "query": "confident person walking outdoors",
+          "dur": 4.7
+        },
+        {
+          "type": "stock",
+          "query": "suburban street sunrise",
+          "dur": 4.533333333333331
+        }
+      ]
+    }
+  ],
+  "topic": "First-Time Buyers Just Lost the Last Affordable US Cities",
+  "grounding_sources": [],
+  "title_candidates": [
+    {
+      "title": "Starter home affordability requires a $108K salary",
+      "score": 94
+    },
+    {
+      "title": "Starter home affordability: Why a $300K house fails",
+      "score": 94
+    },
+    {
+      "title": "Starter home buyers face 7.21% rates on $300K houses",
+      "score": 94
+    },
+    {
+      "title": "Starter home affordability breaks under 7.21% rates",
+      "score": 90
+    },
+    {
+      "title": "Starter homes require $108,500 income in Dayton",
+      "score": 90
+    }
+  ],
+  "search_queries": [
+    "starter home affordability",
+    "first time home buyer income requirements",
+    "housing market for first time buyers"
+  ]
+}

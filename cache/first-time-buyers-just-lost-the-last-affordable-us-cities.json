@@ -1,0 +1,584 @@
+{
+  "title": "Starter home affordability requires a $108K salary",
+  "thumbnail_text": "CITIES LOST",
+  "thumbnail_query": "worried couple looking at bills and laptop house search",
+  "thumbnail": {
+    "lines": [
+      {
+        "text": "CHEAP CITIES"
+      },
+      {
+        "text": "GONE AT $393K",
+        "box": "gold"
+      },
+      {
+        "text": "NEW PLAN"
+      }
+    ],
+    "badge": "HOUSING",
+    "arrow": "up",
+    "accent": "gold",
+    "photo": "worried couple looking at real estate computer"
+  },
+  "description": "We break down the starter home affordability crisis impacting the housing market for first time buyers across middle America.\nLearn the true first time home buyer income requirements and lender underwriting rules needed to purchase a starter home today.\n\nThe national median home price sits at $393,300 with mortgage rates at 7.21%, wiping out traditional starter markets. We break down the real numbers, explain the hidden wage trap, and reveal a practical playbook for first-time buyers.",
+  "tags": [
+    "starter home affordability",
+    "housing market for first time buyers",
+    "first time home buyer income requirements",
+    "first time home buyer 2024",
+    "buying a starter home",
+    "starter home",
+    "housing affordability crisis",
+    "28 36 rule mortgage",
+    "how much income to buy a house",
+    "can i afford a house",
+    "midwest housing market",
+    "debt to income ratio mortgage"
+  ],
+  "comment_question": "What is the average home price in your city right now, and do you feel priced out?",
+  "sources": [
+    "Federal Reserve Bank of St. Louis (FRED) - Housing, Interest Rates, and Inflation Data",
+    "US Census Bureau and HUD - Median Sales Price of Houses Sold in the United States",
+    "Freddie Mac - Primary Mortgage Market Survey (30-Year Fixed Mortgage Rate)",
+    "US Bureau of Labor Statistics - Consumer Price Index and Average Hourly Earnings",
+    "Federal Reserve Board of Governors - Consumer Credit and Household Debt Service Ratios"
+  ],
+  "sections": [
+    {
+      "heading": "The New Housing Reality",
+      "narration": "Picture a modest three-bedroom brick ranch on a quiet street in Dayton, Ohio. Ten years ago, a faded wooden sign in the front yard displayed an asking price of one hundred and forty-nine thousand dollars. Today, a sleek metal sign in that same lawn reads three hundred and ninety-five thousand dollars. You pull over to the curb. You pull out your phone, tap open your bank app, check your balance, and feel an empty knot form right in your stomach. Hold on to that quiet street and that empty knot, because we will return to that curb before we are done. Here is the hidden truth almost no real estate creator will tell you: simply packing up and moving to a historically cheap interior city will not solve your housing problem anymore. The ground has shifted underneath everyday buyers. Across the country, the median home sale price stands at three hundred and ninety-three thousand three hundred dollars. In this breakdown, we examine the brutal monthly math crushing starter markets, the geographic wage trap catching families off guard, the strict lender rules you must master to qualify, and the clear steps to rebuild your purchasing power. Let's get into it.",
+      "visuals": [
+        {
+          "type": "stock",
+          "query": "suburban street driving"
+        },
+        {
+          "type": "stock",
+          "query": "brick house lawn"
+        },
+        {
+          "type": "stock",
+          "query": "for sale sign lawn"
+        },
+        {
+          "type": "chart",
+          "series": "MSPUS",
+          "years": 10,
+          "title": "Median US Home Sale Price"
+        },
+        {
+          "type": "stat",
+          "big": "$393,300",
+          "label": "Median US Home Sale Price",
+          "source": "US Census Bureau / HUD, 2026"
+        },
+        {
+          "type": "stock",
+          "query": "person looking at phone worried"
+        },
+        {
+          "type": "stock",
+          "query": "checking account app screen"
+        },
+        {
+          "type": "title",
+          "text": "The Real Housing Trap"
+        },
+        {
+          "type": "stock",
+          "query": "calculator on paperwork"
+        },
+        {
+          "type": "stock",
+          "query": "couple discussing bills"
+        },
+        {
+          "type": "stock",
+          "query": "house keys in hand"
+        }
+      ]
+    },
+    {
+      "heading": "The Math Crushing Starter Budgets",
+      "narration": "Let's put real faces to this challenge. Marcus and Elena work full-time in the Midwest. They pull in eighty-seven thousand four hundred and sixty dollars a year, which matches the national real median household income. That gives them about seven thousand two hundred and eighty-eight dollars each month before taxes. For two solid years, they cut back on dining out, skipped vacations, and stacked up fifteen thousand dollars in cash. They spot a sensible starter home priced at three hundred thousand dollars. That is nearly one hundred thousand dollars below the national median sale price. Should be an easy win, right? Not anymore. The 30-year fixed mortgage rate sits at 7.21 percent. Marcus and Elena put down five percent, leaving a base loan balance of two hundred and eighty-five thousand dollars. Their monthly principal and interest payment alone comes out to one thousand nine hundred and thirty-nine dollars. Then reality piles on. Property taxes add roughly three hundred and fifty dollars a month. Homeowners insurance takes another one hundred and twenty-five dollars. Private mortgage insurance tacks on one hundred and nineteen dollars. Their monthly housing nut hits two thousand five hundred and thirty-three dollars. But wait until you see what happens when the loan officer runs their numbers against underwriting guidelines.",
+      "visuals": [
+        {
+          "type": "title",
+          "text": "The Starter Home Test"
+        },
+        {
+          "type": "stock",
+          "query": "young couple kitchen table"
+        },
+        {
+          "type": "stat",
+          "big": "$87,460",
+          "label": "Real Median Household Income",
+          "source": "US Census Bureau, 2025"
+        },
+        {
+          "type": "stock",
+          "query": "person budgeting laptop"
+        },
+        {
+          "type": "chart",
+          "series": "MORTGAGE30US",
+          "years": 10,
+          "title": "30-Year Fixed Mortgage Rate"
+        },
+        {
+          "type": "stat",
+          "big": "7.21%",
+          "label": "30-Year Fixed Mortgage Rate",
+          "source": "Freddie Mac, Dec 2026"
+        },
+        {
+          "type": "stock",
+          "query": "signing mortgage paperwork"
+        },
+        {
+          "type": "stat",
+          "big": "$1,939",
+          "label": "Monthly Principal and Interest",
+          "source": "Conventional 5% Down Math"
+        },
+        {
+          "type": "stock",
+          "query": "county tax office building"
+        },
+        {
+          "type": "stat",
+          "big": "$2,533",
+          "label": "Total Estimated Monthly Payment",
+          "source": "PITI plus PMI Calculation"
+        }
+      ]
+    },
+    {
+      "heading": "The Twenty-Eight Percent Squeeze",
+      "narration": "Why does a monthly payment of two thousand five hundred and thirty-three dollars trigger alarm bells at the bank? Lenders run every file through the standard 28/36 debt-to-income rule. The front-end ratio says your principal, interest, taxes, and insurance should not exceed twenty-eight percent of your gross monthly pay. For Marcus and Elena, twenty-eight percent of their monthly income equals exactly two thousand and forty dollars. That leaves them four hundred and ninety-three dollars short every single month on a basic entry-level home. What does it actually take to clear the front-end ratio on that three hundred thousand dollar property at 7.21 percent? You need a gross monthly income of nine thousand and forty-six dollars. That is over one hundred and eight thousand five hundred dollars a year. Let that sink in. A starter home in a modest interior market now demands a six-figure salary. Meanwhile, the actual national median home price sits even higher at three hundred and ninety-three thousand three hundred dollars. How did traditionally affordable cities get pushed this far out of reach for the people who actually live there?",
+      "visuals": [
+        {
+          "type": "title",
+          "text": "The 28/36 Rule Barrier"
+        },
+        {
+          "type": "stock",
+          "query": "bank loan officer reviewing papers"
+        },
+        {
+          "type": "stat",
+          "big": "28%",
+          "label": "Standard Front-End DTI Cap",
+          "source": "Underwriting Guidelines"
+        },
+        {
+          "type": "stock",
+          "query": "stressed man looking at budget"
+        },
+        {
+          "type": "stat",
+          "big": "$2,040",
+          "label": "Max Payment at Median Income",
+          "source": "28% of $7,288 Monthly Pay"
+        },
+        {
+          "type": "stat",
+          "big": "$108,552",
+          "label": "Income Needed for $300k Home",
+          "source": "At 7.21% Interest Rate"
+        },
+        {
+          "type": "chart",
+          "series": "MSPUS",
+          "years": 5,
+          "title": "Median Home Price Climb"
+        },
+        {
+          "type": "stock",
+          "query": "young family walking sidewalk"
+        },
+        {
+          "type": "stock",
+          "query": "closed front door house"
+        }
+      ]
+    },
+    {
+      "heading": "The Local Wage Mismatch",
+      "narration": "Most headlines blame national hedge funds or giant corporate landlords. But the deeper force choking local starter markets is a severe geographic wage mismatch. Over recent years, thousands of families sold homes in high-cost coastal cities and relocated into the Midwest and Sunbelt. They arrived carrying hundreds of thousands of dollars in equity. They bid up standard neighborhood houses, resetting local price expectations permanently higher. The trouble is, local job markets do not run on coastal pay scales. Across all private industries, average hourly earnings sit at thirty-eight dollars and ten cents. That hourly rate works fine when a starter home costs one hundred and fifty thousand dollars. It breaks down completely when that same house costs three hundred and fifty thousand dollars at a 7.21 percent borrowing cost. To make matters worse, existing homeowners who bought years ago locked in mortgage rates between two point five and four percent. Selling today would mean trading an ultra-low payment for today's financing rates. They refuse to move, freezing listings in place. But housing costs are only one side of the trap. What happens when everyday consumer debt enters the equation?",
+      "visuals": [
+        {
+          "type": "title",
+          "text": "The Coastal Equity Gap"
+        },
+        {
+          "type": "stock",
+          "query": "moving truck highway"
+        },
+        {
+          "type": "stock",
+          "query": "city skyline sunset"
+        },
+        {
+          "type": "stat",
+          "big": "$38.10",
+          "label": "Average Hourly Earnings",
+          "source": "Bureau of Labor Statistics, Nov 2026"
+        },
+        {
+          "type": "chart",
+          "series": "CES0500000003",
+          "years": 8,
+          "title": "Average Hourly Earnings Trend"
+        },
+        {
+          "type": "stock",
+          "query": "factory worker checking watch"
+        },
+        {
+          "type": "stock",
+          "query": "locked front gate padlock"
+        },
+        {
+          "type": "stock",
+          "query": "suburban house no for sale sign"
+        },
+        {
+          "type": "stock",
+          "query": "empty real estate office"
+        }
+      ]
+    },
+    {
+      "heading": "Consumer Debt and Your Debt Ratio",
+      "narration": "Remember the second half of that lender benchmark? It is the back-end ratio. While the front-end caps your mortgage payment, the back-end combines your proposed housing payment with every other recurring debt you carry. Qualified mortgage standards target thirty-six percent, stretching to forty-three percent for certain automated loan files. Right now, consumer debt is wrecking those ratios before buyers even finish an application. Total revolving consumer debt across the country has surged to one thousand three hundred and sixty-one billion dollars. The average credit card interest rate stands at twenty-one point one nine percent. Credit card delinquency has risen to two point eight three percent as households struggle under high borrowing costs. Financing a vehicle provides no relief either. Forty-eight month new car loans average seven point four seven percent. Nationally, household debt service payments consume eleven point zero seven percent of disposable income. If this clear breakdown is helping you understand the real numbers, tap subscribe right now. We track the official economic data every week so you can protect your wallet. Suppose Marcus and Elena carry a four hundred dollar car note and a two hundred dollar monthly credit card minimum. That six hundred dollar recurring burden knocks forty to fifty thousand dollars clean off their approved home price. But does that mean you should wait until you have saved twenty percent down?",
+      "visuals": [
+        {
+          "type": "title",
+          "text": "The Debt Ratio Trap"
+        },
+        {
+          "type": "stat",
+          "big": "36% - 43%",
+          "label": "Back-End DTI Target Range",
+          "source": "Qualified Mortgage Standards"
+        },
+        {
+          "type": "chart",
+          "series": "REVOLSL",
+          "years": 10,
+          "title": "US Revolving Consumer Debt"
+        },
+        {
+          "type": "stat",
+          "big": "$1,361B",
+          "label": "Total US Revolving Debt",
+          "source": "Federal Reserve, Oct 2026"
+        },
+        {
+          "type": "chart",
+          "series": "TERMCBCCALLNS",
+          "years": 10,
+          "title": "Credit Card Interest Rate"
+        },
+        {
+          "type": "stat",
+          "big": "21.19%",
+          "label": "Average Credit Card Interest",
+          "source": "Federal Reserve, Aug 2026"
+        },
+        {
+          "type": "stat",
+          "big": "2.83%",
+          "label": "Credit Card Delinquency Rate",
+          "source": "Federal Reserve, Jul 2026"
+        },
+        {
+          "type": "stat",
+          "big": "7.47%",
+          "label": "48-Month Car Loan Rate",
+          "source": "Federal Reserve, Aug 2026"
+        },
+        {
+          "type": "chart",
+          "series": "TDSP",
+          "years": 10,
+          "title": "Household Debt Service Payments"
+        },
+        {
+          "type": "stock",
+          "query": "car dealership showroom"
+        },
+        {
+          "type": "stock",
+          "query": "stressed person cutting credit card"
+        }
+      ]
+    },
+    {
+      "heading": "Busting the Down Payment Myths",
+      "narration": "One of the most persistent myths in real estate is that you must save twenty percent down before buying a home. On a median priced home of three hundred and ninety-three thousand three hundred dollars, twenty percent equals nearly seventy-nine thousand dollars in cash. With the personal saving rate at just 4.20 percent, how long will it take an average household to stack that kind of money? Years. In reality, waiting for twenty percent often costs you more than jumping in with low-down-payment programs. Conventional loan guidelines through Fannie Mae and Freddie Mac let qualified first-time buyers put down as little as three percent. Standard conventional loans require five percent. Federal Housing Administration loans require three point five percent down for borrowers with a credit score of 580 or higher. If you qualify for a VA loan or purchase in an eligible rural zone with a USDA loan, the down payment drops to zero percent. You must understand the insurance trade-offs. On conventional loans, private mortgage insurance automatically cancels under federal law once your principal balance drops to seventy-eight percent of the original home value. On FHA loans, you pay an upfront fee of one point seven five percent, and the annual premium stays for the entire thirty-year term if you put down less than ten percent. Still, is buying immediately always better than renting?",
+      "visuals": [
+        {
+          "type": "title",
+          "text": "Down Payment Options"
+        },
+        {
+          "type": "chart",
+          "series": "PSAVERT",
+          "years": 8,
+          "title": "Personal Saving Rate"
+        },
+        {
+          "type": "stat",
+          "big": "4.20%",
+          "label": "Personal Saving Rate",
+          "source": "Bureau of Economic Analysis, Nov 2026"
+        },
+        {
+          "type": "stat",
+          "big": "3%",
+          "label": "First-Time Buyer Conventional Minimum",
+          "source": "Fannie Mae / Freddie Mac"
+        },
+        {
+          "type": "stat",
+          "big": "3.5%",
+          "label": "FHA Minimum Down Payment",
+          "source": "HUD Policy Handbook"
+        },
+        {
+          "type": "stat",
+          "big": "0%",
+          "label": "VA and USDA Loan Minimum",
+          "source": "Federal Housing Guidelines"
+        },
+        {
+          "type": "stat",
+          "big": "78%",
+          "label": "Automatic PMI Cancellation Level",
+          "source": "Homeowners Protection Act"
+        },
+        {
+          "type": "stock",
+          "query": "reading fine print contract"
+        },
+        {
+          "type": "stat",
+          "big": "1.75%",
+          "label": "Upfront FHA Mortgage Insurance",
+          "source": "HUD Guidelines, 2026"
+        },
+        {
+          "type": "stock",
+          "query": "person smiling with house keys"
+        }
+      ]
+    },
+    {
+      "heading": "How Rent and Living Costs Create Leverage",
+      "narration": "People love to claim that renting is throwing money away. Is it really? Consider the math on an early mortgage. In the first five to seven years of a 30-year loan at 7.21 percent, eighty to eighty-five percent of your monthly payment goes toward interest, property taxes, and insurance. It does not build equity. At the same time, rent inflation has cooled to 3.03 percent year over year. Broader consumer price inflation sits at 3.73 percent, with grocery inflation running at 3.38 percent. Regular gasoline averages three dollars and thirty-two cents per gallon. Used car prices have actually dropped 4.92 percent over the past twelve months. Meanwhile, the national unemployment rate stands at 4.00 percent, and the federal funds rate rests at 3.88 percent. When rental inflation cools and used vehicle costs decline, renting can give you breathing room. You avoid surprise plumbing repairs, property tax re-assessments, and high-interest financing charges. Renting allows you to aggressively wipe out high-interest consumer debt while building cash reserves. You are not losing by renting today. You are buying time to build financial leverage. So how do you turn that leverage into a winning plan?",
+      "visuals": [
+        {
+          "type": "title",
+          "text": "Strategic Flexibility"
+        },
+        {
+          "type": "chart",
+          "series": "CUSR0000SEHA",
+          "years": 6,
+          "title": "Rent Inflation Year Over Year"
+        },
+        {
+          "type": "stat",
+          "big": "3.03%",
+          "label": "Rent Inflation Rate",
+          "source": "Bureau of Labor Statistics, Nov 2026"
+        },
+        {
+          "type": "chart",
+          "series": "CPIAUCSL",
+          "years": 6,
+          "title": "Consumer Price Index Inflation"
+        },
+        {
+          "type": "stat",
+          "big": "3.73%",
+          "label": "Overall Consumer Price Inflation",
+          "source": "Bureau of Labor Statistics, Nov 2026"
+        },
+        {
+          "type": "chart",
+          "series": "CPIUFDSL",
+          "years": 6,
+          "title": "Food Price Inflation"
+        },
+        {
+          "type": "stat",
+          "big": "3.38%",
+          "label": "Food Price Inflation",
+          "source": "Bureau of Labor Statistics, Nov 2026"
+        },
+        {
+          "type": "stat",
+          "big": "$3.32",
+          "label": "Regular Gas Price Per Gallon",
+          "source": "Energy Information Admin, Dec 2026"
+        },
+        {
+          "type": "chart",
+          "series": "CUSR0000SETA02",
+          "years": 6,
+          "title": "Used Car Prices Year Over Year"
+        },
+        {
+          "type": "stat",
+          "big": "-4.92%",
+          "label": "Used Car Price Trend",
+          "source": "Bureau of Labor Statistics, Nov 2026"
+        },
+        {
+          "type": "chart",
+          "series": "FEDFUNDS",
+          "years": 8,
+          "title": "Federal Funds Benchmark Rate"
+        },
+        {
+          "type": "stat",
+          "big": "3.88%",
+          "label": "Federal Funds Benchmark Rate",
+          "source": "Federal Reserve, Nov 2026"
+        },
+        {
+          "type": "chart",
+          "series": "UNRATE",
+          "years": 8,
+          "title": "Unemployment Rate"
+        },
+        {
+          "type": "stat",
+          "big": "4.00%",
+          "label": "National Unemployment Rate",
+          "source": "Bureau of Labor Statistics, Nov 2026"
+        }
+      ]
+    },
+    {
+      "heading": "The Practical Playbook for First-Time Buyers",
+      "narration": "How do Marcus and Elena actually purchase a home without putting themselves in financial danger? They run a targeted three-part plan. First, they focus on their revolving debt. Carrying card balances at 21.19 percent is a financial emergency. By paying off their credit cards and shedding three hundred dollars in monthly debt payments, they instantly free up roughly forty thousand dollars in borrowing capacity on their mortgage approval. Second, they compare loan programs carefully. Marcus and Elena opt for a conventional three percent down program rather than FHA. That decision allows their private mortgage insurance to automatically drop off once they build twenty-two percent equity, saving them hundreds of dollars each month in the long run. Third, they expand their search fifteen miles outside high-tax municipal borders. Dropping their local property tax rate by even zero point six percent cuts their monthly escrow payment by nearly one hundred and fifty dollars. Combining that tax reduction with lower car payments brings their monthly obligation right back inside the 28 percent front-end guideline for their eighty-seven thousand four hundred and sixty dollar income. You do not have to wait for prices to collapse. You just need to align your debt structure with lending math. But what should you do starting this week?",
+      "visuals": [
+        {
+          "type": "title",
+          "text": "The Action Playbook"
+        },
+        {
+          "type": "stock",
+          "query": "couple making financial plan"
+        },
+        {
+          "type": "stock",
+          "query": "paying off credit card online"
+        },
+        {
+          "type": "stat",
+          "big": "$40,000",
+          "label": "Added Borrowing Capacity",
+          "source": "Eliminating $300 Monthly Debt"
+        },
+        {
+          "type": "stock",
+          "query": "grant application paperwork"
+        },
+        {
+          "type": "stock",
+          "query": "conventional loan approval form"
+        },
+        {
+          "type": "stock",
+          "query": "map highlighting suburban counties"
+        },
+        {
+          "type": "stock",
+          "query": "calculating lower property taxes"
+        },
+        {
+          "type": "stock",
+          "query": "excited couple walking into new home"
+        },
+        {
+          "type": "stock",
+          "query": "family unpacking moving boxes"
+        }
+      ]
+    },
+    {
+      "heading": "Your Next Move",
+      "narration": "Let's return to that quiet street in Dayton, Ohio. When you look at that three-bedroom brick ranch today, that empty knot in your stomach disappears. Why? Because you understand the exact mechanics behind that price tag. You know that mortgage rates at 7.21 percent demand strict debt control. You know that relying on the 28/36 rule protects your household from becoming house poor. And you know that moving across state lines without analyzing local property taxes and wages will never produce real affordability. Here are your three next steps. One: eliminate any consumer debt carrying rates over seven percent before applying for pre-approval. Two: compare conventional low-down-payment options against FHA loans so you do not get stuck paying permanent mortgage insurance. Three: factor in local property tax and insurance rates rather than focusing solely on the home's asking price. Which housing market do you think still offers realistic value for first-time buyers today? Tell us your thoughts in the comments. Make sure to hit like and subscribe so you do not miss our upcoming breakdown on auto loan rates. This content is for educational purposes only and is not individual financial advice. Master the math, protect your cash, and keep moving forward.",
+      "visuals": [
+        {
+          "type": "title",
+          "text": "Take Action Today"
+        },
+        {
+          "type": "stock",
+          "query": "suburban street sunrise"
+        },
+        {
+          "type": "stock",
+          "query": "notepad with three bullet points"
+        },
+        {
+          "type": "stock",
+          "query": "person typing comment on laptop"
+        },
+        {
+          "type": "stock",
+          "query": "thumbs up button click"
+        },
+        {
+          "type": "stock",
+          "query": "car dealership lot sunset"
+        },
+        {
+          "type": "stock",
+          "query": "legal disclaimer text on screen"
+        },
+        {
+          "type": "stock",
+          "query": "confident person walking outdoors"
+        }
+      ]
+    }
+  ],
+  "topic": "First-Time Buyers Just Lost the Last Affordable US Cities",
+  "research": "LIVE FRED DATA:\n- Inflation rate (CPI, year over year): 3.73 (as of 2026-11-01, FRED CPIAUCSL)\n- Rent inflation (year over year): 3.03 (as of 2026-11-01, FRED CUSR0000SEHA)\n- Used car prices (year over year): -4.92 (as of 2026-11-01, FRED CUSR0000SETA02)\n- Food price inflation (year over year): 3.38 (as of 2026-11-01, FRED CPIUFDSL)\n- Federal funds rate (%): 3.88 (as of 2026-11-01, FRED FEDFUNDS)\n- 30-year mortgage rate (%): 7.21 (as of 2026-12-24, FRED MORTGAGE30US)\n- Average credit card interest rate (%): 21.19 (as of 2026-08-01, FRED TERMCBCCALLNS)\n- 48-month new car loan rate (%): 7.47 (as of 2026-08-01, FRED TERMCBAUTO48NS)\n- Credit card delinquency rate (%): 2.83 (as of 2026-07-01, FRED DRCCLACBS)\n- US revolving (credit card) debt, $ billions: 1,361,299.66 (as of 2026-10-01, FRED REVOLSL)\n- Median US home sale price ($): 393,300.00 (as of 2026-07-01, FRED MSPUS)\n- Unemployment rate (%): 4.00 (as of 2026-11-01, FRED UNRATE)\n- Personal saving rate (%): 4.20 (as of 2026-11-01, FRED PSAVERT)\n- Real median household income ($): 87,460.00 (as of 2025-01-01, FRED MEHOINUSA672N)\n- Average gas price ($ per gallon): 3.32 (as of 2026-12-28, FRED GASREGW)\n- Average hourly earnings ($): 38.10 (as of 2026-11-01, FRED CES0500000003)\n- Household debt payments, % of income: 11.07 (as of 2026-07-01, FRED TDSP)\n\nRESEARCH BRIEF: First-Time Buyers Just Lost the Last Affordable US Cities\nTarget Audience: Everyday Americans, first-time home buyers, and new immigrants\nTarget Channel: American Money Crisis (YouTube)\nDate: December 30, 2026\n\n---\n\n### 1. Key Facts and Current Economic Numbers\n\nAll figures below reflect official federal reporting and primary benchmark data:\n\n1. **30-Year Fixed Mortgage Rate: 7.21%** (as of December 24, 2026; Freddie Mac Primary Mortgage Market Survey / FRED: MORTGAGE30US).\n2. **Median US Home Sale Price: $393,300.00** (as of July 1, 2026; US Census Bureau and US Department of Housing and Urban Development [HUD] / FRED: MSPUS).\n3. **Federal Funds Rate (Target Benchmark): 3.88%** (as of November 1, 2026; Federal Reserve Board / FRED: FEDFUNDS).\n4. **Overall Consumer Price Inflation (CPI-U): 3.73% year-over-year** (as of November 1, 2026; US Bureau of Labor Statistics [BLS] / FRED: CPIAUCSL).\n5. **Rent Inflation (Shelter / Primary Residence): 3.03% year-over-year** (as of November 1, 2026; US Bureau of Labor Statistics [BLS] / FRED: CUSR0000SEHA).\n6. **Food Price Inflation: 3.38% year-over-year** (as of November 1, 2026; US Bureau of Labor Statistics [BLS] / FRED: CPIUFDSL).\n7. **Used Car Price Trend: -4.92% year-over-year** (as of November 1, 2026; US Bureau of Labor Statistics [BLS] / FRED: CUSR0000SETA02).\n8. **Real Median Household Income: $87,460.00** (as of January 1, 2025; US Census Bureau / FRED: MEHOINUSA672N).\n9. **Average Hourly Earnings: $38.10** (as of November 1, 2026; US Bureau of Labor Statistics [BLS] / FRED: CES0500000003).\n10. **National Unemployment Rate: 4.00%** (as of November 1, 2026; US Bureau of Labor Statistics [BLS] / FRED: UNRATE).\n11. **Personal Saving Rate: 4.20% of disposable income** (as of November 1, 2026; US Bureau of Economic Analysis [BEA] / FRED: PSAVERT).\n12. **Household Debt Service Payments as % of Disposable Income: 11.07%** (as of July 1, 2026; Federal Reserve Board / FRED: TDSP).\n13. **Total US Revolving Consumer Debt: $1,361.30 billion ($1,361,299.66 million)** (as of October 1, 2026; Federal Reserve Board / FRED: REVOLSL).\n14. **Average Credit Card Interest Rate (Assessed Interest): 21.19%** (as of August 1, 2026; Federal Reserve Board / FRED: TERMCBCCALLNS).\n15. **Credit Card Delinquency Rate: 2.83%** (as of July 1, 2026; Federal Reserve Board / FRED: DRCCLACBS).\n16. **48-Month New Car Loan Rate: 7.47%** (as of August 1, 2026; Federal Reserve Board / FRED: TERMCBAUTO48NS).\n17. **Regular Gasoline National Average: $3.32 per gallon** (as of December 28, 2026; US Energy Information Administration [EIA] / FRED: GASREGW).\n\n---\n\n### 2. Rules, Laws, and Underwriting Thresholds That Matter\n\n* **The 28/36 Debt-to-Income (DTI) Rule:**\n  * **Front-End Ratio (28%):** Housing expenses (Principal, Interest, Taxes, Insurance \u2014 PITI) should ideally not exceed 28% of gross monthly income.\n  * **Back-End Ratio (36% to 43%):** All monthly recurring debt obligations (PITI + minimum credit card payments, auto loans, student loans) combined. While traditional underwriting targets 36%, Qualified Mortgages (QM) historically capped this around 43%, and some automated underwriting systems allow up to 45%\u201350% under specific compensating factors.\n* **Down Payment Minimums by Loan Type:**\n  * **Conventional Mortgages (Fannie Mae / Freddie Mac):** Minimum 3% down payment for qualifying first-time home buyers (e.g., HomeReady or Home Possible programs); 5% standard minimum.\n  * **FHA Loans (HUD):** Minimum 3.5% down payment for borrowers with a credit score of 580 or higher (10% down required for scores between 500 and 579).\n  * **VA Loans & USDA Loans:** 0% down payment required for qualifying military service members or qualifying low-to-moderate-income rural buyers.\n* **Mortgage Insurance Rules:**\n  * **Private Mortgage Insurance (PMI - Conventional):** Required on conventional loans when putting down less than 20%. Automatically cancels under the Homeowners Protection Act of 1998 once the loan principal reaches 78% of the original home value (or can be requested at 80%).\n  * **Mortgage Insurance Premium (MIP - FHA):** Requires an upfront fee (1.75% of the base loan amount) plus an annual fee (typically 0.55% for 30-year loans). If less than 10% is put down, FHA MIP cannot be cancelled and stays for the entire loan life.\n* **Conforming Loan Limits (FHFA):**\n  * Established annually by the Federal Housing Finance Agency (FHFA) to determine the maximum loan balance eligible for government-sponsored enterprise backing. Buyers exceeding this limit must use Jumbo financing, which generally carries stricter reserve and credit score criteria (check local county limits for current annual caps).\n\n---\n\n### 3. Common Myths and Mistakes\n\n* **Myth 1: \"Moving to a 'cheap' Midwest or Sunbelt metro instantly solves affordability.\"**\n  * *Fact:* While nominal sticker prices in secondary markets (like parts of Ohio, Indiana, or Pennsylvania) remain lower than coastal hubs, local median wages are also proportionally lower. At a 7.21% mortgage rate, high property tax rates in many Rust Belt cities and skyrocketing property insurance in Sunbelt cities erase the purchase-price advantage for local wage earners.\n* **Myth 2: \"You must save a 20% down payment before buying your first house.\"**\n  * *Fact:* First-time home buyers can secure conventional financing with as little as 3% down, or an FHA loan with 3.5% down. Waiting years to accumulate 20% while personal savings rates sit at 4.20% often causes buyers to be outpaced by local price appreciation.\n* **Myth 3: \"A mortgage pre-approval locks in your budget permanently.\"**\n  * *Fact:* Pre-approval letters are conditional estimates based on a specific snapshot of interest rates and debts. With credit card interest rates averaging 21.19% and car loan rates at 7.47%, taking on even modest consumer debt\u2014or experiencing a rate uptick before locking\u2014can instantly disqualify a buyer or slash their maximum approved loan size.\n* **Myth 4: \"Rent is completely throwing money away; owning always builds equity immediately.\"**\n  * *Fact:* In the first 5 to 7 years of a 30-year mortgage at 7.21%, approximately 80% to 85% of each monthly payment goes strictly toward interest, property taxes, and insurance rather than principal reduction. \n\n---\n\n### 4. Illustrative Example Scenario (Simple Math)\n\n*(Note: The following is an illustrative example demonstrating purchasing power under current market conditions.)*\n\n* **The Market:** A starter home in a historically affordable interior US metro.\n* **Home Purchase Price:** $300,000.\n* **Financing Structure:** Conventional loan, 5% down payment ($15,000).\n* **Base Loan Amount:** $285,000.\n* **Interest Rate:** 7.21% (30-year fixed).\n\n**Monthly Payment Breakdown:**\n* **Principal & Interest (P&I):** ~$1,939 / month\n* **Property Taxes (estimated at 1.4% annually):** ~$350 / month\n* **Homeowners Insurance (estimated):** ~$125 / month\n* **Private Mortgage Insurance (PMI, estimated ~0.5%):** ~$119 / month\n* **Total Estimated Housing Payment (PITI + PMI):** **$2,533 / month**\n\n**Income Test:**\n* To meet the standard 28% front-end debt-to-income threshold:\n  $$\\text{Required Monthly Gross Income} = \\frac{\\$2,533}{0.28} \\approx \\$9,046 / \\text{month} \\quad (\\approx \\$108,552 / \\text{year})$$\n* **The Reality:** The real median US household income is $87,460 ($7,288/month). Even with zero car loans, zero student debt, and zero credit card balances, a household earning the national median income dedicating 28% of their income ($2,040/month) falls roughly $500 short of purchasing an entry-level $300,000 home at 7.21% interest.\n\n---\n\n### 5. The Surprising Angle Most Videos Miss\n\n* **The \"Local Wage / Coastal Equity\" Mismatch Traps Native Residents:**\n  Most coverage blames general inflation or institutional investors for wiping out affordable cities. The overlooked driver is the geographic wage mismatch. \n  When remote workers and relocators arrived in historically cheap secondary markets with equity from expensive coastal metros, home prices re-anchored to national levels. However, local economies are built on local wage scales (the national average hourly wage is $38.10). \n  Now that mortgage rates are above 7%, home prices in these secondary markets have not dropped back to pre-2020 norms because current owners are \"rate-locked\" below 4% and refusing to sell, starving the market of inventory. As a result, the ratio between *local* entry-level wages and *local* monthly mortgage payments is currently more distorted in previously affordable cities (e.g., Midwest and interior South) than in major coastal cities where baseline compensation is significantly higher.\n\n---\n\nSOURCES:\n* Federal Reserve Bank of St. Louis (FRED Economic Data)\n* Federal Reserve Board of Governors (Consumer Credit - G.19, Household Debt Service Ratio, Charge-Off and Delinquency Rates)\n* US Bureau of Labor Statistics (Consumer Price Index, Employment Situation, Current Employment Statistics)\n* US Census Bureau and US Department of Housing and Urban Development (Median Sales Price of Houses Sold in the United States, Income in the United States)\n* Freddie Mac (Primary Mortgage Market Survey)\n* US Bureau of Economic Analysis (Personal Income and Outlays)\n* US Energy Information Administration (Weekly Retail Gasoline and Diesel Prices)\n* US Department of Housing and Urban Development / Federal Housing Administration (Single Family Housing Policy Handbook 4000.1)\n* Consumer Financial Protection Bureau (Qualified Mortgage Guidelines and Truth in Lending Act regulations)",
+  "grounding_sources": [],
+  "title_candidates": [
+    {
+      "title": "Starter home affordability requires a $108K salary",
+      "score": 94
+    },
+    {
+      "title": "Starter home affordability: Why a $300K house fails",
+      "score": 94
+    },
+    {
+      "title": "Starter home buyers face 7.21% rates on $300K houses",
+      "score": 94
+    },
+    {
+      "title": "Starter home affordability breaks under 7.21% rates",
+      "score": 90
+    },
+    {
+      "title": "Starter homes require $108,500 income in Dayton",
+      "score": 90
+    }
+  ],
+  "search_queries": [
+    "starter home affordability",
+    "first time home buyer income requirements",
+    "housing market for first time buyers"
+  ]
+}
